@@ -1,0 +1,884 @@
+{
+ "source": "pharmdks",
+ "date": "2026-11-30",
+ "status": "draft",
+ "notes": "Data note: the bars feed has no data from Thursday 09:00 ET to Friday 09:30 ET (holiday). Friday's ETH highs (ES 7343, NQ 26869) come from the letter only; the charts do not show them.",
+ "bias": "'Navigating Friday's range with an eye toward the Great Rewind.' Both closed Friday on upward spikes (ES base 7307.75 → 7320.5; NQ base 26697 → 26816). ES made a new high of the week on Friday; NQ did not (week high 27137). Weekly frame — 'The Great Rewind': both are back at or near their biggest technical tests (ES 7317-7346 reclaim area and YTD VWAP; NQ the July low 27201.5 / 27313-27339). Three scenarios: (1) sustained strength above last week's highs → buyers control the short timeframes and the weekly timeframe is back in balance; (2) an inflection lower → presumed bearish consolidation; (3) a LAAF of last week's highs → hardest, 'perhaps therefore the most likely' — it can engulf the week (3a) or trap sellers before a second break (3b). A positioning 'rewind' after the long liquidation can carry price further up than expected. He will not front-run a weekly lower high; he needs a new multi-day balance that breaks down first. 'There is a path back to new all-time highs, just as there is a path to new lows. Making a call for either at this juncture would be premature.'",
+ "wildcard": "Sunday Globex (after the letter): ES traded 7310.5-7354 and NQ 26782.75-27085 by 20:10 ET — ES is already above Friday's 7343 ETH high and 7346, at the 7354 single-print edge; NQ is above 26948-26969 and near the 27137 week high. So the breakout branch (es1 / nq1) is in progress and Scenario 1 vs 3 is the open question. He breaks his own rule to allow breakout longs here because of 'wild Sunday moves' and the rewind risk. 'When bearish setups fail to produce bearish results, I view that as inherently bullish information.' The reference sellers must take to confirm balance is a prior day's RTH low: Friday's low now (ES 7222.75, NQ 26208.5); for NQ it becomes the RTH low of the session that takes out 27137. Daily Mon: ES 7264-7269 (separates Friday's two distributions), honorable mentions 7240-7247, 7354, 7177-7182; NQ 26450-26469 (separates Friday's two distributions).",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Fri (short session): opened 7286.25 on a gap up, low 7222.75 at 10:05 (bullish RTH gap from Wednesday held: 7214-7223), then higher to a closing spike 7307.75 → 7320.5. Closed 7310.25 at the YTD VWAP, just under the 7317-7346 reclaim area. ETH high 7343 (letter). Week: high 7320.75 RTH, low 6982.5 (Wednesday's higher low; the ETH gap from the prior Friday was not filled).",
+   "pivot": "First order of business: Friday's spike = weekly 7308-7322. Above it: 7343 ETH high and 7346 (July RTH low). Daily 7264-7269 separates Friday's two distributions: bulls favored above, Friday's low in play below. 7214-7223 = bullish RTH gap + Friday's low.",
+   "higher": "Sustain above 7308-7322 → 7343 / 7346 → 7354 (bottom of the 11/19 B-singles, honorable mention; sellers can appear 7354 to 7388-7396 but it matters only if it produces a LAAF of 7308-7322) → persistent strength above 7346/7354 resolves to 7388-7396. Weekly Scenario 1: → 7461-7469 and 7490-7504 (he gets defensive there; 7538.75 = 11/15 week RTH high).",
+   "lower": "A LAAF of 7343 that then loses 7308-7322 = Scenario 3. Hold or LBAF of 7264-7269 → back to 7308-7322 (lower-first long that can front-run a break of Friday's high; after a LAAF it is the protection against a bearish engulfing — and a hold then is Scenario 3b). 7240-7247 honorable mention. Failure of 7264-7269 → 7214-7223 / Friday's low (LBAF watch) → the 7170s → 7140-7152 (deepest seller trap he accepts) → 7079-7089.",
+   "levels": [
+    {
+     "p": [
+      7461,
+      7469
+     ],
+     "label": "weekly* · LAAF monitor · defensive",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7412,
+      7420
+     ],
+     "label": "weekly",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7388,
+      7396
+     ],
+     "label": "weekly* · target above 7354",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7354
+     ],
+     "label": "B-singles start",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7343,
+      7346
+     ],
+     "label": "Fri ETH high 7343 / 7346 · LAAF watch",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7308,
+      7322
+     ],
+     "label": "weekly* · Fri spike · long B / LAAF short B+",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7264,
+      7269
+     ],
+     "label": "daily · hold/LBAF long A-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7240,
+      7247
+     ],
+     "label": "honorable mention",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7214,
+      7223
+     ],
+     "label": "weekly* · bull gap · Fri low · LBAF long B-",
+     "kind": "down",
+     "strong": true
+    },
+    {
+     "p": [
+      7177,
+      7182
+     ],
+     "label": "possible daily · the 7170s",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7140,
+      7152
+     ],
+     "label": "weekly* · deepest seller trap",
+     "kind": "down",
+     "strong": true
+    },
+    {
+     "p": [
+      7079,
+      7089
+     ],
+     "label": "weekly",
+     "kind": "down"
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Fri (short session): opened 26580.75 on a gap up, low 26208.5 at 10:05 (bullish RTH gap from Wednesday held: 26146-26208), then higher to a closing spike 26697 → 26816 — inside last week's 26805-26840 where the weekly VPOC sits. Closed 26788.75. ETH high 26869 (letter). No new high of the week (27137 stands). Week low 25027.5 held the December 2024 high AVWAP again.",
+   "pivot": "Start at weekly 26669-26718 (spike base 26697). Daily 26450-26469 separates Friday's two distributions. Below: 26504-26569, 26369-26408 (prior ATH), then Friday's low in 26146-26208 (bull gap).",
+   "higher": "Sustain above 26669-26718 → 26816 → 26869 → 26948-26969 (fail/LAAF there rotates to 26669-26718) → 27137 week high: LAAF versus sustained break. Above it: 27201.5, supply from ~27269, 27313-27339 → 27425-27458 → 27588-27622 → 27838 (pause; YTD VWAP).",
+   "lower": "Some demand between 26569 and 26669 can react on a first test. Sustained trade below 26669-26718 → 26504-26569 and 26450-26469. Hold or LBAF of 26504-26569 (from 26450-26469 or not) → back to 26669-26718. After a LAAF of Friday's high, the cluster 26369-26408 / 26450-26469 / 26504-26569 must hold to prevent a bearish engulfing. Persistent weakness below 26369-26408 → Friday's low (LBAF watch) → 25931-25969.",
+   "levels": [
+    {
+     "p": [
+      27313,
+      27339
+     ],
+     "label": "weekly* · July RTH low",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      27201.5
+     ],
+     "label": "weekly · July ETH low",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27137
+     ],
+     "label": "week high · LAAF monitor",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      26948,
+      26969
+     ],
+     "label": "weekly · fail/LAAF → 26669-718",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26816,
+      26869
+     ],
+     "label": "Fri highs 26816 / 26869 · LAAF short B-",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26669,
+      26718
+     ],
+     "label": "weekly* · spike base · long B-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      26504,
+      26569
+     ],
+     "label": "weekly* · hold/LBAF long B+",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      26450,
+      26469
+     ],
+     "label": "daily · separates Fri distributions",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      26369,
+      26408
+     ],
+     "label": "weekly* · prior ATH",
+     "kind": "down",
+     "strong": true
+    },
+    {
+     "p": [
+      26146,
+      26208
+     ],
+     "label": "weekly · bull gap · Fri low · LBAF B-",
+     "kind": "down",
+     "strong": true
+    },
+    {
+     "p": [
+      25931,
+      25969
+     ],
+     "label": "weekly*",
+     "kind": "down",
+     "strong": true
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "Persistent strength above 7308-7322 (Friday's spike)",
+   "dir": "long",
+   "tag": "B · breakout long he normally dislikes · possible higher-timeframe reclaim",
+   "gate": "persistent strength above 7308-7322",
+   "tgt": "7343 / 7346 → 7354 → 7388-7396",
+   "stop": "LAAF of 7343 that loses 7308-7322 (Scenario 3)",
+   "quote": "Long persistent strength above 7308-7322 — B. As with NQ, I'm willing to entertain the breakout long. I'll rate this one slightly higher given the potential higher-timeframe reclaim it could represent.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7308,
+     7322
+    ],
+    "tgt": [
+     [
+      7343,
+      7346
+     ],
+     7354,
+     [
+      7388,
+      7396
+     ]
+    ],
+    "invalid": [
+     7301
+    ],
+    "stop": [
+     7303.0
+    ],
+    "be": [
+     7341.0
+    ]
+   },
+   "risk": {
+    "entry": "7322",
+    "stop": "7303",
+    "stop_pts": "19",
+    "be": "7341",
+    "his": "7301",
+    "his_pts": "21",
+    "mic": "MES",
+    "ours": [
+     "5.3",
+     "10.5"
+    ],
+    "his_n": [
+     "4.8",
+     "9.5"
+    ],
+    "tgts": [
+     {
+      "p": "7343-7346",
+      "ours": "1.1",
+      "his": "1.0"
+     },
+     {
+      "p": "7354",
+      "ours": "1.7",
+      "his": "1.5"
+     },
+     {
+      "p": "7388-7396",
+      "ours": "3.5",
+      "his": "3.1"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "Hold / LBAF of 7264-7269",
+   "dir": "long",
+   "tag": "A- lower-first · B- with an active LAAF of Friday's high",
+   "gate": "hold or look below and fail of 7264-7269 (7240-7247 honorable mention beneath)",
+   "tgt": "7308-7322 → Friday's high / 7343",
+   "stop": "persistent weakness below 7264-7269 with no reclaim from 7240-7247 → 7214-7223",
+   "quote": "Long a hold or LBAF of 7264-7269 — A- in a lower-first scenario; B- with an active LAAF of Friday's high.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7264,
+     7269
+    ],
+    "tgt": [
+     [
+      7308,
+      7322
+     ],
+     [
+      7343,
+      7346
+     ]
+    ],
+    "invalid": [
+     7240
+    ],
+    "stop": [
+     7245.0
+    ],
+    "be": [
+     7283.0
+    ]
+   },
+   "risk": {
+    "entry": "7264",
+    "stop": "7245",
+    "stop_pts": "19",
+    "be": "7283",
+    "his": "7240",
+    "his_pts": "24",
+    "mic": "MES",
+    "ours": [
+     "5.3",
+     "10.5"
+    ],
+    "his_n": [
+     "4.2",
+     "8.3"
+    ],
+    "tgts": [
+     {
+      "p": "7308-7322",
+      "ours": "2.3",
+      "his": "1.8"
+     },
+     {
+      "p": "7343-7346",
+      "ours": "4.2",
+      "his": "3.3"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es3",
+   "instrument": "ES",
+   "name": "LAAF of 7308-7322",
+   "dir": "short",
+   "tag": "B+ · Scenario 3 trigger (LAAF of 7343 that then loses the spike)",
+   "gate": "look above and fail of 7308-7322 (for example after a LAAF of the 7343 ETH high)",
+   "tgt": "7264-7269",
+   "stop": "sustain back above 7308-7322 → 7343 / 7346",
+   "quote": "Short a LAAF of 7308-7322 targeting 7264-7269 — B+.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7308,
+     7322
+    ],
+    "tgt": [
+     [
+      7264,
+      7269
+     ]
+    ],
+    "invalid": [
+     7346
+    ],
+    "stop": [
+     7327.0
+    ],
+    "be": [
+     7289.0
+    ]
+   },
+   "risk": {
+    "entry": "7308",
+    "stop": "7327",
+    "stop_pts": "19",
+    "be": "7289",
+    "his": "7346",
+    "his_pts": "38",
+    "mic": "MES",
+    "ours": [
+     "5.3",
+     "10.5"
+    ],
+    "his_n": [
+     "2.6",
+     "5.3"
+    ],
+    "tgts": [
+     {
+      "p": "7264-7269",
+      "ours": "2.1",
+      "his": "1.0"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es4",
+   "instrument": "ES",
+   "name": "Persistent weakness below 7264-7269",
+   "dir": "short",
+   "tag": "C/C+ · caution on the first pass · only if 7240-7247 fails to reclaim it",
+   "gate": "persistent weakness below 7264-7269 after 7240-7247 fails to produce a reclaim",
+   "tgt": "7240-7247 → 7214-7223 (Friday's low)",
+   "stop": "reclaim of 7264-7269",
+   "quote": "Short persistent weakness below 7264-7269 — C/C+. I'd exercise caution on the first pass, but if 7240-7247 fails to facilitate a reclaim of 7264-7269, I'll consider it.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7264,
+     7269
+    ],
+    "tgt": [
+     [
+      7240,
+      7247
+     ],
+     [
+      7214,
+      7223
+     ]
+    ],
+    "invalid": [
+     7280
+    ],
+    "stop": [
+     7283.0
+    ],
+    "be": [
+     7245.0
+    ]
+   },
+   "risk": {
+    "entry": "7264",
+    "stop": "7283",
+    "stop_pts": "19",
+    "be": "7245",
+    "his": "7280",
+    "his_pts": "16",
+    "mic": "MES",
+    "ours": [
+     "5.3",
+     "10.5"
+    ],
+    "his_n": [
+     "6.2",
+     "12.5"
+    ],
+    "tgts": [
+     {
+      "p": "7240-7247",
+      "ours": "0.9",
+      "his": "1.1"
+     },
+     {
+      "p": "7214-7223",
+      "ours": "2.2",
+      "his": "2.6"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es5",
+   "instrument": "ES",
+   "name": "LBAF of Friday's low 7222.75",
+   "dir": "long",
+   "tag": "B- · bullish RTH gap 7214-7223",
+   "gate": "look below and fail of Fri low 7222.75 inside 7214-7223 (bull gap from Wednesday)",
+   "tgt": "7240-7247 → 7264-7269 → 7308-7322",
+   "stop": "gap not defended → the 7170s → 7140-7152",
+   "quote": "Long a LBAF of Friday's low — B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7214,
+     7223
+    ],
+    "tgt": [
+     [
+      7240,
+      7247
+     ],
+     [
+      7264,
+      7269
+     ],
+     [
+      7308,
+      7322
+     ]
+    ],
+    "invalid": [
+     7182
+    ],
+    "stop": [
+     7203.75
+    ],
+    "be": [
+     7241.75
+    ]
+   },
+   "risk": {
+    "entry": "7222.75",
+    "stop": "7203.75",
+    "stop_pts": "19",
+    "be": "7241.75",
+    "his": "7182",
+    "his_pts": "40.75",
+    "mic": "MES",
+    "ours": [
+     "5.3",
+     "10.5"
+    ],
+    "his_n": [
+     "2.5",
+     "4.9"
+    ],
+    "tgts": [
+     {
+      "p": "7240-7247",
+      "ours": "0.9",
+      "his": "0.4"
+     },
+     {
+      "p": "7264-7269",
+      "ours": "2.2",
+      "his": "1.0"
+     },
+     {
+      "p": "7308-7322",
+      "ours": "4.5",
+      "his": "2.1"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "Persistent strength above 26669-26718",
+   "dir": "long",
+   "tag": "B- (generous) · breakout long · rewind risk",
+   "gate": "persistent strength above 26669-26718",
+   "tgt": "26816 → 26869 → 26948-26969 → 27137",
+   "stop": "back below 26669-26718",
+   "quote": "Long persistent strength above 26669-26718 — B-. I'm not a huge fan of breakout longs, but given some of the wild Sunday moves we've seen and the potential for an accelerating positioning \"rewind,\" I'm willing to entertain this one. I'll generously rate it a B- despite my general disdain for breakout trades.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26669,
+     26718
+    ],
+    "tgt": [
+     26816,
+     26869,
+     [
+      26948,
+      26969
+     ],
+     27137
+    ],
+    "invalid": [
+     26569
+    ],
+    "stop": [
+     26625.5
+    ],
+    "be": [
+     26810.5
+    ]
+   },
+   "risk": {
+    "entry": "26718",
+    "stop": "26625.5",
+    "stop_pts": "92.5",
+    "be": "26810.5",
+    "his": "26569",
+    "his_pts": "149",
+    "mic": "MNQ",
+    "ours": [
+     "2.7",
+     "5.4"
+    ],
+    "his_n": [
+     "1.7",
+     "3.4"
+    ],
+    "tgts": [
+     {
+      "p": "26816",
+      "ours": "1.1",
+      "his": "0.7"
+     },
+     {
+      "p": "26869",
+      "ours": "1.6",
+      "his": "1.0"
+     },
+     {
+      "p": "26948-26969",
+      "ours": "2.5",
+      "his": "1.5"
+     },
+     {
+      "p": "27137",
+      "ours": "4.5",
+      "his": "2.8"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "Hold / LBAF of 26504-26569 (ideally a LBAF into 26450-26469)",
+   "dir": "long",
+   "tag": "B+ without a LAAF of Friday's high · B- with one",
+   "gate": "hold (entry nearer 26504) or, much preferred, a look below and fail into 26450-26469 that reclaims at least 26504",
+   "tgt": "26669-26718",
+   "stop": "persistent weakness below 26450-26469 / 26369-26408 → Friday's low",
+   "quote": "Long a hold or LBAF of 26504-26569 — B+ without an active LAAF of Friday's high; B- with one. If looking for a hold of this range, I'd prefer an entry closer to 504, though I'd much prefer a LBAF into 450-469.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26450,
+     26569
+    ],
+    "tgt": [
+     [
+      26669,
+      26718
+     ],
+     26816
+    ],
+    "invalid": [
+     26369
+    ],
+    "stop": [
+     26411.5
+    ],
+    "be": [
+     26596.5
+    ]
+   },
+   "risk": {
+    "entry": "26504",
+    "stop": "26411.5",
+    "stop_pts": "92.5",
+    "be": "26596.5",
+    "his": "26369",
+    "his_pts": "135",
+    "mic": "MNQ",
+    "ours": [
+     "2.7",
+     "5.4"
+    ],
+    "his_n": [
+     "1.9",
+     "3.7"
+    ],
+    "tgts": [
+     {
+      "p": "26669-26718",
+      "ours": "1.8",
+      "his": "1.2"
+     },
+     {
+      "p": "26816",
+      "ours": "3.4",
+      "his": "2.3"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq3",
+   "instrument": "NQ",
+   "name": "LAAF of Friday's high (26816; prefers 26869 taken first)",
+   "dir": "short",
+   "tag": "B- · 26669-26718 may hold as support",
+   "gate": "look above and fail of Friday's high, preferably after the 26869 ETH high is taken; must resolve back below 26669-26718",
+   "tgt": "26669-26718 → 26504-26569 → 26450-26469",
+   "stop": "sustain above 26948-26969 → 27137",
+   "quote": "Short a LAAF of Friday's high — B-. I'd prefer to see the 869 ETH high taken out first. I can't rate this higher given the potential for 669-718 to hold as support, or for the demand between 569 and 669 to facilitate a quick reclaim of 669-718.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26816,
+     26869
+    ],
+    "tgt": [
+     [
+      26669,
+      26718
+     ],
+     [
+      26504,
+      26569
+     ],
+     [
+      26450,
+      26469
+     ]
+    ],
+    "invalid": [
+     26969
+    ],
+    "stop": [
+     26908.5
+    ],
+    "be": [
+     26723.5
+    ]
+   },
+   "risk": {
+    "entry": "26816",
+    "stop": "26908.5",
+    "stop_pts": "92.5",
+    "be": "26723.5",
+    "his": "26969",
+    "his_pts": "153",
+    "mic": "MNQ",
+    "ours": [
+     "2.7",
+     "5.4"
+    ],
+    "his_n": [
+     "1.6",
+     "3.3"
+    ],
+    "tgts": [
+     {
+      "p": "26669-26718",
+      "ours": "1.1",
+      "his": "0.6"
+     },
+     {
+      "p": "26504-26569",
+      "ours": "2.7",
+      "his": "1.6"
+     },
+     {
+      "p": "26450-26469",
+      "ours": "3.8",
+      "his": "2.3"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq4",
+   "instrument": "NQ",
+   "name": "LBAF of Friday's low 26208.5",
+   "dir": "long",
+   "tag": "B- · bullish RTH gap 26146-26208",
+   "gate": "look below and fail of Fri low 26208.5 inside 26146-26208 (bull gap from Wednesday)",
+   "tgt": "26369-26408 → 26450-26469 → 26504-26569",
+   "stop": "gap not defended → 25931-25969",
+   "quote": "Long a LBAF of Friday's low — B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26146,
+     26208.5
+    ],
+    "tgt": [
+     [
+      26369,
+      26408
+     ],
+     [
+      26450,
+      26469
+     ],
+     [
+      26504,
+      26569
+     ]
+    ],
+    "invalid": [
+     26100
+    ],
+    "stop": [
+     26116.0
+    ],
+    "be": [
+     26301.0
+    ]
+   },
+   "risk": {
+    "entry": "26208.5",
+    "stop": "26116",
+    "stop_pts": "92.5",
+    "be": "26301",
+    "his": "26100",
+    "his_pts": "108.5",
+    "mic": "MNQ",
+    "ours": [
+     "2.7",
+     "5.4"
+    ],
+    "his_n": [
+     "2.3",
+     "4.6"
+    ],
+    "tgts": [
+     {
+      "p": "26369-26408",
+      "ours": "1.7",
+      "his": "1.5"
+     },
+     {
+      "p": "26450-26469",
+      "ours": "2.6",
+      "his": "2.2"
+     },
+     {
+      "p": "26504-26569",
+      "ours": "3.2",
+      "his": "2.7"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 12.71,
+  "NQ": 61.75
+ },
+ "stop_floor": {
+  "ES": 19.0,
+  "NQ": 92.5
+ }
+}
