@@ -1,0 +1,866 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-02",
+ "status": "draft",
+ "notes": "'I don't particularly love the setups for tomorrow.' Every grade is B/B- or lower. His main message is about execution: 'Not every session deserves the same degree of participation… You are under no obligation to participate simply because you have a good read on the market.'",
+ "bias": "'Directional clarity, execution ambiguity: fatigue or the calm before the squeeze?' Both keep framing higher: neither has taken a prior day's low since Wednesday of last week, both are comfortably above last week's high (NQ's Tuesday RTH low sat almost exactly on it), and ES built a fresh distribution higher. The short-timeframe trend is up and he still favors longs for day trades. But Tuesday was hard to trade: the cleanest trades were shorts (the LAAF of the overnight high gave NQ nearly 300 handles down) although price resolved higher; sellers got aggressive rejections at planned levels and never turned them into downside initiation. 'A successful short does not necessarily validate a bearish thesis, just as an ultimately bullish resolution does not invalidate the short setup.' He starts to question the pace and nature of the advance — 'that is not, in and of itself, a short thesis.'",
+ "wildcard": "The upside, on ES in particular, 'feels a bit fatigued': VIX touched 19 (from 40), much dealer buying from volatility compression, no aggressive short squeeze yet — maybe above the 11/19 highs (ES 7436.5, NQ 27838). Volume was low (SPY volume like Black Friday). Low volume is not bearish by itself; but IF volume rises materially AND it is sell-side, key levels can be given back quickly. The pace of the auction above the 11/19 highs decides his stance at ES 7461-7469 / 7490-7504: muted pace → he may take a short if a setup appears; accelerating pace → he stays long-biased; a firm base above ~7500-7520 opens the 7630s-7670s. NQ's high tagged the May low. Both closed again with an upward spike that got 'stepped on' (ES base 7423.25, high 7428.25; NQ inside 27588-27622). At the 18:00 reopen NQ already ran nq2 and nq3 (27516-27526 lost, 27425-27458 held) — he says both stay valid. Daily Wed: ES 7436-7437, 7264-7269, honorable mention 7399, keep Monday's spike 7379.5-7383.75; NQ 27953-27969, 27695-27716, 27516-27526 (new), 27240-27265 (new), 26450-26469.",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Tue: ON 7342.25-7408 (LAAF of the overnight high before the open), opened 7381, low 7359.25 at 10:15 (IB 7359.25-7411.25), then a slow break of the IB high and a new distribution from the top of 7388-7396 to the high: 7422 by 10:55, afternoon 7404-7423, a spike to 7428.25 at 15:45 that was sold. Closed 7416.5. Low volume. Much volume inside 7412-7420.",
+   "pivot": "Tuesday's upper distribution = top of 7388-7396 (7399) to the high 7428.25; spike 7423.25-7428.25. 7412-7420 is less useful now (heavy volume, selling absorbed in and below it). 7388-7396 (to 7399) is his favored dip-buy area while it holds. Monday's spike 7379.5-7383.75 sits below it.",
+   "higher": "Sustained traction above Tuesday's high → 7436-7437 (11/19 high) — watch whether the pace accelerates → 7461-7469 → 7490-7504 → a firm base above 7500-7520 opens the 7630s-7670s.",
+   "lower": "Hold below the spike / LAAF of the high → toward 7388-7396 (7399), with a tight leash because of the absorption at 7412-7420; if 7412-7420 flips to resistance, the move to at least 7399 should complete. Below 7388-7396 and Monday's spike → Tuesday's low 7359.25 → the 7330s → 7308-7322 — likely only if volume rises materially on the sell side.",
+   "levels": [
+    {
+     "p": [
+      7490,
+      7504
+     ],
+     "label": "weekly* · pace decides",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7461,
+      7469
+     ],
+     "label": "weekly* · LAAF monitor",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7436,
+      7437
+     ],
+     "label": "daily · 11/19 high 7436.5 · pace test",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7423.25,
+      7428.25
+     ],
+     "label": "Tue spike / high · LAAF short C/C+",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7412,
+      7420
+     ],
+     "label": "weekly · heavy volume · weakness short C+/B-",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      7388,
+      7399
+     ],
+     "label": "weekly* 88-96 / 7399 · dip-buy long B-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7379.5,
+      7383.75
+     ],
+     "label": "Mon spike · short needs traction below",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7359.25
+     ],
+     "label": "Tue low",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7346
+     ],
+     "label": "weekly",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7330,
+      7334
+     ],
+     "label": "the 7330s",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7308,
+      7322
+     ],
+     "label": "weekly* · Mon low 7314.5",
+     "kind": "down",
+     "strong": true
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Tue: ON 27036.75-27421.75 (LAAF of the overnight high gave ~300 handles down), opened 27218.25, low 27140.5 at 09:40 (almost exactly last week's high 27137), then higher: 27494 by 10:55, a primary distribution ~27400-27515, an upper one 27516-27613 late, high 27613.25 at 15:45 — the May low, the second 'lavender' reclaim area — then sold. Closed 27540.25. At the 18:00 reopen price lost 27516-27526 and held 27425-27458 (AH low 27448.25).",
+   "pivot": "Tuesday's upper distribution sits between 27516-27526 (new daily) and 27588-27622 (spike base and high). Primary distribution lower edge ≈ 27425-27458, arguably down to 27390-27400. 27240-27265 (new daily, includes Monday's high) = last line of defense for Tuesday's low.",
+   "higher": "While 27516-27526 holds, Tuesday's high stays in play. Sustained traction above 27588-27622 → supply ~27669 → 27695-27716 → 11/19 high 27838 (pace test) → 27953-27969.",
+   "lower": "Price sustaining below 27516-27526 traps the upper distribution — maybe the start of a reversal, but 'optimistic for bears'. Until sellers offer 27425-27458 (down to 27390-27400), bulls are fine. Below it there is little support in Tuesday's profile: 27313-27339 may help, then 27240-27265 must hold or buyers must protect Tuesday's low 27140.5; if not → 27080 → 26948-26969 → Monday's low 26893. This needs a real change in the level and direction of participation.",
+   "levels": [
+    {
+     "p": [
+      27953,
+      27969
+     ],
+     "label": "daily",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27838
+     ],
+     "label": "11/19 high · pace test",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      27695,
+      27716
+     ],
+     "label": "daily · supply ~27669 below",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27588,
+      27622
+     ],
+     "label": "weekly* · Tue spike / high 27613.25 · LAAF short B/B-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      27516,
+      27526
+     ],
+     "label": "daily (new) · weakness short B-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      27425,
+      27458
+     ],
+     "label": "weekly* · hold/LBAF long B-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      27390,
+      27400
+     ],
+     "label": "edge of Tue primary distribution",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27313,
+      27339
+     ],
+     "label": "weekly*",
+     "kind": "down"
+    },
+    {
+     "p": [
+      27240,
+      27265
+     ],
+     "label": "daily (new) · last line of defense long B-",
+     "kind": "down",
+     "strong": true
+    },
+    {
+     "p": [
+      27137,
+      27140.5
+     ],
+     "label": "Tue low / last week's high",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27080
+     ],
+     "label": "reference",
+     "kind": "down"
+    },
+    {
+     "p": [
+      26948,
+      26969
+     ],
+     "label": "weekly",
+     "kind": "down"
+    },
+    {
+     "p": [
+      26892.75
+     ],
+     "label": "Mon low",
+     "kind": "ref"
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "LAAF of Tuesday's spike (7423.25-7428.25)",
+   "dir": "short",
+   "tag": "C/C+ · 'barely worth rating' · tight leash, selling was absorbed at 7412-7420",
+   "gate": "look above and fail of Tue high 7428.25 / holding below the spike",
+   "tgt": "7412-7420 → 7399 → 7388-7396",
+   "stop": "sustained traction above Tuesday's high → 7436-7437",
+   "quote": "Short a LAAF of today's spike. This is barely worth rating. C/C+",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7423.25,
+     7428.25
+    ],
+    "tgt": [
+     [
+      7412,
+      7420
+     ],
+     7399,
+     [
+      7388,
+      7396
+     ]
+    ],
+    "invalid": [
+     7437
+    ],
+    "stop": [
+     7436.25
+    ],
+    "be": [
+     7420.25
+    ]
+   },
+   "risk": {
+    "entry": "7428.25",
+    "stop": "7436.25",
+    "stop_pts": "8",
+    "be": "7420.25",
+    "his": "7437",
+    "his_pts": "8.75",
+    "mic": "MES",
+    "ours": [
+     "12.5",
+     "25.0"
+    ],
+    "his_n": [
+     "11.4",
+     "22.9"
+    ],
+    "tgts": [
+     {
+      "p": "7412-7420",
+      "ours": "1.0",
+      "his": "0.9"
+     },
+     {
+      "p": "7399",
+      "ours": "3.7",
+      "his": "3.3"
+     },
+     {
+      "p": "7388-7396",
+      "ours": "4.0",
+      "his": "3.7"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "Persistent weakness below 7412-7420",
+   "dir": "short",
+   "tag": "C+/B- · needs 7412-7420 convincingly flipped to resistance",
+   "gate": "persistent weakness below 7412-7420 (flipped to resistance)",
+   "tgt": "7399 → 7388-7396",
+   "stop": "back above 7412-7420",
+   "quote": "Short persistent weakness below 7412-7420, looking for 7399 and 7388-7396. C+/B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7412,
+     7420
+    ],
+    "tgt": [
+     7399,
+     [
+      7388,
+      7396
+     ]
+    ],
+    "invalid": [
+     7428
+    ],
+    "stop": [
+     7420.0
+    ],
+    "be": [
+     7404.0
+    ]
+   },
+   "risk": {
+    "entry": "7412",
+    "stop": "7420",
+    "stop_pts": "8",
+    "be": "7404",
+    "his": "7428",
+    "his_pts": "16",
+    "mic": "MES",
+    "ours": [
+     "12.5",
+     "25.0"
+    ],
+    "his_n": [
+     "6.2",
+     "12.5"
+    ],
+    "tgts": [
+     {
+      "p": "7399",
+      "ours": "1.6",
+      "his": "0.8"
+     },
+     {
+      "p": "7388-7396",
+      "ours": "2.0",
+      "his": "1.0"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es3",
+   "instrument": "ES",
+   "name": "Hold of 7388-7396 (as high as 7399)",
+   "dir": "long",
+   "tag": "B- · his favored dip-buy area while it holds",
+   "gate": "a hold of 7388-7396, as high as 7399",
+   "tgt": "7412-7420 → Tue spike 7423.25-7428.25 → 7436-7437",
+   "stop": "traction below 7388-7396 and Monday's spike 7379.5-7383.75",
+   "quote": "Long a hold of 7388-7396 (as high as 7399). B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7388,
+     7399
+    ],
+    "tgt": [
+     [
+      7412,
+      7420
+     ],
+     [
+      7423.25,
+      7428.25
+     ],
+     [
+      7436,
+      7437
+     ]
+    ],
+    "invalid": [
+     7379
+    ],
+    "stop": [
+     7391.0
+    ],
+    "be": [
+     7407.0
+    ]
+   },
+   "risk": {
+    "entry": "7399",
+    "stop": "7391",
+    "stop_pts": "8",
+    "be": "7407",
+    "his": "7379",
+    "his_pts": "20",
+    "mic": "MES",
+    "ours": [
+     "12.5",
+     "25.0"
+    ],
+    "his_n": [
+     "5.0",
+     "10.0"
+    ],
+    "tgts": [
+     {
+      "p": "7412-7420",
+      "ours": "1.6",
+      "his": "0.7"
+     },
+     {
+      "p": "7423.25-7428.25",
+      "ours": "3.0",
+      "his": "1.2"
+     },
+     {
+      "p": "7436-7437",
+      "ours": "4.6",
+      "his": "1.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es4",
+   "instrument": "ES",
+   "name": "Persistent weakness below 7388-7396 (traction below Monday's spike)",
+   "dir": "short",
+   "tag": "C+ · only good with traction below 7379.5-7383.75 · needs sell-side volume",
+   "gate": "persistent weakness below 7388-7396 with traction below Monday's spike 7379.5-7383.75",
+   "tgt": "Tue low 7359.25 → the 7330s → 7308-7322",
+   "stop": "reclaim of 7388-7396",
+   "quote": "Short persistent weakness below 7388-7396. This trade needs traction below yesterday's spike (7379.5-7383.75) to be any good. C+",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7379.5,
+     7388
+    ],
+    "tgt": [
+     7359.25,
+     [
+      7330,
+      7334
+     ],
+     [
+      7308,
+      7322
+     ]
+    ],
+    "invalid": [
+     7399
+    ],
+    "stop": [
+     7387.5
+    ],
+    "be": [
+     7371.5
+    ]
+   },
+   "risk": {
+    "entry": "7379.5",
+    "stop": "7387.5",
+    "stop_pts": "8",
+    "be": "7371.5",
+    "his": "7399",
+    "his_pts": "19.5",
+    "mic": "MES",
+    "ours": [
+     "12.5",
+     "25.0"
+    ],
+    "his_n": [
+     "5.1",
+     "10.3"
+    ],
+    "tgts": [
+     {
+      "p": "7359.25",
+      "ours": "2.5",
+      "his": "1.0"
+     },
+     {
+      "p": "7330-7334",
+      "ours": "5.7",
+      "his": "2.3"
+     },
+     {
+      "p": "7308-7322",
+      "ours": "7.2",
+      "his": "2.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "LAAF of Tuesday's high 27613.25",
+   "dir": "short",
+   "tag": "B/B- · May low · spike inside 27588-27622",
+   "gate": "look above and fail of Tue high 27613.25 (27588-27622)",
+   "tgt": "27516-27526 → monitor for continuation",
+   "stop": "sustained traction above 27588-27622 → 27669 → 27695-27716",
+   "quote": "Short a LAAF of today's high, targeting 27516-27526 and monitoring for continuation from there. B/B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27588,
+     27622
+    ],
+    "tgt": [
+     [
+      27516,
+      27526
+     ],
+     [
+      27425,
+      27458
+     ]
+    ],
+    "invalid": [
+     27669
+    ],
+    "stop": [
+     27659.75
+    ],
+    "be": [
+     27566.75
+    ]
+   },
+   "risk": {
+    "entry": "27613.2",
+    "stop": "27659.8",
+    "stop_pts": "46.5",
+    "be": "27566.8",
+    "his": "27669",
+    "his_pts": "55.75",
+    "mic": "MNQ",
+    "ours": [
+     "5.4",
+     "10.8"
+    ],
+    "his_n": [
+     "4.5",
+     "9.0"
+    ],
+    "tgts": [
+     {
+      "p": "27516-27526",
+      "ours": "1.9",
+      "his": "1.6"
+     },
+     {
+      "p": "27425-27458",
+      "ours": "3.3",
+      "his": "2.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "Persistent weakness below 27516-27526",
+   "dir": "short",
+   "tag": "B- · already played at the 18:00 open, stays valid",
+   "gate": "persistent weakness below 27516-27526 (upper distribution trapped)",
+   "tgt": "27425-27458",
+   "stop": "back above 27516-27526",
+   "quote": "Short persistent weakness below 27516-27526, looking for 27425-27458. This just played out at the 6pm open as of the time of this writing but should remain valid. B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27516,
+     27526
+    ],
+    "tgt": [
+     [
+      27425,
+      27458
+     ]
+    ],
+    "invalid": [
+     27588
+    ],
+    "stop": [
+     27562.5
+    ],
+    "be": [
+     27469.5
+    ]
+   },
+   "risk": {
+    "entry": "27516",
+    "stop": "27562.5",
+    "stop_pts": "46.5",
+    "be": "27469.5",
+    "his": "27588",
+    "his_pts": "72",
+    "mic": "MNQ",
+    "ours": [
+     "5.4",
+     "10.8"
+    ],
+    "his_n": [
+     "3.5",
+     "6.9"
+    ],
+    "tgts": [
+     {
+      "p": "27425-27458",
+      "ours": "1.2",
+      "his": "0.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq3",
+   "instrument": "NQ",
+   "name": "Hold / LBAF of 27425-27458",
+   "dir": "long",
+   "tag": "B- · already played at the 18:00 open, stays valid",
+   "gate": "hold or look below and fail of 27425-27458 (edge down to 27390-27400)",
+   "tgt": "27516-27526",
+   "stop": "sustained traction and offers below 27390",
+   "quote": "Long a hold/LBAF of 27425-27458, targeting a rotation back to 27516-27526. This also effectively played out right at the 6pm open but remains valid. B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27425,
+     27458
+    ],
+    "tgt": [
+     [
+      27516,
+      27526
+     ],
+     [
+      27588,
+      27622
+     ]
+    ],
+    "invalid": [
+     27390
+    ],
+    "stop": [
+     27378.5
+    ],
+    "be": [
+     27471.5
+    ]
+   },
+   "risk": {
+    "entry": "27425",
+    "stop": "27378.5",
+    "stop_pts": "46.5",
+    "be": "27471.5",
+    "his": "27390",
+    "his_pts": "35",
+    "mic": "MNQ",
+    "ours": [
+     "5.4",
+     "10.8"
+    ],
+    "his_n": [
+     "7.1",
+     "14.3"
+    ],
+    "tgts": [
+     {
+      "p": "27516-27526",
+      "ours": "2.0",
+      "his": "2.6"
+     },
+     {
+      "p": "27588-27622",
+      "ours": "3.5",
+      "his": "4.7"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq4",
+   "instrument": "NQ",
+   "name": "Persistent weakness below 27425-27458 (offers below 27390)",
+   "dir": "short",
+   "tag": "B- · only good with sustained traction and offers below 27390",
+   "gate": "persistent weakness below 27425-27458 with sustained traction and offers below 27390",
+   "tgt": "27313-27339 → 27240-27265",
+   "stop": "reclaim of 27425-27458",
+   "quote": "Short persistent weakness below 27425-27458. This trade is only good with sustained traction and offers below 27390. B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27390,
+     27425
+    ],
+    "tgt": [
+     [
+      27313,
+      27339
+     ],
+     [
+      27240,
+      27265
+     ]
+    ],
+    "invalid": [
+     27458
+    ],
+    "stop": [
+     27436.5
+    ],
+    "be": [
+     27343.5
+    ]
+   },
+   "risk": {
+    "entry": "27390",
+    "stop": "27436.5",
+    "stop_pts": "46.5",
+    "be": "27343.5",
+    "his": "27458",
+    "his_pts": "68",
+    "mic": "MNQ",
+    "ours": [
+     "5.4",
+     "10.8"
+    ],
+    "his_n": [
+     "3.7",
+     "7.4"
+    ],
+    "tgts": [
+     {
+      "p": "27313-27339",
+      "ours": "1.1",
+      "his": "0.8"
+     },
+     {
+      "p": "27240-27265",
+      "ours": "2.7",
+      "his": "1.8"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq5",
+   "instrument": "NQ",
+   "name": "Hold / LBAF of 27240-27260 (last line of defense)",
+   "dir": "long",
+   "tag": "B- · protects Tuesday's low · some demand just below",
+   "gate": "hold or look below and fail of 27240-27260 (Monday's high; demand just below)",
+   "tgt": "27313-27339 → 27425-27458",
+   "stop": "Tuesday's low 27140.5 not protected → 27080 → 26948-26969",
+   "quote": "I generally see 27240-27260 as a bit of a last line of defense for buyers to protect today's low, with some demand just below there. A hold or LBAF can be a valid \"last line of defense\" long. B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27240,
+     27265
+    ],
+    "tgt": [
+     [
+      27313,
+      27339
+     ],
+     [
+      27425,
+      27458
+     ]
+    ],
+    "invalid": [
+     27140
+    ],
+    "stop": [
+     27193.5
+    ],
+    "be": [
+     27286.5
+    ]
+   },
+   "risk": {
+    "entry": "27240",
+    "stop": "27193.5",
+    "stop_pts": "46.5",
+    "be": "27286.5",
+    "his": "27140",
+    "his_pts": "100",
+    "mic": "MNQ",
+    "ours": [
+     "5.4",
+     "10.8"
+    ],
+    "his_n": [
+     "2.5",
+     "5.0"
+    ],
+    "tgts": [
+     {
+      "p": "27313-27339",
+      "ours": "1.6",
+      "his": "0.7"
+     },
+     {
+      "p": "27425-27458",
+      "ours": "4.0",
+      "his": "1.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 5.39,
+  "NQ": 30.95
+ },
+ "stop_floor": {
+  "ES": 8.0,
+  "NQ": 46.5
+ }
+}
