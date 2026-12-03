@@ -1,0 +1,792 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-03",
+ "status": "draft",
+ "notes": "He gives almost no grades: 'I'm largely refraining from assigning grades to tonight's setups given how much has already transpired in the early overnight session. Frankly, I don't find the prospective setups particularly compelling anyway.' Only one grade: the ES LAAF of Wednesday's high, B/B- (it was A/A+ before the overnight drop). He says he will change setups in the premarket update — read it before you trade.",
+ "bias": "'Buyer exhaustion, long liquidation, and the burden of proof on sellers.' Wednesday gave more proof of upside fatigue: ES failed three times at 7438 (a very poor high), NQ made an inside day and never went back to Tuesday's high. He bought puts near 3:50 pm. But the structure did not change, and daily one-time-framing up is still intact (only RTH counts). At the 18:00 reopen both dropped through Wednesday's RTH low and the overnight low. He separates three things: tired buyers, longs that liquidate, and fresh shorts. The first two do not prove the third. An early Asia liquidation can make the market stronger. Sellers must now follow through in RTH.",
+ "wildcard": "The overnight drop happened before he finished the letter, and price moved again after it. At 20:50 ET ES was back at 7404.75 (above 7388-7396) and NQ was at 27459.75 (already at the top of 27425-27458). He wrote with NQ near 27339. If sellers cannot use this liquidation, 'buyers are likely to be emboldened': ES above 7436-7438 has 'no excuse' not to squeeze to 7461-7469.",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Wed: ON 7380.5-7438.25. Opened 7405, low 7393 at 09:40 (7388-7396 held), high 7438.25 at 09:55 (same price as the overnight high), then 7396-7430 until midday, a second push to 7437.25 at 12:30, a slow afternoon at 7419-7434, and a drop in the last 30 minutes. Closed 7414. Poor high: two touches of 7438.25 and one of 7437.25. At the 18:00 reopen: straight down to 7375.5 (below the RTH low and the overnight low), then back to 7404.75 by 20:50 ET.",
+   "pivot": "7388-7396 is 'the major decision point'. Monday's spike 7379.5-7383.75 sits below it. The overnight low 7375.5 is just under the spike.",
+   "higher": "Reclaim 7388-7396 → 7412-7420 is a magnet → 7436-7438 (poor high: watch for a LAAF short back to 7412-7420, then 7388-7396). If buyers reclaim the upper distribution, they 'REALLY have no excuse' not to squeeze above 7436-7438 → 7461-7469 (bigger test).",
+   "lower": "Hold below 7388-7396 and sustained traction below 7379.5-7383.75 → Tuesday's low 7359.25 → 'a relatively clean shot' to the 7330s and 7308-7322. Sellers still have not initiated lower in RTH; the Asia liquidation 'doesn't count'.",
+   "levels": [
+    {
+     "p": [
+      7490,
+      7504
+     ],
+     "label": "weekly*",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7461,
+      7469
+     ],
+     "label": "weekly* · bigger test · LAAF monitor",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7436,
+      7438
+     ],
+     "label": "daily · Wed poor high 7438.25 · LAAF short B/B-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7412,
+      7420
+     ],
+     "label": "weekly · magnet",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      7388,
+      7396
+     ],
+     "label": "weekly* · major decision point · Wed low 7393",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7379.5,
+      7383.75
+     ],
+     "label": "Mon spike · ON low 7375.5 just below",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7359.25
+     ],
+     "label": "Tue low",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7346
+     ],
+     "label": "weekly",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7330,
+      7334
+     ],
+     "label": "the 7330s",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7308,
+      7322
+     ],
+     "label": "weekly*",
+     "kind": "down",
+     "strong": true
+    },
+    {
+     "p": [
+      7264,
+      7269
+     ],
+     "label": "daily",
+     "kind": "down"
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Wed: ON 27233.75-27544.25. Opened 27383, high 27553 at 09:55, low 27239 at 10:25 (inside 27240-27265), then a slow climb to 27541 at 12:30 and 27539 in the afternoon; no traction above 27516-27526. Dropped in the last 30 minutes, closed 27414.75. Inside day (Tue 27140.5-27613.25). At the 18:00 reopen: down to 27193 (a little below the July ETH low 27201.5), then up to 27459.75 by 20:50 ET.",
+   "pivot": "27240-27265 and 27313-27339 are the most informative for the immediate auction. 27201.5 (July ETH low) held from above so far; the swing high failed at the May low 27613. Honorable mention: 27380-27390.",
+   "higher": "Firm reclaim of 27240-27265 and 27313-27339 → 27425-27458 (as high as 27469) for a decision; watch for a failed reclaim at 27380-27390 on the way. Inflection lower from 27425-27458 → 27380-27390 → 27313-27339. Sustained traction above 27425-27458 → Wednesday's high 27553 → Tuesday's high 27613.",
+   "lower": "Offer 27240-27265 from below and sustained traction through the overnight low near 27201.5 → Tuesday's low 27140.5 (just above last week's high 27137) → 27057-27069 (honorable mention) → 26948-26969 → Monday's low 26893.",
+   "levels": [
+    {
+     "p": [
+      27695,
+      27716
+     ],
+     "label": "daily",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27588,
+      27622
+     ],
+     "label": "weekly* · Tue high 27613.25 · LAAF (tempered)",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      27553
+     ],
+     "label": "Wed high",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27516,
+      27526
+     ],
+     "label": "daily · no traction above on Wed",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27425,
+      27469
+     ],
+     "label": "weekly* 27425-58, to 27469 · decision · short / LAAF",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      27380,
+      27390
+     ],
+     "label": "honorable mention · failed-reclaim short",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      27313,
+      27339
+     ],
+     "label": "weekly* · higher-low long",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      27240,
+      27265
+     ],
+     "label": "daily · retest long · Wed low 27239",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      27201.5
+     ],
+     "label": "July ETH low · ON low 27193",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27137
+     ],
+     "label": "last week's high · Tue low 27140.5",
+     "kind": "down",
+     "strong": true
+    },
+    {
+     "p": [
+      27057,
+      27069
+     ],
+     "label": "honorable mention",
+     "kind": "down"
+    },
+    {
+     "p": [
+      26948,
+      26969
+     ],
+     "label": "weekly",
+     "kind": "down"
+    },
+    {
+     "p": [
+      26893
+     ],
+     "label": "Mon low",
+     "kind": "ref"
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "Higher low back above 7388-7396 (LBAF of Wed low)",
+   "dir": "long",
+   "tag": "no grade · 'more safely played as a higher low'",
+   "gate": "LBAF of Wed low 7393 is attempting; safer: a higher low back above 7388-7396",
+   "tgt": "7412-7420 (magnet) → 7436-7438",
+   "stop": "hold below 7388-7396 with traction below 7379.5-7383.75",
+   "quote": "A long on a LBAF of today's low is attempting to play out. This is more safely played as a higher low back above 7388-7396.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7388,
+     7396
+    ],
+    "tgt": [
+     [
+      7412,
+      7420
+     ],
+     [
+      7436,
+      7438
+     ]
+    ],
+    "invalid": [
+     7379.5
+    ],
+    "stop": [
+     7389.5
+    ],
+    "be": [
+     7402.5
+    ]
+   },
+   "risk": {
+    "entry": "7396",
+    "stop": "7389.5",
+    "stop_pts": "6.5",
+    "be": "7402.5",
+    "his": "7379.5",
+    "his_pts": "16.5",
+    "mic": "MES",
+    "ours": [
+     "15.4",
+     "30.8"
+    ],
+    "his_n": [
+     "6.1",
+     "12.1"
+    ],
+    "tgts": [
+     {
+      "p": "7412-7420",
+      "ours": "2.5",
+      "his": "1.0"
+     },
+     {
+      "p": "7436-7438",
+      "ours": "6.2",
+      "his": "2.4"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "LAAF of Wednesday's poor high 7438.25",
+   "dir": "short",
+   "tag": "B/B- · was A/A+ before the Asia liquidation",
+   "gate": "look above and fail of Wed high 7438.25 (7436-7438)",
+   "tgt": "7412-7420 → 7388-7396",
+   "stop": "buyers squeeze above 7436-7438 → 7461-7469",
+   "quote": "A short on a LAAF of today's high would have been my highest-rated prospective setup for tomorrow, probably an A/A+. However, this early Asia session liquidation materially changes the context and drops the grade to something like a B/B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7436,
+     7438.25
+    ],
+    "tgt": [
+     [
+      7412,
+      7420
+     ],
+     [
+      7388,
+      7396
+     ]
+    ],
+    "invalid": [
+     7461
+    ],
+    "stop": [
+     7444.75
+    ],
+    "be": [
+     7431.75
+    ]
+   },
+   "risk": {
+    "entry": "7438.25",
+    "stop": "7444.75",
+    "stop_pts": "6.5",
+    "be": "7431.75",
+    "his": "7461",
+    "his_pts": "22.75",
+    "mic": "MES",
+    "ours": [
+     "15.4",
+     "30.8"
+    ],
+    "his_n": [
+     "4.4",
+     "8.8"
+    ],
+    "tgts": [
+     {
+      "p": "7412-7420",
+      "ours": "2.8",
+      "his": "0.8"
+     },
+     {
+      "p": "7388-7396",
+      "ours": "6.5",
+      "his": "1.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es3",
+   "instrument": "ES",
+   "name": "Breakdown below 7388-7396",
+   "dir": "short",
+   "tag": "no grade · 'considerable risk' · implied by commentary",
+   "gate": "hold below 7388-7396 and sustained traction below 7379.5-7383.75",
+   "tgt": "Tue low 7359.25 → the 7330s → 7308-7322",
+   "stop": "reclaim of 7388-7396",
+   "quote": "Breakdown shorts below 7388-7396 are implied by the commentary but carry considerable risk, particularly given the liquidation that has already occurred.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7379.5,
+     7388
+    ],
+    "tgt": [
+     7359.25,
+     [
+      7330,
+      7334
+     ],
+     [
+      7308,
+      7322
+     ]
+    ],
+    "invalid": [
+     7396
+    ],
+    "stop": [
+     7386.0
+    ],
+    "be": [
+     7373.0
+    ]
+   },
+   "risk": {
+    "entry": "7379.5",
+    "stop": "7386",
+    "stop_pts": "6.5",
+    "be": "7373",
+    "his": "7396",
+    "his_pts": "16.5",
+    "mic": "MES",
+    "ours": [
+     "15.4",
+     "30.8"
+    ],
+    "his_n": [
+     "6.1",
+     "12.1"
+    ],
+    "tgts": [
+     {
+      "p": "7359.25",
+      "ours": "3.1",
+      "his": "1.2"
+     },
+     {
+      "p": "7330-7334",
+      "ours": "7.0",
+      "his": "2.8"
+     },
+     {
+      "p": "7308-7322",
+      "ours": "8.8",
+      "his": "3.5"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "Retest of 27240-27265",
+   "dir": "long",
+   "tag": "no grade · 'reasonable'",
+   "gate": "retest and hold of 27240-27265 (LBAF of Wed low 27239 already played)",
+   "tgt": "27313-27339 → 27380-27390 → 27425-27458",
+   "stop": "sustained traction through the ON low near 27201.5",
+   "quote": "A long on a LBAF of today's low has already played out and is active. At this point, looking for a long on a retest of 27240-27265 is reasonable.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27240,
+     27265
+    ],
+    "tgt": [
+     [
+      27313,
+      27339
+     ],
+     [
+      27380,
+      27390
+     ],
+     [
+      27425,
+      27458
+     ]
+    ],
+    "invalid": [
+     27193
+    ],
+    "stop": [
+     27226.25
+    ],
+    "be": [
+     27303.75
+    ]
+   },
+   "risk": {
+    "entry": "27265",
+    "stop": "27226.2",
+    "stop_pts": "38.75",
+    "be": "27303.8",
+    "his": "27193",
+    "his_pts": "72",
+    "mic": "MNQ",
+    "ours": [
+     "6.5",
+     "12.9"
+    ],
+    "his_n": [
+     "3.5",
+     "6.9"
+    ],
+    "tgts": [
+     {
+      "p": "27313-27339",
+      "ours": "1.2",
+      "his": "0.7"
+     },
+     {
+      "p": "27380-27390",
+      "ours": "3.0",
+      "his": "1.6"
+     },
+     {
+      "p": "27425-27458",
+      "ours": "4.1",
+      "his": "2.2"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "Higher low back above 27313-27339",
+   "dir": "long",
+   "tag": "no grade · 'much like today'",
+   "gate": "a higher low back above 27313-27339",
+   "tgt": "27380-27390 → 27425-27458 (as high as 27469)",
+   "stop": "back below 27313-27339 → 27240-27265",
+   "quote": "A higher low back above 27313-27339 can also provide a long opportunity, much like today.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27313,
+     27339
+    ],
+    "tgt": [
+     [
+      27380,
+      27390
+     ],
+     [
+      27425,
+      27458
+     ]
+    ],
+    "invalid": [
+     27265
+    ],
+    "stop": [
+     27300.25
+    ],
+    "be": [
+     27377.75
+    ]
+   },
+   "risk": {
+    "entry": "27339",
+    "stop": "27300.2",
+    "stop_pts": "38.75",
+    "be": "27377.8",
+    "his": "27265",
+    "his_pts": "74",
+    "mic": "MNQ",
+    "ours": [
+     "6.5",
+     "12.9"
+    ],
+    "his_n": [
+     "3.4",
+     "6.8"
+    ],
+    "tgts": [
+     {
+      "p": "27380-27390",
+      "ours": "1.1",
+      "his": "0.6"
+     },
+     {
+      "p": "27425-27458",
+      "ours": "2.2",
+      "his": "1.2"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq3",
+   "instrument": "NQ",
+   "name": "Failed reclaim at 27380-27390",
+   "dir": "short",
+   "tag": "no grade · monitor",
+   "gate": "failed reclaim of 27313-27339 into 27380-27390",
+   "tgt": "at least 27313-27339",
+   "stop": "acceptance above 27380-27390 → 27425-27458",
+   "quote": "I would monitor 27380-27390 for a potential failed reclaim short back to at least 27313-27339.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27380,
+     27390
+    ],
+    "tgt": [
+     [
+      27313,
+      27339
+     ]
+    ],
+    "invalid": [
+     27425
+    ],
+    "stop": [
+     27418.75
+    ],
+    "be": [
+     27341.25
+    ]
+   },
+   "risk": {
+    "entry": "27380",
+    "stop": "27418.8",
+    "stop_pts": "38.75",
+    "be": "27341.2",
+    "his": "27425",
+    "his_pts": "45",
+    "mic": "MNQ",
+    "ours": [
+     "6.5",
+     "12.9"
+    ],
+    "his_n": [
+     "5.6",
+     "11.1"
+    ],
+    "tgts": [
+     {
+      "p": "27313-27339",
+      "ours": "1.1",
+      "his": "0.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq4",
+   "instrument": "NQ",
+   "name": "Short 27425-27458 / LAAF into 27469",
+   "dir": "short",
+   "tag": "no grade · 'would also consider'",
+   "gate": "inflection lower from 27425-27458, perhaps a LAAF into the 27469 area",
+   "tgt": "27380-27390 → 27313-27339",
+   "stop": "sustained traction above 27425-27458 → Wed high 27553 → 27613",
+   "quote": "I would also consider a short in the 27425-27458 range, perhaps on a LAAF into the 27469 area.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27425,
+     27469
+    ],
+    "tgt": [
+     [
+      27380,
+      27390
+     ],
+     [
+      27313,
+      27339
+     ]
+    ],
+    "invalid": [
+     27516
+    ],
+    "stop": [
+     27496.75
+    ],
+    "be": [
+     27419.25
+    ]
+   },
+   "risk": {
+    "entry": "27458",
+    "stop": "27496.8",
+    "stop_pts": "38.75",
+    "be": "27419.2",
+    "his": "27516",
+    "his_pts": "58",
+    "mic": "MNQ",
+    "ours": [
+     "6.5",
+     "12.9"
+    ],
+    "his_n": [
+     "4.3",
+     "8.6"
+    ],
+    "tgts": [
+     {
+      "p": "27380-27390",
+      "ours": "1.8",
+      "his": "1.2"
+     },
+     {
+      "p": "27313-27339",
+      "ours": "3.1",
+      "his": "2.1"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq5",
+   "instrument": "NQ",
+   "name": "LAAF of Wed high 27553 or Tue high 27613.25",
+   "dir": "short",
+   "tag": "no grade · 'temper my enthusiasm' — that high after an Asia liquidation is a bullish look",
+   "gate": "look above and fail of Wed high 27553 or Tue high 27613.25 (27588-27622)",
+   "tgt": "27516-27526 → 27425-27458",
+   "stop": "sustained traction above 27588-27622 → 27695-27716",
+   "quote": "Given the importance of 27588-27622, I think we can still be open to a LAAF of today's or yesterday's high. However, trading that high following this early Asia liquidation break would be a pretty bullish look, so I would temper my enthusiasm for this trade.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27553,
+     27622
+    ],
+    "tgt": [
+     [
+      27516,
+      27526
+     ],
+     [
+      27425,
+      27458
+     ]
+    ],
+    "invalid": [
+     27669
+    ],
+    "stop": [
+     27652.0
+    ],
+    "be": [
+     27574.5
+    ]
+   },
+   "risk": {
+    "entry": "27613.2",
+    "stop": "27652",
+    "stop_pts": "38.75",
+    "be": "27574.5",
+    "his": "27669",
+    "his_pts": "55.75",
+    "mic": "MNQ",
+    "ours": [
+     "6.5",
+     "12.9"
+    ],
+    "his_n": [
+     "4.5",
+     "9.0"
+    ],
+    "tgts": [
+     {
+      "p": "27516-27526",
+      "ours": "2.3",
+      "his": "1.6"
+     },
+     {
+      "p": "27425-27458",
+      "ours": "4.0",
+      "his": "2.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 4.38,
+  "NQ": 25.86
+ },
+ "stop_floor": {
+  "ES": 6.5,
+  "NQ": 38.75
+ }
+}
