@@ -3,10 +3,10 @@ import charts, pandas as pd
 tz = "America/New_York"
 ES, NQ = charts.load_1h("ES"), charts.load_1h("NQ")
 ES5, NQ5 = charts.load("ES"), charts.load("NQ")
-s = pd.Timestamp("2026-11-16 09:30", tz=tz); e = pd.Timestamp("2026-12-02 16:15", tz=tz)
+s = pd.Timestamp("2026-11-16 09:30", tz=tz); e = pd.Timestamp("2026-12-03 16:15", tz=tz)
 w7 = ("wk 11/16", pd.Timestamp("2026-11-15 18:00", tz=tz), pd.Timestamp("2026-11-20 16:00", tz=tz))
 w8 = ("wk 11/23", pd.Timestamp("2026-11-22 18:00", tz=tz), pd.Timestamp("2026-11-27 13:00", tz=tz))
-w9 = ("Mon-Wed", pd.Timestamp("2026-11-29 18:00", tz=tz), e)
+w9 = ("Mon-Thu", pd.Timestamp("2026-11-29 18:00", tz=tz), e)
 
 es_lv = [
  {"p":[7593,7600],"label":"","kind":"up"},
@@ -36,9 +36,10 @@ es_marks = [
  {"t":pd.Timestamp("2026-11-27 12:55",tz=tz),"y":7320.5,"label":"FRI: gap held 7222.75 → spike 7320.5, new week high","dy":268,"dx":-95},
  {"t":pd.Timestamp("2026-11-30 15:50",tz=tz),"y":7383.75,"label":"MON 11/30: box 7314.5-7383.75, spike rejected at the 200d SMA","dy":150,"dx":-80},
  {"t":pd.Timestamp("2026-12-01 15:45",tz=tz),"y":7428.25,"label":"TUE 12/1: new distribution 7399-7428, low volume","dy":58,"dx":-75},
- {"t":pd.Timestamp("2026-12-02 09:55",tz=tz),"y":7438.25,"label":"WED 12/2: 3 fails at 7438 (poor high); 7388-96 held","dy":205,"dx":-80}]
+ {"t":pd.Timestamp("2026-12-02 09:55",tz=tz),"y":7438.25,"label":"WED 12/2: 3 fails at 7438 (poor high); 7388-96 held","dy":172,"dx":-95},
+ {"t":pd.Timestamp("2026-12-03 07:55",tz=tz),"y":7315.5,"label":"THU 12/3: ON flush to 7315.5, back to 7432; daily balance","dy":-90,"dx":-95}]
 charts.weekly("ES", es_lv, ES, s, e, "charts/2026-W49_ES_weekly.png",
-              "ES weekly  ·  11/16 – Wed 12/2  ·  week of 11/29 plan", profile_ranges=[w8, w9], marks=es_marks, d5prof=ES5)
+              "ES weekly  ·  11/16 – Thu 12/3  ·  week of 11/29 plan", profile_ranges=[w8, w9], marks=es_marks, d5prof=ES5)
 
 nq_lv = [
  {"p":[28200,28233],"label":"failed-reclaim monitor","kind":"up","strong":True},
@@ -70,7 +71,8 @@ nq_marks = [
  {"t":pd.Timestamp("2026-11-27 12:55",tz=tz),"y":26816.0,"label":"FRI: gap held 26208.5 → spike 26816 (weekly VPOC); no new week high","dy":1250,"dx":-80},
  {"t":pd.Timestamp("2026-11-30 15:50",tz=tz),"y":27239.5,"label":"MON 11/30: above 27137 and 27201.5, closed back below; box 26893-27239.5","dy":640,"dx":-85},
  {"t":pd.Timestamp("2026-12-01 15:45",tz=tz),"y":27613.25,"label":"TUE 12/1: held 27137 → 27613 (May low)","dy":100,"dx":-75},
- {"t":pd.Timestamp("2026-12-02 10:25",tz=tz),"y":27239.0,"label":"WED 12/2: inside day 27239-27553; 27240-65 held","dy":-300,"dx":-120}]
+ {"t":pd.Timestamp("2026-12-02 10:25",tz=tz),"y":27239.0,"label":"WED 12/2: inside day 27239-27553; 27240-65 held","dy":-300,"dx":-120},
+ {"t":pd.Timestamp("2026-12-03 12:50",tz=tz),"y":27792.75,"label":"THU 12/3: ON low 27012 → week high 27792.75","dy":560,"dx":-90}]
 charts.weekly("NQ", nq_lv, NQ, s, e, "charts/2026-W49_NQ_weekly.png",
-              "NQ weekly  ·  11/16 – Wed 12/2  ·  week of 11/29 plan", profile_ranges=[w8, w9], marks=nq_marks, d5prof=NQ5)
+              "NQ weekly  ·  11/16 – Thu 12/3  ·  week of 11/29 plan", profile_ranges=[w8, w9], marks=nq_marks, d5prof=NQ5)
 print("ok")
