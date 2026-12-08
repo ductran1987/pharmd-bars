@@ -1,0 +1,541 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-08",
+ "status": "draft",
+ "notes": "FOMC is this week. Only five graded setups. 'Breakdown shorts and reclaim longs are implied on both indices, but I'm generally not a fan of these setups.' His SPX and chart pictures are not in the email text.",
+ "bias": "Sellers took control on Monday and reached every first downside target of the weekly plan: ES 7240-7247 and 7214-7223; NQ Friday's low, 26669-26718, 26504-26569 and 26369-26408. 'Congratulations, sellers, but now comes the real test.' Both are now at higher-timeframe areas where buyers can try to make a higher low, and both left poor lows — watch for a LBAF. But: 'sellers must still be presumed to be in control below last week's lows'. 'Arriving at these areas and actually establishing higher lows are, of course, two very different things.'",
+ "wildcard": "A break of Monday's low with continuation is plain bearish continuation: ES → 7177-7182 and the important 7140-7152; NQ → 26146-26208 and maybe 25931-25969. NQ may act as a balance day (26369-26408 to 26669-26718, center 26504-26569), not a double distribution — so 26504-26569 may not hold as resistance.",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Mon: ON 7264-7331. Sunday rally to 7331 at 18:50 (7308-7322 rejected), low 7264 at 20:10 (the daily 7264-7269: a LBAF of Friday's low), then sold again before the open. Opened 7268.5 below Friday's low, high 7277 at 09:35 (1.25 under last week's low 7278.25), then lower all day: 7216 by 11:30, 7209.75, 7210, and 7209.5 at 14:55. Closed 7231.5. A double distribution down, split at 7240-7247. Very poor low (7209.5-7210 four times).",
+   "pivot": "7240-7247 separates Monday's two distributions — his starting point. Supply at 7254-7258 above it. Monday's high 7277 and last week's low 7278.25 are the first real reclaim.",
+   "higher": "Hold above 7240-7247 after clearing 7254-7258 → 7264-7269. A firm reclaim of Monday's high and last week's low → 7308-7322 (respect a rejection). A firm reclaim of 7308-7322 = meaningful for a bigger-picture higher low → 7346-7350 → 7388-7396.",
+   "lower": "Hold below 7240-7247 (incl. a LAAF) → 7214-7223 → Monday's low 7209.5; watch for a LBAF there, back to 7240-7247. Break of the low with continuation → 7177-7182 → 7140-7152. Any reversal from there must reclaim Monday's low and 7214-7223.",
+   "levels": [
+    {
+     "p": [
+      7346,
+      7350
+     ],
+     "label": "weekly",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7308,
+      7322
+     ],
+     "label": "weekly* · firm reclaim = meaningful",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7277,
+      7278.25
+     ],
+     "label": "Mon high 7277 · last wk low 7278.25 · LAAF short B-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7264,
+      7269
+     ],
+     "label": "daily · Mon ON low 7264",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7254,
+      7258
+     ],
+     "label": "supply",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7240,
+      7247
+     ],
+     "label": "weekly · splits Mon's distributions · fail/LAAF short B-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7214,
+      7223
+     ],
+     "label": "weekly* · top of the higher-low zone",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7209.5
+     ],
+     "label": "Mon low · poor · LBAF long B/B-",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7177,
+      7182
+     ],
+     "label": "weekly · bottom of the higher-low zone",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7140,
+      7152
+     ],
+     "label": "weekly* · last line of defense",
+     "kind": "down",
+     "strong": true
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Mon: ON 26580.75-27120. Two-way trade between 26869-26883 and 27069-27083 on Sunday night, then trapped below 26948-26969 and sold to 26580.75 before the open. Opened 26599, first-bar low 26410.25, high 26679 at 10:10 (inside 26669-26718), then lower: 26373.5 at 13:00, 26378.75 at 14:30. Closed 26490.75. 26504-26569 was resistance all afternoon. The low held inside 26369-26408. Poor low.",
+   "pivot": "26504-26569 (he narrows it to 26521-26530) is the center. His lean: a balance between 26369-26408 and 26669-26718, not a double distribution.",
+   "higher": "Hold of 26369-26408 or (better) a LBAF of Monday's low → 26504-26569 → 26635 (honorable mention) → Monday's high 26679. Watch for a LAAF of that high or a rejection inside 26669-26718. A break of 26669-26718 with continuation → Friday's low 26818.75 → 26869-26883; a firm reclaim of that → 26948-26969; acceptance above it 'would go a long way toward solidifying a higher low'.",
+   "lower": "A rejection at 26504-26569 keeps 26369-26408 and Monday's low in play (LBAF watch). Break of the low with continuation → 26146-26208 → potentially 25931-25969.",
+   "levels": [
+    {
+     "p": [
+      26948,
+      26969
+     ],
+     "label": "weekly · acceptance above = higher low",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26869,
+      26883
+     ],
+     "label": "daily",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26818.75
+     ],
+     "label": "Fri low = last wk RTH low",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26669,
+      26718
+     ],
+     "label": "weekly* · Mon high 26679 · LAAF short B/B+",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      26635
+     ],
+     "label": "honorable mention",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26504,
+      26569
+     ],
+     "label": "weekly* · center · 26521-26530",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      26369,
+      26408
+     ],
+     "label": "weekly* · Mon low 26373.5 · LBAF long B/B-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      26146,
+      26208
+     ],
+     "label": "weekly · bull RTH gap",
+     "kind": "down"
+    },
+    {
+     "p": [
+      25931,
+      25969
+     ],
+     "label": "weekly* · bottom of the higher-low zone",
+     "kind": "down",
+     "strong": true
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "Fail / LAAF of 7240-7247",
+   "dir": "short",
+   "tag": "B-",
+   "gate": "fail or look above and fail of 7240-7247 (supply at 7254-7258 can cause the fresh loss)",
+   "tgt": "7214-7223 → Mon low 7209.5",
+   "stop": "hold back above 7240-7247 after clearing 7254-7258 → 7264-7269",
+   "quote": "Short a fail/LAAF of 7240-7247 (B-).",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7240,
+     7247
+    ],
+    "tgt": [
+     [
+      7214,
+      7223
+     ],
+     7209.5
+    ],
+    "invalid": [
+     7258
+    ],
+    "stop": [
+     7250.0
+    ],
+    "be": [
+     7230.0
+    ]
+   },
+   "risk": {
+    "entry": "7240",
+    "stop": "7250",
+    "stop_pts": "10",
+    "be": "7230",
+    "his": "7258",
+    "his_pts": "18",
+    "mic": "MES",
+    "ours": [
+     "10.0",
+     "20.0"
+    ],
+    "his_n": [
+     "5.6",
+     "11.1"
+    ],
+    "tgts": [
+     {
+      "p": "7214-7223",
+      "ours": "1.7",
+      "his": "0.9"
+     },
+     {
+      "p": "7209.5",
+      "ours": "3.0",
+      "his": "1.7"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "LBAF of Monday's low 7209.5",
+   "dir": "long",
+   "tag": "B/B-",
+   "gate": "look below and fail of Mon low 7209.5 (poor low)",
+   "tgt": "7214-7223 → 7240-7247",
+   "stop": "break of the low with continuation → 7177-7182 → 7140-7152",
+   "quote": "Long a LBAF of today's low (B/B-).",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7182,
+     7209.5
+    ],
+    "tgt": [
+     [
+      7214,
+      7223
+     ],
+     [
+      7240,
+      7247
+     ]
+    ],
+    "invalid": [
+     7177
+    ],
+    "stop": [
+     7199.5
+    ],
+    "be": [
+     7219.5
+    ]
+   },
+   "risk": {
+    "entry": "7209.5",
+    "stop": "7199.5",
+    "stop_pts": "10",
+    "be": "7219.5",
+    "his": "7177",
+    "his_pts": "32.5",
+    "mic": "MES",
+    "ours": [
+     "10.0",
+     "20.0"
+    ],
+    "his_n": [
+     "3.1",
+     "6.2"
+    ],
+    "tgts": [
+     {
+      "p": "7214-7223",
+      "ours": "0.5",
+      "his": "0.1"
+     },
+     {
+      "p": "7240-7247",
+      "ours": "3.0",
+      "his": "0.9"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es3",
+   "instrument": "ES",
+   "name": "LAAF of Monday's high 7277",
+   "dir": "short",
+   "tag": "B- · needs a fresh loss of 7264-7269 AND 7240-7247 to continue",
+   "gate": "look above and fail of Mon high 7277 and/or a failed reclaim of last week's low 7278.25",
+   "tgt": "7264-7269 → 7240-7247",
+   "stop": "firm reclaim of Mon high and last week's low → 7308-7322",
+   "quote": "Short a LAAF of today's high (B-). Sellers would need to produce a fresh loss of both 7264-7269 and 7240-7247 for meaningful downside continuation.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7277,
+     7278.25
+    ],
+    "tgt": [
+     [
+      7264,
+      7269
+     ],
+     [
+      7240,
+      7247
+     ]
+    ],
+    "invalid": [
+     7308
+    ],
+    "stop": [
+     7287.0
+    ],
+    "be": [
+     7267.0
+    ]
+   },
+   "risk": {
+    "entry": "7277",
+    "stop": "7287",
+    "stop_pts": "10",
+    "be": "7267",
+    "his": "7308",
+    "his_pts": "31",
+    "mic": "MES",
+    "ours": [
+     "10.0",
+     "20.0"
+    ],
+    "his_n": [
+     "3.2",
+     "6.5"
+    ],
+    "tgts": [
+     {
+      "p": "7264-7269",
+      "ours": "0.8",
+      "his": "0.3"
+     },
+     {
+      "p": "7240-7247",
+      "ours": "3.0",
+      "his": "1.0"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "LBAF of Monday's low 26373.5",
+   "dir": "long",
+   "tag": "B/B- · lower rating as a plain hold of 26369-26408",
+   "gate": "look below and fail of Mon low 26373.5 (preferred), or another hold of 26369-26408",
+   "tgt": "26504-26569 (26521-26530) → 26635 → Mon high 26679",
+   "stop": "break of the low with continuation → 26146-26208",
+   "quote": "Long a LBAF of today's low (B/B-). This can also be played as another hold of 26369-26408, albeit with a lower rating, as a LBAF of the poor low is preferred.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26369,
+     26408
+    ],
+    "tgt": [
+     [
+      26504,
+      26569
+     ],
+     26635,
+     26679
+    ],
+    "invalid": [
+     26208
+    ],
+    "stop": [
+     26319.25
+    ],
+    "be": [
+     26427.75
+    ]
+   },
+   "risk": {
+    "entry": "26373.5",
+    "stop": "26319.2",
+    "stop_pts": "54.25",
+    "be": "26427.8",
+    "his": "26208",
+    "his_pts": "165.5",
+    "mic": "MNQ",
+    "ours": [
+     "4.6",
+     "9.2"
+    ],
+    "his_n": [
+     "1.5",
+     "3.0"
+    ],
+    "tgts": [
+     {
+      "p": "26504-26569",
+      "ours": "2.4",
+      "his": "0.8"
+     },
+     {
+      "p": "26635",
+      "ours": "4.8",
+      "his": "1.6"
+     },
+     {
+      "p": "26679",
+      "ours": "5.6",
+      "his": "1.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "LAAF of Monday's high 26679",
+   "dir": "short",
+   "tag": "B/B+ · best grade of the day",
+   "gate": "look above and fail of Mon high 26679, or a meaningful rejection within 26669-26718 (as low as 26635)",
+   "tgt": "26504-26569 (mindful) → 26369-26408",
+   "stop": "break of 26669-26718 with continuation → Fri low 26818.75",
+   "quote": "Short a LAAF of today's high (B/B+).",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26679,
+     26718
+    ],
+    "tgt": [
+     [
+      26504,
+      26569
+     ],
+     [
+      26369,
+      26408
+     ]
+    ],
+    "invalid": [
+     26718
+    ],
+    "stop": [
+     26733.25
+    ],
+    "be": [
+     26624.75
+    ]
+   },
+   "risk": {
+    "entry": "26679",
+    "stop": "26733.2",
+    "stop_pts": "54.25",
+    "be": "26624.8",
+    "his": "26718",
+    "his_pts": "39",
+    "mic": "MNQ",
+    "ours": [
+     "4.6",
+     "9.2"
+    ],
+    "his_n": [
+     "6.4",
+     "12.8"
+    ],
+    "tgts": [
+     {
+      "p": "26504-26569",
+      "ours": "2.0",
+      "his": "2.8"
+     },
+     {
+      "p": "26369-26408",
+      "ours": "5.0",
+      "his": "6.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 6.7,
+  "NQ": 36.2
+ },
+ "stop_floor": {
+  "ES": 10.0,
+  "NQ": 54.25
+ }
+}

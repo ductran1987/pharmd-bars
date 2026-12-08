@@ -3,9 +3,10 @@ import charts, pandas as pd
 tz = "America/New_York"
 ES, NQ = charts.load_1h("ES"), charts.load_1h("NQ")
 ES5, NQ5 = charts.load("ES"), charts.load("NQ")
-s = pd.Timestamp("2026-11-19 09:30", tz=tz); e = pd.Timestamp("2026-12-04 16:15", tz=tz)
+s = pd.Timestamp("2026-11-19 09:30", tz=tz); e = pd.Timestamp("2026-12-07 16:15", tz=tz)
 w8 = ("wk 11/23", pd.Timestamp("2026-11-22 18:00", tz=tz), pd.Timestamp("2026-11-27 13:00", tz=tz))
 w9 = ("wk 11/29", pd.Timestamp("2026-11-29 18:00", tz=tz), pd.Timestamp("2026-12-04 16:00", tz=tz))
+w10 = ("Mon", pd.Timestamp("2026-12-06 18:00", tz=tz), e)
 
 es_lv = [
  {"p":[7538],"label":"11/15 wk RTH high 7538.75 · top of the mother bar","kind":"ref"},
@@ -32,9 +33,10 @@ es_marks = [
  {"t":pd.Timestamp("2026-11-30 10:30",tz=tz),"y":7314.5,"label":"MON 11/30: 7308-22 held (7314.5)","dy":-150,"dx":-60},
  {"t":pd.Timestamp("2026-12-02 09:55",tz=tz),"y":7438.25,"label":"WED 12/2: exhaustion poor high 7438.25","dy":90,"dx":-90},
  {"t":pd.Timestamp("2026-12-03 07:55",tz=tz),"y":7315.5,"label":"THU 12/3: ON flush 7315.5, 7308-22 held again","dy":-215,"dx":-80},
- {"t":pd.Timestamp("2026-12-04 15:25",tz=tz),"y":7278.25,"label":"FRI 12/4: NFP; 7388-96 defended from below, 7308-22 lost → 7278.25","dy":-330,"dx":-95}]
+ {"t":pd.Timestamp("2026-12-04 15:25",tz=tz),"y":7278.25,"label":"FRI 12/4: NFP; 7388-96 defended from below, 7308-22 lost → 7278.25","dy":-330,"dx":-95},
+ {"t":pd.Timestamp("2026-12-07 14:55",tz=tz),"y":7209.5,"label":"MON 12/7: 7240-47 + 7214-23 hit; poor low 7209.5","dy":-170,"dx":-70}]
 charts.weekly("ES", es_lv, ES, s, e, "charts/2026-W50_ES_weekly.png",
-              "ES weekly  ·  11/19 – Fri 12/4  ·  week of 12/6 plan", profile_ranges=[w8, w9], marks=es_marks, d5prof=ES5)
+              "ES weekly  ·  11/19 – Mon 12/7  ·  week of 12/6 plan", profile_ranges=[w9, w10], marks=es_marks, d5prof=ES5)
 
 nq_lv = [
  {"p":[28400,28443],"label":"LAAF monitor","kind":"up","strong":True},
@@ -60,7 +62,8 @@ nq_marks = [
  {"t":pd.Timestamp("2026-11-30 10:30",tz=tz),"y":26892.75,"label":"MON 11/30: 26893 low; 26948-69 not reached again","dy":-700,"dx":-70},
  {"t":pd.Timestamp("2026-12-01 15:45",tz=tz),"y":27613.25,"label":"TUE-WED: 27588-622 stiff resistance","dy":330,"dx":-95},
  {"t":pd.Timestamp("2026-12-03 12:50",tz=tz),"y":27792.75,"label":"THU 12/3: excess high 27792.75, just under 27838","dy":560,"dx":-90},
- {"t":pd.Timestamp("2026-12-04 15:25",tz=tz),"y":26818.75,"label":"FRI 12/4: NFP; RTH wk low 26818.75, 3 above the 11/27 high","dy":-1050,"dx":-95}]
+ {"t":pd.Timestamp("2026-12-04 15:25",tz=tz),"y":26818.75,"label":"FRI 12/4: NFP; RTH wk low 26818.75, 3 above the 11/27 high","dy":-1050,"dx":-95},
+ {"t":pd.Timestamp("2026-12-07 13:00",tz=tz),"y":26373.5,"label":"MON 12/7: all 3 targets hit; poor low 26373.5","dy":-960,"dx":-70}]
 charts.weekly("NQ", nq_lv, NQ, s, e, "charts/2026-W50_NQ_weekly.png",
-              "NQ weekly  ·  11/19 – Fri 12/4  ·  week of 12/6 plan", profile_ranges=[w8, w9], marks=nq_marks, d5prof=NQ5)
+              "NQ weekly  ·  11/19 – Mon 12/7  ·  week of 12/6 plan", profile_ranges=[w9, w10], marks=nq_marks, d5prof=NQ5)
 print("ok")
