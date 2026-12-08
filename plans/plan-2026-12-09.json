@@ -1,0 +1,862 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-09",
+ "status": "draft",
+ "notes": "FOMC DAY (statement 2:00 pm ET / 11:00 am PT, press conference 2:30 pm ET). The letter is 'deliberately concise'. The levels are for two-way trade overnight and BEFORE the event. He warns of 'the unique execution challenges that accompany an FOMC day': on breakouts and breakdowns 'price can trade well beyond a given extreme only to reverse sharply in the other direction'. His chart pictures are not in the email text.",
+ "bias": "'Objectively, not much changed.' Both ES and NQ are still below last week's lows and both rejected those areas at Tuesday's highs. Both still hold their areas for a possible higher low. Sellers had the chance to clean up Monday's poor lows and did not — 'a sign of some weakness (or at least reservation)' on their part. Buyers have not done anything meaningful yet. ES now has a clean box. NQ has a less clean one, with an island gap above still intact, and a higher high plus a possible higher low on the 30-minute chart.",
+ "wildcard": "FOMC. An ES upside break is tested at 7308-7322; sustained action above it is 'quite constructive' for the higher low. NQ needs Tuesday's high, last week's low AND 26948-26969. A downside break with continuation: ES → 7177-7182 and 7140-7152; NQ below 26369-26408 → 26146-26208 → maybe 25931-25969.",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Tue: ON 7212.25-7273.25. Opened 7246.75, high 7277.5 at 09:50 (0.5 above Monday's high, under last week's low 7278.25: a LAAF), then down to 7212.75 at 11:05 — 3.25 above Monday's poor low, not cleaned up. Then a slow climb all afternoon to 7272.25. Closed 7262.5. Lower volume (1.09M).",
+   "pivot": "The box. Upper edge: Monday's high 7277, Tuesday's high 7277.5, last week's low 7278.25. Lower edge: 7214-7223 down to Monday's poor low 7209.5. 7240-7247 separates the week's range.",
+   "higher": "Upside break with continuation → 7308-7322 (key test). Sustained action above = constructive for the higher low. If 7308-7322 turns price down (incl. a LAAF), sellers still need to get back below Tuesday's high and 7264-7269 → 7240-7247 → 7214-7223.",
+   "lower": "Downside break with continuation → 7177-7182 → 7140-7152. Then: can sellers manage more than a brief excursion below these areas?",
+   "levels": [
+    {
+     "p": [
+      7308,
+      7322
+     ],
+     "label": "weekly* · key test for an upside break",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7277,
+      7278.25
+     ],
+     "label": "BOX TOP · Mon 7277 · Tue 7277.5 · last wk low 7278.25 · LAAF short A/A-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7264,
+      7269
+     ],
+     "label": "daily",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7240,
+      7247
+     ],
+     "label": "weekly · splits the week's range",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      7209.5,
+      7223
+     ],
+     "label": "BOX BOTTOM · 7214-7223* to poor low 7209.5 · LBAF long A/A-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7177,
+      7182
+     ],
+     "label": "weekly",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7140,
+      7152
+     ],
+     "label": "weekly* · last line of defense",
+     "kind": "down",
+     "strong": true
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Tue: ON 26411.75-26742.5. Opened 26573, spiked to 26821.5 at 09:50 (filled the gap to last week's low 26818.75 and reversed), down to 26482 at 11:00, then a climb to 26758.25. Closed 26715.75. Monday's poor low 26373.5 was not touched. Higher high and a possible higher low on the 30-minute chart.",
+   "pivot": "Not a clean box, but the weekly profile suggests it may act like one. Top: Tuesday's high 26821.5 / last week's low 26818.75 (new daily 26816-26822). Bottom: 26369-26408 and Monday's low 26373.5. 26504-26569 'may have one more good test in it'.",
+   "higher": "Reclaim Tuesday's high, last week's low AND 26948-26969 → 'quite constructive for bulls'.",
+   "lower": "Downside break of 26369-26408 with continuation → 26146-26208 → potentially 25931-25969.",
+   "levels": [
+    {
+     "p": [
+      26948,
+      26969
+     ],
+     "label": "weekly · the reclaim bulls need",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      26869,
+      26883
+     ],
+     "label": "daily",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26816,
+      26822
+     ],
+     "label": "daily · Tue high 26821.5 · last wk low 26818.75 · LAAF short B/B+",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      26669,
+      26718
+     ],
+     "label": "weekly*",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      26504,
+      26569
+     ],
+     "label": "weekly* · hold long · 'one more good test'",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      26482
+     ],
+     "label": "Tue low · LBAF long C+/B-",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26369,
+      26408
+     ],
+     "label": "weekly* · Mon low 26373.5 · LBAF long B/B+",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      26146,
+      26208
+     ],
+     "label": "weekly",
+     "kind": "down"
+    },
+    {
+     "p": [
+      25931,
+      25969
+     ],
+     "label": "weekly*",
+     "kind": "down",
+     "strong": true
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "LAAF of the box top 7277-7278.25",
+   "dir": "short",
+   "tag": "A/A- · best of the day",
+   "gate": "look above and fail of the upper edge: Mon high 7277, Tue high 7277.5, last week's low 7278.25",
+   "tgt": "7264-7269 → 7240-7247 → 7214-7223",
+   "stop": "upside break with continuation → 7308-7322",
+   "quote": "Box is box. Short a LAAF, long a LBAF, short a breakdown with continuation, or long an upside break with continuation. Those are the standard trades. … Standard box trades as outlined above. The LAAF of the upper edge and LBAF of the lower edge are highly rated in the A/A- range. The breakout and breakdown trades are in the B/B- range for me.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7277,
+     7278.25
+    ],
+    "tgt": [
+     [
+      7264,
+      7269
+     ],
+     [
+      7240,
+      7247
+     ],
+     [
+      7214,
+      7223
+     ]
+    ],
+    "invalid": [
+     7308
+    ],
+    "stop": [
+     7284.25
+    ],
+    "be": [
+     7269.75
+    ]
+   },
+   "risk": {
+    "entry": "7277",
+    "stop": "7284.25",
+    "stop_pts": "7.25",
+    "be": "7269.75",
+    "his": "7308",
+    "his_pts": "31",
+    "mic": "MES",
+    "ours": [
+     "13.8",
+     "27.6"
+    ],
+    "his_n": [
+     "3.2",
+     "6.5"
+    ],
+    "tgts": [
+     {
+      "p": "7264-7269",
+      "ours": "1.1",
+      "his": "0.3"
+     },
+     {
+      "p": "7240-7247",
+      "ours": "4.1",
+      "his": "1.0"
+     },
+     {
+      "p": "7214-7223",
+      "ours": "7.4",
+      "his": "1.7"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "LBAF of the box bottom 7209.5-7223",
+   "dir": "long",
+   "tag": "A/A- · best of the day",
+   "gate": "look below and fail of the lower edge: 7214-7223 down to Mon poor low 7209.5",
+   "tgt": "7240-7247 → 7264-7269 → box top 7277",
+   "stop": "downside break with continuation → 7177-7182",
+   "quote": "Box is box. Short a LAAF, long a LBAF, short a breakdown with continuation, or long an upside break with continuation. Those are the standard trades. … Standard box trades as outlined above. The LAAF of the upper edge and LBAF of the lower edge are highly rated in the A/A- range. The breakout and breakdown trades are in the B/B- range for me.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7209.5,
+     7223
+    ],
+    "tgt": [
+     [
+      7240,
+      7247
+     ],
+     [
+      7264,
+      7269
+     ],
+     7277
+    ],
+    "invalid": [
+     7177
+    ],
+    "stop": [
+     7206.75
+    ],
+    "be": [
+     7221.25
+    ]
+   },
+   "risk": {
+    "entry": "7214",
+    "stop": "7206.75",
+    "stop_pts": "7.25",
+    "be": "7221.25",
+    "his": "7177",
+    "his_pts": "37",
+    "mic": "MES",
+    "ours": [
+     "13.8",
+     "27.6"
+    ],
+    "his_n": [
+     "2.7",
+     "5.4"
+    ],
+    "tgts": [
+     {
+      "p": "7240-7247",
+      "ours": "3.6",
+      "his": "0.7"
+     },
+     {
+      "p": "7264-7269",
+      "ours": "6.9",
+      "his": "1.4"
+     },
+     {
+      "p": "7277",
+      "ours": "8.7",
+      "his": "1.7"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es3",
+   "instrument": "ES",
+   "name": "Upside break of the box with continuation",
+   "dir": "long",
+   "tag": "B/B- · guard up on FOMC day",
+   "gate": "break above 7277-7278.25 with continuation",
+   "tgt": "7308-7322 (key test)",
+   "stop": "back below Tue high and 7264-7269",
+   "quote": "Box is box. Short a LAAF, long a LBAF, short a breakdown with continuation, or long an upside break with continuation. Those are the standard trades. … Standard box trades as outlined above. The LAAF of the upper edge and LBAF of the lower edge are highly rated in the A/A- range. The breakout and breakdown trades are in the B/B- range for me.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7277,
+     7278.25
+    ],
+    "tgt": [
+     [
+      7308,
+      7322
+     ]
+    ],
+    "invalid": [
+     7264
+    ],
+    "stop": [
+     7271.0
+    ],
+    "be": [
+     7285.5
+    ]
+   },
+   "risk": {
+    "entry": "7278.25",
+    "stop": "7271",
+    "stop_pts": "7.25",
+    "be": "7285.5",
+    "his": "7264",
+    "his_pts": "14.25",
+    "mic": "MES",
+    "ours": [
+     "13.8",
+     "27.6"
+    ],
+    "his_n": [
+     "7.0",
+     "14.0"
+    ],
+    "tgts": [
+     {
+      "p": "7308-7322",
+      "ours": "4.1",
+      "his": "2.1"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es4",
+   "instrument": "ES",
+   "name": "Breakdown of the box with continuation",
+   "dir": "short",
+   "tag": "B/B- · guard up on FOMC day",
+   "gate": "break below 7209.5 with continuation",
+   "tgt": "7177-7182 → 7140-7152",
+   "stop": "reclaim of Mon low and 7214-7223",
+   "quote": "Box is box. Short a LAAF, long a LBAF, short a breakdown with continuation, or long an upside break with continuation. Those are the standard trades. … Standard box trades as outlined above. The LAAF of the upper edge and LBAF of the lower edge are highly rated in the A/A- range. The breakout and breakdown trades are in the B/B- range for me.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7209.5,
+     7214
+    ],
+    "tgt": [
+     [
+      7177,
+      7182
+     ],
+     [
+      7140,
+      7152
+     ]
+    ],
+    "invalid": [
+     7223
+    ],
+    "stop": [
+     7216.75
+    ],
+    "be": [
+     7202.25
+    ]
+   },
+   "risk": {
+    "entry": "7209.5",
+    "stop": "7216.75",
+    "stop_pts": "7.25",
+    "be": "7202.25",
+    "his": "7223",
+    "his_pts": "13.5",
+    "mic": "MES",
+    "ours": [
+     "13.8",
+     "27.6"
+    ],
+    "his_n": [
+     "7.4",
+     "14.8"
+    ],
+    "tgts": [
+     {
+      "p": "7177-7182",
+      "ours": "3.8",
+      "his": "2.0"
+     },
+     {
+      "p": "7140-7152",
+      "ours": "7.9",
+      "his": "4.3"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es5",
+   "instrument": "ES",
+   "name": "Long against 7240-7247 from above",
+   "dir": "long",
+   "tag": "no grade · much less interest after FOMC starts",
+   "gate": "hold of 7240-7247 from above",
+   "tgt": "7264-7269 → box top 7277",
+   "stop": "acceptance below 7240-7247",
+   "quote": "The 7240-7247 level remains relevant in separating this week's range. One can attempt longs against it from above and shorts against it from below, though I'll be considerably less interested in these trades once the fireworks start.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7240,
+     7247
+    ],
+    "tgt": [
+     [
+      7264,
+      7269
+     ],
+     7277
+    ],
+    "invalid": [
+     7235.75
+    ],
+    "stop": [
+     7239.75
+    ],
+    "be": [
+     7254.25
+    ]
+   },
+   "risk": {
+    "entry": "7247",
+    "stop": "7239.75",
+    "stop_pts": "7.25",
+    "be": "7254.25",
+    "his": "7235.75",
+    "his_pts": "11.25",
+    "mic": "MES",
+    "ours": [
+     "13.8",
+     "27.6"
+    ],
+    "his_n": [
+     "8.9",
+     "17.8"
+    ],
+    "tgts": [
+     {
+      "p": "7264-7269",
+      "ours": "2.3",
+      "his": "1.5"
+     },
+     {
+      "p": "7277",
+      "ours": "4.1",
+      "his": "2.7"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es6",
+   "instrument": "ES",
+   "name": "Short against 7240-7247 from below",
+   "dir": "short",
+   "tag": "no grade · much less interest after FOMC starts",
+   "gate": "rejection of 7240-7247 from below",
+   "tgt": "7214-7223 → 7209.5",
+   "stop": "acceptance above 7240-7247 (supply 7254-7258)",
+   "quote": "The 7240-7247 level remains relevant in separating this week's range. One can attempt longs against it from above and shorts against it from below, though I'll be considerably less interested in these trades once the fireworks start.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7240,
+     7247
+    ],
+    "tgt": [
+     [
+      7214,
+      7223
+     ],
+     7209.5
+    ],
+    "invalid": [
+     7258
+    ],
+    "stop": [
+     7247.25
+    ],
+    "be": [
+     7232.75
+    ]
+   },
+   "risk": {
+    "entry": "7240",
+    "stop": "7247.25",
+    "stop_pts": "7.25",
+    "be": "7232.75",
+    "his": "7258",
+    "his_pts": "18",
+    "mic": "MES",
+    "ours": [
+     "13.8",
+     "27.6"
+    ],
+    "his_n": [
+     "5.6",
+     "11.1"
+    ],
+    "tgts": [
+     {
+      "p": "7214-7223",
+      "ours": "2.3",
+      "his": "0.9"
+     },
+     {
+      "p": "7209.5",
+      "ours": "4.2",
+      "his": "1.7"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "LAAF of Tuesday's high 26821.5",
+   "dir": "short",
+   "tag": "B/B+ · 'not quite as good as its ES counterpart'",
+   "gate": "look above and fail of Tue high 26821.5 (26816-26822; last week's low 26818.75)",
+   "tgt": "26669-26718 → 26504-26569",
+   "stop": "reclaim of last week's low → 26869-26883 → 26948-26969",
+   "quote": "Short a LAAF of today's high (B/B+). Not quite as good a setup as its ES counterpart.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26816,
+     26822
+    ],
+    "tgt": [
+     [
+      26669,
+      26718
+     ],
+     [
+      26504,
+      26569
+     ]
+    ],
+    "invalid": [
+     26883
+    ],
+    "stop": [
+     26857.5
+    ],
+    "be": [
+     26780.0
+    ]
+   },
+   "risk": {
+    "entry": "26818.8",
+    "stop": "26857.5",
+    "stop_pts": "38.75",
+    "be": "26780",
+    "his": "26883",
+    "his_pts": "64.25",
+    "mic": "MNQ",
+    "ours": [
+     "6.5",
+     "12.9"
+    ],
+    "his_n": [
+     "3.9",
+     "7.8"
+    ],
+    "tgts": [
+     {
+      "p": "26669-26718",
+      "ours": "2.6",
+      "his": "1.6"
+     },
+     {
+      "p": "26504-26569",
+      "ours": "6.4",
+      "his": "3.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "LBAF of Monday's low 26373.5",
+   "dir": "long",
+   "tag": "B/B+",
+   "gate": "look below and fail of Mon low 26373.5 (poor low, inside 26369-26408)",
+   "tgt": "26504-26569 → 26669-26718",
+   "stop": "downside break of 26369-26408 with continuation → 26146-26208",
+   "quote": "Long a LBAF of Monday's 26373.5 low (B/B+).",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26369,
+     26408
+    ],
+    "tgt": [
+     [
+      26504,
+      26569
+     ],
+     [
+      26669,
+      26718
+     ]
+    ],
+    "invalid": [
+     26208
+    ],
+    "stop": [
+     26334.75
+    ],
+    "be": [
+     26412.25
+    ]
+   },
+   "risk": {
+    "entry": "26373.5",
+    "stop": "26334.8",
+    "stop_pts": "38.75",
+    "be": "26412.2",
+    "his": "26208",
+    "his_pts": "165.5",
+    "mic": "MNQ",
+    "ours": [
+     "6.5",
+     "12.9"
+    ],
+    "his_n": [
+     "1.5",
+     "3.0"
+    ],
+    "tgts": [
+     {
+      "p": "26504-26569",
+      "ours": "3.4",
+      "his": "0.8"
+     },
+     {
+      "p": "26669-26718",
+      "ours": "7.6",
+      "his": "1.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq3",
+   "instrument": "NQ",
+   "name": "LBAF of Tuesday's low 26482",
+   "dir": "long",
+   "tag": "C+/B-",
+   "gate": "look below and fail of Tue low 26482",
+   "tgt": "26504-26569 → 26669-26718",
+   "stop": "continuation to 26369-26408",
+   "quote": "Long a LBAF of today's 26482 low (C+/B-).",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26408,
+     26482
+    ],
+    "tgt": [
+     [
+      26504,
+      26569
+     ],
+     [
+      26669,
+      26718
+     ]
+    ],
+    "invalid": [
+     26408
+    ],
+    "stop": [
+     26443.25
+    ],
+    "be": [
+     26520.75
+    ]
+   },
+   "risk": {
+    "entry": "26482",
+    "stop": "26443.2",
+    "stop_pts": "38.75",
+    "be": "26520.8",
+    "his": "26408",
+    "his_pts": "74",
+    "mic": "MNQ",
+    "ours": [
+     "6.5",
+     "12.9"
+    ],
+    "his_n": [
+     "3.4",
+     "6.8"
+    ],
+    "tgts": [
+     {
+      "p": "26504-26569",
+      "ours": "0.6",
+      "his": "0.3"
+     },
+     {
+      "p": "26669-26718",
+      "ours": "4.8",
+      "his": "2.5"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq4",
+   "instrument": "NQ",
+   "name": "Hold of 26504-26569",
+   "dir": "long",
+   "tag": "no grade · 'may have one more good test in it'",
+   "gate": "hold of 26504-26569 on a test from above",
+   "tgt": "26669-26718 → Tue high 26821.5",
+   "stop": "loss of 26504-26569 → Tue low 26482",
+   "quote": "Long a hold of 26504-26569. This area may have one more good test in it.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26504,
+     26569
+    ],
+    "tgt": [
+     [
+      26669,
+      26718
+     ],
+     26821.5
+    ],
+    "invalid": [
+     26482
+    ],
+    "stop": [
+     26530.25
+    ],
+    "be": [
+     26607.75
+    ]
+   },
+   "risk": {
+    "entry": "26569",
+    "stop": "26530.2",
+    "stop_pts": "38.75",
+    "be": "26607.8",
+    "his": "26482",
+    "his_pts": "87",
+    "mic": "MNQ",
+    "ours": [
+     "6.5",
+     "12.9"
+    ],
+    "his_n": [
+     "2.9",
+     "5.7"
+    ],
+    "tgts": [
+     {
+      "p": "26669-26718",
+      "ours": "2.6",
+      "his": "1.1"
+     },
+     {
+      "p": "26821.5",
+      "ours": "6.5",
+      "his": "2.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 4.86,
+  "NQ": 25.79
+ },
+ "stop_floor": {
+  "ES": 7.25,
+  "NQ": 38.75
+ }
+}
