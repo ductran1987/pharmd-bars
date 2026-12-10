@@ -2,7 +2,7 @@
  "source": "pharmdks",
  "date": "2026-12-11",
  "status": "draft",
- "notes": "Friday: the weekly close. He wants to see if this week's range breaks 'sustain into the weekly close'. The letter names no event. The first two trades of each instrument come from his 'General Execution Framework' (no grade; the level is today's low with the weekly level as its proxy): they are marked unsure. 'Reclaim Longs: I won't explicitly plan for any reclaim longs.' All five specific setups are shorts and all are downgraded: the grades 'reflect the auction developments that would be necessary to bring these setups into play'. The level list tags 7196.25* and 26273 'Monitor for LAAF'; they are not in the TRADES section, so they are levels only. 'Additional opportunities are implied by the weekly and daily commentary' (he names none). His chart pictures are not in the email text.",
+ "notes": "Friday: the weekly close. He wants to see if this week's range breaks 'sustain into the weekly close'. The letter names no event. The first trade of each instrument (the LBAF long) comes from his 'General Execution Framework' (no grade; the level is today's low with the weekly level as its proxy): it is marked unsure. 'Reclaim Longs: I won't explicitly plan for any reclaim longs.' All five specific setups are shorts and all are downgraded: the grades 'reflect the auction developments that would be necessary to bring these setups into play'. The level list tags 7196.25* and 26273 'Monitor for LAAF'; they are not in the TRADES section, so they are levels only. 'Additional opportunities are implied by the weekly and daily commentary' (he names none). His chart pictures are not in the email text. Duc, 12/10 3:46 PM: the general-framework short below Thursday's low is not a trade for him; the two framework shorts were taken out of this file and the other trades got new numbers (es2 is now es1, es3 is now es2, es4 is now es3, es5 is now es4, nq2 is now nq1, nq3 is now nq2, nq4 is now nq3).",
  "bias": "'The day after an aggressive directional move can present some of the more challenging trading conditions.' Sellers 'clearly have momentum and control of the shorter timeframes, and shorts should continue to be favored until that changes'. But the move is extended and short inventory is stretched: 'one hates to chase downside after such an extended move'. Both indices broke this week's ranges (ES roughly 7209-7278; NQ 26369-26408 to 26948-26969) and built little volume below them, so some upside on Friday 'would not necessarily be a bad thing for sellers' if the old range acts as resistance. Bigger picture: a multi-week balance; 'it would be similarly unwise to get overly bearish as we approach the lower edge'.",
  "wildcard": "The spike bases: ES 7058.5, NQ 26050.75. No reclaim → Thursday's lows stay in play; persistent weakness below 7031-7043 / 25931-25969 has 'directional clarity' (tight leash). A reclaim can mean rejection of the spike → a relief rally into the short setups above; a LAAF of ES 7177-7182 can end that rally. NQ: if 26369-26408 flips back to firm support, he will not look for shorts.",
  "brief": [
@@ -323,81 +323,6 @@
   {
    "id": "es1",
    "instrument": "ES",
-   "name": "Session downtrend below Thursday's low 7044.25 (7031-7043)",
-   "dir": "short",
-   "tag": "no grade · general framework · 'tight leash': short inventory is stretched",
-   "gate": "session downtrend below Thursday's RTH low 7044.25; the weekly level 7031-7043 is his proxy for the low ('directional clarity in persistent weakness below 7031-7043')",
-   "tgt": "6999-7003 → 6982.5 → 6947-6955",
-   "stop": "reclaim of the spike base 7058.5 (the bare minimum for the trading higher path)",
-   "quote": "Shorts: One can generally be short a session downtrend below today’s low, using the weekly levels as a proxy. I would keep a tight leash on these trades, as inventory got pretty stretched to the short side today.",
-   "unsure": true,
-   "decision": null,
-   "levels": {
-    "gate": [
-     7031,
-     7044.25
-    ],
-    "tgt": [
-     [
-      6999,
-      7003
-     ],
-     6982.5,
-     [
-      6947,
-      6955
-     ]
-    ],
-    "invalid": [
-     7058.5
-    ],
-    "stop": [
-     7046.75
-    ],
-    "be": [
-     7015.25
-    ]
-   },
-   "risk": {
-    "entry": "7031",
-    "stop": "7046.75",
-    "stop_pts": "15.75",
-    "be": "7015.25",
-    "his": "7058.5",
-    "his_pts": "27.5",
-    "mic": "MES",
-    "ours": [
-     "6.3",
-     "12.7"
-    ],
-    "his_n": [
-     "3.6",
-     "7.3"
-    ],
-    "tgts": [
-     {
-      "p": "6999-7003",
-      "ours": "1.8",
-      "his": "1.0"
-     },
-     {
-      "p": "6982.5",
-      "ours": "3.1",
-      "his": "1.8"
-     },
-     {
-      "p": "6947-6955",
-      "ours": "4.8",
-      "his": "2.8"
-     }
-    ],
-    "pick": 0,
-    "skip": false
-   }
-  },
-  {
-   "id": "es2",
-   "instrument": "ES",
    "name": "LBAF of Thursday's low 7044.25 (7031-7043)",
    "dir": "long",
    "tag": "no grade · general framework · wants the spike base 7058.5 reclaimed before he keeps the trade",
@@ -471,7 +396,7 @@
    }
   },
   {
-   "id": "es3",
+   "id": "es2",
    "instrument": "ES",
    "name": "Fail / LAAF of 7096-7109",
    "dir": "short",
@@ -537,7 +462,7 @@
    }
   },
   {
-   "id": "es4",
+   "id": "es3",
    "instrument": "ES",
    "name": "Fail / LAAF of 7140-7152",
    "dir": "short",
@@ -606,7 +531,7 @@
    }
   },
   {
-   "id": "es5",
+   "id": "es4",
    "instrument": "ES",
    "name": "Fail / LAAF of 7177-7182",
    "dir": "short",
@@ -677,63 +602,6 @@
   {
    "id": "nq1",
    "instrument": "NQ",
-   "name": "Session downtrend below Thursday's low 25968.5 (25931-25969)",
-   "dir": "short",
-   "tag": "no grade · general framework · 'tight leash': short inventory is stretched",
-   "gate": "session downtrend below Thursday's RTH low 25968.5; the weekly level 25931-25969 is his proxy for the low ('directional clarity in persistent weakness below 25931-25969')",
-   "tgt": "25863 (honorable mention) → follow the levels lower",
-   "stop": "reclaim of the spike base 26050.75",
-   "quote": "Shorts: One can generally be short a session downtrend below today’s low, using the weekly levels as a proxy. I would keep a tight leash on these trades, as inventory got pretty stretched to the short side today.",
-   "unsure": true,
-   "decision": null,
-   "levels": {
-    "gate": [
-     25931,
-     25969
-    ],
-    "tgt": [
-     25863
-    ],
-    "invalid": [
-     26050.75
-    ],
-    "stop": [
-     26012.5
-    ],
-    "be": [
-     25849.5
-    ]
-   },
-   "risk": {
-    "entry": "25931",
-    "stop": "26012.5",
-    "stop_pts": "81.5",
-    "be": "25849.5",
-    "his": "26050.8",
-    "his_pts": "119.75",
-    "mic": "MNQ",
-    "ours": [
-     "3.1",
-     "6.1"
-    ],
-    "his_n": [
-     "2.1",
-     "4.2"
-    ],
-    "tgts": [
-     {
-      "p": "25863",
-      "ours": "0.8",
-      "his": "0.6"
-     }
-    ],
-    "pick": 0,
-    "skip": true
-   }
-  },
-  {
-   "id": "nq2",
-   "instrument": "NQ",
    "name": "LBAF of Thursday's low 25968.5 (25931-25969)",
    "dir": "long",
    "tag": "no grade · general framework · must reclaim the spike base 26050.75",
@@ -798,7 +666,7 @@
    }
   },
   {
-   "id": "nq3",
+   "id": "nq2",
    "instrument": "NQ",
    "name": "Fail / LAAF of 26146-26208",
    "dir": "short",
@@ -864,7 +732,7 @@
    }
   },
   {
-   "id": "nq4",
+   "id": "nq3",
    "instrument": "NQ",
    "name": "Fail / failed reclaim of 26369-26408",
    "dir": "short",
