@@ -1,0 +1,947 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-11",
+ "status": "draft",
+ "notes": "Friday: the weekly close. He wants to see if this week's range breaks 'sustain into the weekly close'. The letter names no event. The first two trades of each instrument come from his 'General Execution Framework' (no grade; the level is today's low with the weekly level as its proxy): they are marked unsure. 'Reclaim Longs: I won't explicitly plan for any reclaim longs.' All five specific setups are shorts and all are downgraded: the grades 'reflect the auction developments that would be necessary to bring these setups into play'. The level list tags 7196.25* and 26273 'Monitor for LAAF'; they are not in the TRADES section, so they are levels only. 'Additional opportunities are implied by the weekly and daily commentary' (he names none). His chart pictures are not in the email text.",
+ "bias": "'The day after an aggressive directional move can present some of the more challenging trading conditions.' Sellers 'clearly have momentum and control of the shorter timeframes, and shorts should continue to be favored until that changes'. But the move is extended and short inventory is stretched: 'one hates to chase downside after such an extended move'. Both indices broke this week's ranges (ES roughly 7209-7278; NQ 26369-26408 to 26948-26969) and built little volume below them, so some upside on Friday 'would not necessarily be a bad thing for sellers' if the old range acts as resistance. Bigger picture: a multi-week balance; 'it would be similarly unwise to get overly bearish as we approach the lower edge'.",
+ "wildcard": "The spike bases: ES 7058.5, NQ 26050.75. No reclaim → Thursday's lows stay in play; persistent weakness below 7031-7043 / 25931-25969 has 'directional clarity' (tight leash). A reclaim can mean rejection of the spike → a relief rally into the short setups above; a LAAF of ES 7177-7182 can end that rally. NQ: if 26369-26408 flips back to firm support, he will not look for shorts.",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Thu: a substantial move lower ('price nuked almost immediately' on Wednesday night). Value for the week gaps lower against last week. A clear break of this week's range (roughly 7209-7278). Supply left behind: B-period single prints from 7181 (7177-7182) to 7196.25, the 5- and 30-minute opening range low; a couple of ticks of single prints inside 7140-7152; a larger set at roughly 7096-7109. Closed on a downward spike: base 7058.5, RTH low 7044.25, just above the weekly 7031-7043 (prior ATH). Futures 'continued to bleed lower after hours'.",
+   "pivot": "The spike base 7058.5 and Thursday's low 7044.25 (his proxy for the low: the weekly 7031-7043) are 'our first order of business'. A reclaim of 7058.5 is 'the bare minimum' to open the trading higher path.",
+   "higher": "Reclaim of 7058.5 (possible rejection of the spike; he checks it each session: Asia, Europe, US cash) → 7079-7089 → potentially 7096-7109; a rejection at either → back to 7058.5. A firm base above 7096-7109 → a more meaningful relief rally: minor supply 7120-7130 → 7140-7152 → minor supply 7157-7163 → 7177-7182. A LAAF of 7177-7182 can end the rally and rotate 'all the way back down'. Sellers can regain control until a firm reclaim of 7209.5 and 7214-7223 ('a difficult ask').",
+   "lower": "No reclaim of 7058.5 → Thursday's low 7044.25 stays in play. Persistent weakness below 7031-7043 = directional clarity → 6999-7003 ('more important than strong': it protects the 11/22-week low 6982.5) → 6947-6955 → 6925-6928 → 6898-6902 → 6878-6883 (monitor for LBAF) → 6864-6869 → 6837-6847 → 6817-6822. Minor demand between 6999-7003 and 7031-7043 can produce a LBAF of 7031-7043; it must still reclaim 7058.5.",
+   "levels": [
+    {
+     "p": [
+      7274,
+      7278
+     ],
+     "label": "daily · top of this week's broken range (roughly 7209-7278)",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7214,
+      7223
+     ],
+     "label": "weekly* · firm reclaim needed to take control from sellers",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7209.5
+     ],
+     "label": "bottom of this week's broken range · reclaim 'a difficult ask'",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7196.25
+     ],
+     "label": "daily* · Monitor for LAAF · Thu 5- and 30-min opening range low · top of the B single prints",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7177,
+      7182
+     ],
+     "label": "weekly · B single prints from 7181 · fail/LAAF short A-",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      7157,
+      7163
+     ],
+     "label": "minor supply",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7140,
+      7152
+     ],
+     "label": "weekly* · single prints inside · fail/LAAF short B-",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7120,
+      7130
+     ],
+     "label": "minor supply",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7096,
+      7109
+     ],
+     "label": "daily · single prints · fail/LAAF short C+ at best · firm base above = relief rally",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7079,
+      7089
+     ],
+     "label": "weekly · support or resistance",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7058.5
+     ],
+     "label": "daily · Thu spike base · bare minimum reclaim",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      7044.25
+     ],
+     "label": "Thu RTH low · extreme of the spike",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7031,
+      7043
+     ],
+     "label": "weekly · prior ATH · proxy for Thu low · LBAF long / weakness short (no grade)",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      6999,
+      7003
+     ],
+     "label": "weekly* · 'more important than strong' · protects 6982.5",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6982.5
+     ],
+     "label": "11/22-week low",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      6947,
+      6955
+     ],
+     "label": "weekly · 11/20 spike base",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6925,
+      6928
+     ],
+     "label": "additional* · 2026 RTH open",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6898,
+      6902
+     ],
+     "label": "additional* · 2026 ETH open",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6878,
+      6883
+     ],
+     "label": "additional* · Monitor for LBAF",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6864,
+      6869
+     ],
+     "label": "additional*",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6837,
+      6847
+     ],
+     "label": "additional*",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6817,
+      6822
+     ],
+     "label": "additional*",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6809,
+      6813
+     ],
+     "label": "daily",
+     "kind": "down"
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Thu: a substantial move lower. A clear break of this week's range (26369-26408 to 26948-26969). NQ is much nearer than ES to a reclaim of its old range. No B-period single prints, but single prints from 26219 to 26273 ('a rather large range'). Closed on a downward spike: base 26050.75, RTH low 25968.5 (he writes 25969), inside the weekly 25931-25969.",
+   "pivot": "The spike base 26050.75 and Thursday's low (his proxy: 25931-25969). Above: 26369-26408 is NQ's 'key test' / 'crucial' level; 'sellers generally need to defend this area'.",
+   "higher": "Reclaim of 26050.75 → 26146-26208; watch for a rejection anywhere from there to 26273, including a LAAF of 26273 (if 26146-26208 is lost again, the spike is back in play). Single prints filled and a firm base above 26146-26208 → retest of 26369-26408. A failed reclaim there, possibly after a rejection as high as 26504-26569 or 26603-26635 → 'renewed and accelerating weakness'. If 26369-26408 flips to firm support after a test of those higher levels → 26669-26718 → 26816-26822; he then does not look for shorts.",
+   "lower": "No reclaim of 26050.75 → Thursday's low stays in play. 25863 is an honorable mention (Jensen rally). Persistent weakness below 25931-25969 = directional clarity, but this is the lower edge of his higher-low area and sellers have built little volume below it. 'Simply follow the levels to the downside'; any bid must reclaim Thursday's low and the spike base.",
+   "levels": [
+    {
+     "p": [
+      27069,
+      27083
+     ],
+     "label": "daily",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26948,
+      26969
+     ],
+     "label": "weekly · top of this week's broken range",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26816,
+      26822
+     ],
+     "label": "daily · target if 26369-26408 flips to support",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26669,
+      26718
+     ],
+     "label": "weekly* · target if 26369-26408 flips to support",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26603,
+      26635
+     ],
+     "label": "daily · a rejection can start here",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26504,
+      26569
+     ],
+     "label": "weekly* · a rejection can start here",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26369,
+      26408
+     ],
+     "label": "weekly* · 'crucial' · bottom of this week's broken range · fail / failed reclaim short B/B+",
+     "kind": "up",
+     "strong": true
+    },
+    {
+     "p": [
+      26273
+     ],
+     "label": "daily · Monitor for LAAF · top of the single prints",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26219,
+      26273
+     ],
+     "label": "single prints · 'anywhere in between could be reactive'",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26146,
+      26208
+     ],
+     "label": "weekly · fail/LAAF short C/C+ · firm base above = retest of 26369-26408",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26050.75
+     ],
+     "label": "daily · Thu spike base · first reclaim",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      25931,
+      25969
+     ],
+     "label": "weekly* · proxy for Thu low 25968.5 · LBAF long / weakness short (no grade)",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      25863
+     ],
+     "label": "honorable mention · Jensen rally",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      25199
+     ],
+     "label": "daily",
+     "kind": "down"
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "Session downtrend below Thursday's low 7044.25 (7031-7043)",
+   "dir": "short",
+   "tag": "no grade · general framework · 'tight leash': short inventory is stretched",
+   "gate": "session downtrend below Thursday's RTH low 7044.25; the weekly level 7031-7043 is his proxy for the low ('directional clarity in persistent weakness below 7031-7043')",
+   "tgt": "6999-7003 → 6982.5 → 6947-6955",
+   "stop": "reclaim of the spike base 7058.5 (the bare minimum for the trading higher path)",
+   "quote": "Shorts: One can generally be short a session downtrend below today’s low, using the weekly levels as a proxy. I would keep a tight leash on these trades, as inventory got pretty stretched to the short side today.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7031,
+     7044.25
+    ],
+    "tgt": [
+     [
+      6999,
+      7003
+     ],
+     6982.5,
+     [
+      6947,
+      6955
+     ]
+    ],
+    "invalid": [
+     7058.5
+    ],
+    "stop": [
+     7046.75
+    ],
+    "be": [
+     7015.25
+    ]
+   },
+   "risk": {
+    "entry": "7031",
+    "stop": "7046.75",
+    "stop_pts": "15.75",
+    "be": "7015.25",
+    "his": "7058.5",
+    "his_pts": "27.5",
+    "mic": "MES",
+    "ours": [
+     "6.3",
+     "12.7"
+    ],
+    "his_n": [
+     "3.6",
+     "7.3"
+    ],
+    "tgts": [
+     {
+      "p": "6999-7003",
+      "ours": "1.8",
+      "his": "1.0"
+     },
+     {
+      "p": "6982.5",
+      "ours": "3.1",
+      "his": "1.8"
+     },
+     {
+      "p": "6947-6955",
+      "ours": "4.8",
+      "his": "2.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "LBAF of Thursday's low 7044.25 (7031-7043)",
+   "dir": "long",
+   "tag": "no grade · general framework · wants the spike base 7058.5 reclaimed before he keeps the trade",
+   "gate": "look below and fail of Thursday's RTH low 7044.25 in a session uptrend; the weekly level 7031-7043 is his proxy for the low (minor demand below it, down to 6999-7003)",
+   "tgt": "7058.5 → 7079-7089 → 7096-7109",
+   "stop": "loss of 6999-7003 (it protects the 11/22-week low 6982.5) → 6947-6955",
+   "quote": "Longs: One can be long a session uptrend on a LBAF of today’s low, again using the weekly levels as a proxy. I would want to see the spike base reclaimed before considering holding these trades.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7031,
+     7044.25
+    ],
+    "tgt": [
+     7058.5,
+     [
+      7079,
+      7089
+     ],
+     [
+      7096,
+      7109
+     ]
+    ],
+    "invalid": [
+     6999
+    ],
+    "stop": [
+     7028.5
+    ],
+    "be": [
+     7060.0
+    ]
+   },
+   "risk": {
+    "entry": "7044.25",
+    "stop": "7028.5",
+    "stop_pts": "15.75",
+    "be": "7060",
+    "his": "6999",
+    "his_pts": "45.25",
+    "mic": "MES",
+    "ours": [
+     "6.3",
+     "12.7"
+    ],
+    "his_n": [
+     "2.2",
+     "4.4"
+    ],
+    "tgts": [
+     {
+      "p": "7058.5",
+      "ours": "0.9",
+      "his": "0.3"
+     },
+     {
+      "p": "7079-7089",
+      "ours": "2.2",
+      "his": "0.8"
+     },
+     {
+      "p": "7096-7109",
+      "ours": "3.3",
+      "his": "1.1"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es3",
+   "instrument": "ES",
+   "name": "Fail / LAAF of 7096-7109",
+   "dir": "short",
+   "tag": "C+ at best · would have been a B/B- · to get here price needs a LBAF of Thursday's low and a reclaim of the spike base",
+   "gate": "fail or look above and fail of the daily level 7096-7109 (single prints)",
+   "tgt": "7079-7089 → 7058.5",
+   "stop": "buyers make a base above the level → 7120-7130 (minor supply) → 7140-7152",
+   "quote": "7096–7109 | Short fail/LAAF (C+ at best): Would have been a B/B-, but reaching this area would imply a LBAF of today’s low and a reclaim of the spike base.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7096,
+     7109
+    ],
+    "tgt": [
+     [
+      7079,
+      7089
+     ],
+     7058.5
+    ],
+    "invalid": [
+     7120
+    ],
+    "stop": [
+     7111.75
+    ],
+    "be": [
+     7080.25
+    ]
+   },
+   "risk": {
+    "entry": "7096",
+    "stop": "7111.75",
+    "stop_pts": "15.75",
+    "be": "7080.25",
+    "his": "7120",
+    "his_pts": "24",
+    "mic": "MES",
+    "ours": [
+     "6.3",
+     "12.7"
+    ],
+    "his_n": [
+     "4.2",
+     "8.3"
+    ],
+    "tgts": [
+     {
+      "p": "7079-7089",
+      "ours": "0.4",
+      "his": "0.3"
+     },
+     {
+      "p": "7058.5",
+      "ours": "2.4",
+      "his": "1.6"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es4",
+   "instrument": "ES",
+   "name": "Fail / LAAF of 7140-7152",
+   "dir": "short",
+   "tag": "B- · downgraded from a B+",
+   "gate": "fail or look above and fail of the weekly level 7140-7152 (a couple of ticks of single prints inside it)",
+   "tgt": "7096-7109 → 7079-7089",
+   "stop": "rally continues → 7157-7163 (minor supply) → 7177-7182",
+   "quote": "7140–7152 | Short fail/LAAF (B-): Downgraded from a B+.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7140,
+     7152
+    ],
+    "tgt": [
+     [
+      7096,
+      7109
+     ],
+     [
+      7079,
+      7089
+     ]
+    ],
+    "invalid": [
+     7157
+    ],
+    "stop": [
+     7155.75
+    ],
+    "be": [
+     7124.25
+    ]
+   },
+   "risk": {
+    "entry": "7140",
+    "stop": "7155.75",
+    "stop_pts": "15.75",
+    "be": "7124.25",
+    "his": "7157",
+    "his_pts": "17",
+    "mic": "MES",
+    "ours": [
+     "6.3",
+     "12.7"
+    ],
+    "his_n": [
+     "5.9",
+     "11.8"
+    ],
+    "tgts": [
+     {
+      "p": "7096-7109",
+      "ours": "2.0",
+      "his": "1.8"
+     },
+     {
+      "p": "7079-7089",
+      "ours": "3.2",
+      "his": "3.0"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es5",
+   "instrument": "ES",
+   "name": "Fail / LAAF of 7177-7182",
+   "dir": "short",
+   "tag": "A- · downgraded from an A+ · can end a relief rally",
+   "gate": "fail or look above and fail of the weekly level 7177-7182 (B-period single prints from 7181 up to 7196.25)",
+   "tgt": "7140-7152 → 7096-7109",
+   "stop": "firm reclaim of 7214-7223 (and of 7209.5): 'a difficult ask'",
+   "quote": "7177–7182 | Short fail/LAAF (A-): Downgraded from an A+.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7177,
+     7182
+    ],
+    "tgt": [
+     [
+      7140,
+      7152
+     ],
+     [
+      7096,
+      7109
+     ]
+    ],
+    "invalid": [
+     7214
+    ],
+    "stop": [
+     7192.75
+    ],
+    "be": [
+     7161.25
+    ]
+   },
+   "risk": {
+    "entry": "7177",
+    "stop": "7192.75",
+    "stop_pts": "15.75",
+    "be": "7161.25",
+    "his": "7214",
+    "his_pts": "37",
+    "mic": "MES",
+    "ours": [
+     "6.3",
+     "12.7"
+    ],
+    "his_n": [
+     "2.7",
+     "5.4"
+    ],
+    "tgts": [
+     {
+      "p": "7140-7152",
+      "ours": "1.6",
+      "his": "0.7"
+     },
+     {
+      "p": "7096-7109",
+      "ours": "4.3",
+      "his": "1.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "Session downtrend below Thursday's low 25968.5 (25931-25969)",
+   "dir": "short",
+   "tag": "no grade · general framework · 'tight leash': short inventory is stretched",
+   "gate": "session downtrend below Thursday's RTH low 25968.5; the weekly level 25931-25969 is his proxy for the low ('directional clarity in persistent weakness below 25931-25969')",
+   "tgt": "25863 (honorable mention) → follow the levels lower",
+   "stop": "reclaim of the spike base 26050.75",
+   "quote": "Shorts: One can generally be short a session downtrend below today’s low, using the weekly levels as a proxy. I would keep a tight leash on these trades, as inventory got pretty stretched to the short side today.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     25931,
+     25969
+    ],
+    "tgt": [
+     25863
+    ],
+    "invalid": [
+     26050.75
+    ],
+    "stop": [
+     26012.5
+    ],
+    "be": [
+     25849.5
+    ]
+   },
+   "risk": {
+    "entry": "25931",
+    "stop": "26012.5",
+    "stop_pts": "81.5",
+    "be": "25849.5",
+    "his": "26050.8",
+    "his_pts": "119.75",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.1"
+    ],
+    "his_n": [
+     "2.1",
+     "4.2"
+    ],
+    "tgts": [
+     {
+      "p": "25863",
+      "ours": "0.8",
+      "his": "0.6"
+     }
+    ],
+    "pick": 0,
+    "skip": true
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "LBAF of Thursday's low 25968.5 (25931-25969)",
+   "dir": "long",
+   "tag": "no grade · general framework · must reclaim the spike base 26050.75",
+   "gate": "look below and fail of Thursday's RTH low 25968.5 in a session uptrend; the weekly level 25931-25969 is his proxy for the low",
+   "tgt": "26050.75 → 26146-26208",
+   "stop": "persistent weakness below the level → 25863 (honorable mention) and lower",
+   "quote": "Longs: One can be long a session uptrend on a LBAF of today’s low, again using the weekly levels as a proxy. I would want to see the spike base reclaimed before considering holding these trades.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     25931,
+     25969
+    ],
+    "tgt": [
+     26050.75,
+     [
+      26146,
+      26208
+     ]
+    ],
+    "invalid": [
+     25863
+    ],
+    "stop": [
+     25887.5
+    ],
+    "be": [
+     26050.5
+    ]
+   },
+   "risk": {
+    "entry": "25969",
+    "stop": "25887.5",
+    "stop_pts": "81.5",
+    "be": "26050.5",
+    "his": "25863",
+    "his_pts": "106",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.1"
+    ],
+    "his_n": [
+     "2.4",
+     "4.7"
+    ],
+    "tgts": [
+     {
+      "p": "26050.8",
+      "ours": "1.0",
+      "his": "0.8"
+     },
+     {
+      "p": "26146-26208",
+      "ours": "2.2",
+      "his": "1.7"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq3",
+   "instrument": "NQ",
+   "name": "Fail / LAAF of 26146-26208",
+   "dir": "short",
+   "tag": "C/C+ · downgraded from a B/B-",
+   "gate": "fail or look above and fail of the weekly level 26146-26208; a rejection is possible anywhere from there up to the daily 26273",
+   "tgt": "26050.75 → 25931-25969",
+   "stop": "above 26273 (single prints filled, a base above the level) → 26369-26408",
+   "quote": "26146–26208 | Short fail/LAAF (C/C+): Downgraded from a B/B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26146,
+     26208
+    ],
+    "tgt": [
+     26050.75,
+     [
+      25931,
+      25969
+     ]
+    ],
+    "invalid": [
+     26273
+    ],
+    "stop": [
+     26227.5
+    ],
+    "be": [
+     26064.5
+    ]
+   },
+   "risk": {
+    "entry": "26146",
+    "stop": "26227.5",
+    "stop_pts": "81.5",
+    "be": "26064.5",
+    "his": "26273",
+    "his_pts": "127",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.1"
+    ],
+    "his_n": [
+     "2.0",
+     "3.9"
+    ],
+    "tgts": [
+     {
+      "p": "26050.8",
+      "ours": "1.2",
+      "his": "0.8"
+     },
+     {
+      "p": "25931-25969",
+      "ours": "2.2",
+      "his": "1.4"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq4",
+   "instrument": "NQ",
+   "name": "Fail / failed reclaim of 26369-26408",
+   "dir": "short",
+   "tag": "B/B+ · downgraded from an A/A+ · sellers 'generally need to defend this area'",
+   "gate": "fail or failed reclaim of the weekly level 26369-26408; the rejection can start as high as 26504-26569 or 26603-26635",
+   "tgt": "26273 → 26146-26208 → 26050.75",
+   "stop": "above 26635: the level flips to support after a test of 26504-26569 or 26603-26635 → 26669-26718 → 26816-26822",
+   "quote": "26369–26408 | Short fail/failed reclaim (B/B+): Downgraded from an A/A+.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26369,
+     26408
+    ],
+    "tgt": [
+     26273,
+     [
+      26146,
+      26208
+     ],
+     26050.75
+    ],
+    "invalid": [
+     26635
+    ],
+    "stop": [
+     26450.5
+    ],
+    "be": [
+     26287.5
+    ]
+   },
+   "risk": {
+    "entry": "26369",
+    "stop": "26450.5",
+    "stop_pts": "81.5",
+    "be": "26287.5",
+    "his": "26635",
+    "his_pts": "266",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.1"
+    ],
+    "his_n": [
+     "0.9",
+     "1.9"
+    ],
+    "tgts": [
+     {
+      "p": "26273",
+      "ours": "1.2",
+      "his": "0.4"
+     },
+     {
+      "p": "26146-26208",
+      "ours": "2.0",
+      "his": "0.6"
+     },
+     {
+      "p": "26050.8",
+      "ours": "3.9",
+      "his": "1.2"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 10.5,
+  "NQ": 54.27
+ },
+ "stop_floor": {
+  "ES": 15.75,
+  "NQ": 81.5
+ }
+}
