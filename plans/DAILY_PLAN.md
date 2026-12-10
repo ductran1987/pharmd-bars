@@ -19,10 +19,12 @@ Nothing else is written by this job: no review page, no charts, no weekly files.
 
 ## The letter and the date
 
-- Gmail: `from:pharmdks@substack.com newer_than:3d`, plain text. The daily letter's title is "Market Analysis and Trades
-  for M/D" (the wording has changed before: look for "Trades for"). The weekly letter ("Market Analysis for the Week
-  …") is NOT this job.
-- Plan date = the M/D in the title (the letter is sent the afternoon or evening before; Monday's letter comes on the
+- Gmail: `from:pharmdks@substack.com newer_than:3d`, plain text. The daily letter's title is now
+  "<Weekday>'s ES & NQ Trading Plan | <Month D, YYYY>" (seen 12/9 and 12/10; before that "Market Analysis and Trades
+  for M/D"). The wording changes: the daily letter is the one that gives the graded ES and NQ trades for ONE trading
+  day. The weekly letter ("Market Analysis for the Week …"), essays (for example "Just Because It Reclaimed …") and
+  "New thread from PharmD_KS" mails are NOT this job.
+- Plan date = the date in the title (the letter is sent the afternoon or evening before; Monday's letter comes on the
   weekend). If that M/D is a weekend day, a holiday or a clear typo, use the next trading day and say so in `notes`.
   A two-day title → the first trading day it covers; say so in `notes`.
 - One file per day. If `plans/plan-<date>.json` exists already, do not write it again.
