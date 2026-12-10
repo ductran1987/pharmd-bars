@@ -108,9 +108,10 @@ not write them by hand.
 ## How ZoneGate reads a trade (jev/zones.py on the PC; copied into plans/validate_daily.py)
 
 It does NOT read `levels.gate` first. It reads the text:
-- The **zone** = the first price range written in `name`, else in `gate`, that overlaps `levels.gate`. If none overlaps:
-  the first range written at all; if no range is written: the first full price in `gate`. So a range written in the gate
-  text BEFORE the trade's own level ("…then reclaim 7211-7217") can become the zone by mistake.
+- The **zone** = the first price range written in `name`, else in `gate`, that overlaps `levels.gate`. If no written
+  range overlaps it (fix of 2026-12-10): the prices written in `name` (else in `gate`) that lie inside `levels.gate`; if
+  none: `levels.gate` itself. If no range is written at all: the first full price in `gate`, widened to `levels.gate`
+  when the text names both of its ends. So the zone is the plan's own level when the level's prices are in the name.
 - **T1 / T2** = the first price or range of the first / second piece of `tgt` (pieces are split at "→").
 - **Invalidation** = the first full price in `stop`.
 - The word **"hold"** (also "firm support", "firm resistance", "proves to be support / resistance") in `name` or `gate`
@@ -121,16 +122,17 @@ It does NOT read `levels.gate` first. It reads the text:
 ```
    zone  es2   long  zone 7209.5-7223  T1 7240.0  T2 7264.0  invalid 7177.0
    ERROR …   -> fix it, run again
-   ZONE  …   -> ZoneGate's zone would not match levels.gate (or there is no zone)
    warn  …   -> read it; fix it unless the letter really says so
 ```
 - Fix every **ERROR**.
 - Read every **warn**. A "HOLD style" warn is right when the letter says hold; when it does not, change the wording.
-- **ZONE lines: do NOT reword the trade to move the zone.** Write the trade the natural way (as in the examples), keep
-  the line, and list each ZONE line in your final output so Duc sees it. Reason: Duc's ZoneGate rule (2026-11-09) says
-  a change that lets ZoneGate take a trade it would not take before needs his confirmation on a later day. Making the
-  text fit the parser is such a change. When Duc confirms, `ZONE_MISMATCH_IS_ERROR` in validate_daily.py is set to True
-  and these lines become ERRORs that the writer fixes by putting the level's own range first in `name`.
+- **"ZoneGate's zone … does not touch levels.gate" and "ZoneGate would have NO zone" are ERRORs** (since 2026-12-10,
+  Duc: "fix part 2"). Fix the TEXT, not the numbers: put the trade's own level first in `name` as full prices
+  ("LBAF of Monday's RTH low 7167 (7149-7167)"), and keep other levels out of the start of `gate`. Never change
+  `levels.gate` to fit a wrong zone, never make the zone wider than the level in the letter, and never change `quote`.
+  The zone must be the level the LETTER gives for that trade.
+- A **gap-up-that-holds** trade (a true gap higher that holds / fails): write the words "gap up" in `name`, with its
+  level as full prices. ZoneGate has no rule for this kind of trade and skips it; that is intended.
 
 ## Steps
 

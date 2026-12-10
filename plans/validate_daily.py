@@ -2,7 +2,7 @@
     python3 plans/validate_daily.py plans/plan-2026-12-11.json
 
 Why: ZoneGate on Duc's PC builds its entry zones from the TEXT of each trade (name / gate / tgt / stop) with the parser
-copied below (jev/zones.py on the PC, copied 2026-12-10 - keep the two the same). A plan whose text is read
+copied below (jev/zones.py on the PC, copied 2026-12-10 with that day's levels.gate fix - keep the two the same). A plan whose text is read
 differently from its own levels.gate gives a wrong zone. This script shows, for every trade, the zone ZoneGate will
 build and fails when it does not match. It also checks the schema of plans/DAILY_PLAN.md.
 
@@ -55,6 +55,13 @@ def parse_trade(t, inst):
         hit = [r for r in rs if r[0] <= max(lg0) and r[1] >= min(lg0)]
         if hit:
             rs = hit
+        elif rs:
+            # no written range is the plan's resolved level (11/24 es4 "LBAF of Monday's RTH low 7167", gate text "...then
+            # reclaim 7211-7217 and 7223" -> it was 7211-7217): the prices written in the name, else the gate, that lie in
+            # levels.gate; none written there -> levels.gate itself
+            g0, g1 = min(lg0), max(lg0)
+            ins = [x for x in singles_in(t.get('name', '')) if g0 <= x <= g1] or [x for x in singles_in(gate) if g0 <= x <= g1]
+            rs = [(min(ins), max(ins))] if ins else [(g0, g1)]
     if rs: lo, hi = rs[0]
     else:
         s = singles_in(gate)
@@ -96,11 +103,10 @@ def parse_trade(t, inst):
 
 
 # ------------------------------------------------------------------------------------------------ the checks
-# A zone that ZoneGate would read differently from levels.gate, or not at all: reported as ZONE lines.
-# False (the setting since 2026-12-10) = report only: the writer must NOT reword a trade to move its zone, and says so in
-# its final output. True = they are ERRORs the writer fixes by rewording. Changing this to True changes which zones
-# ZoneGate gets, so under Duc's ZoneGate rule it needs his confirmation first (see plans/DAILY_PLAN.md).
-ZONE_MISMATCH_IS_ERROR = False
+# A zone that ZoneGate would read differently from levels.gate, or not at all, is an ERROR: the writer fixes the trade's
+# text until ZoneGate's zone is the plan's own level (Duc said so on 2026-12-10: "fix part 2"; before that it was only
+# reported). False = report only (ZONE lines).
+ZONE_MISMATCH_IS_ERROR = True
 RANGE_OK = {"ES": (4000, 9000), "NQ": (14000, 36000)}
 SPAN = {"ES": 400, "NQ": 2500}          # max plausible distance of a level from the plan's median level
 KINDS = ("up", "down", "pivot", "ref")
@@ -298,7 +304,7 @@ if __name__ == "__main__":
         for x in e:
             print("   ERROR", x)
         for x in z:
-            print("   ZONE ", x, "-> do NOT reword; report it")
+            print("   ZONE ", x)
         for x in w:
             print("   warn ", x)
         bad += bool(e)
