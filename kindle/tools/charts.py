@@ -411,8 +411,9 @@ def panel(fig, rect_mm, spec, fig_h_mm):
                         ax.axvline(k - 0.5, color=MID if day.dayofweek else INK, lw=0.35 if day.dayofweek else 0.6,
                                    ls=(0, (1, 2)) if day.dayofweek else "solid", zorder=0.5)
             elif tf == "1w":
-                if (k == 0 or t.month != idx[k - 1].month) and not (ticks and k - ticks[-1] < 3):
-                    ticks.append(k); labels.append(t.strftime("%b"))
+                fri = t + pd.Timedelta(days=4)                           # label a week by its Friday's month
+                if (k == 0 or fri.month != (idx[k - 1] + pd.Timedelta(days=4)).month) and not (ticks and k - ticks[-1] < 3):
+                    ticks.append(k); labels.append(fri.strftime("%b"))
                     ax.axvline(k - 0.5, color=MID, lw=0.35, ls=(0, (1, 2)), zorder=0.5)
             elif tf == "1d":
                 if n > 75:
