@@ -30,7 +30,8 @@ Read both examples before you write a spec.
    Run every command below from `/tmp/kindle/repo`.
 2. Letter HTML: `mcp__Gmail__get_message` with the letter's message id and `messageFormat` FULL_CONTENT.
    The result is too large, so the tool saves it to a file and tells you the path. Copy that file to
-   `/tmp/kindle/msg.json` (JSON with `htmlBody` and `plaintextBody`). Read the letter's full plain text.
+   `/tmp/kindle/msg.json` (JSON with `htmlBody` and `plaintextBody`). If the result comes back inline
+   instead, write it to that file yourself, unchanged. Read the letter's full plain text.
 3. Bars: `python3 kindle/tools/facts.py SESSION_DATE` (daily: the RTH day before the plan date, for example
    Thursday for Friday's plan; weekly: the Friday before the week). If the newest bar is older than
    SESSION_DATE 17:00 ET, refresh once:
@@ -38,11 +39,20 @@ Read both examples before you write a spec.
    wait 150 seconds, `git pull`, and run facts.py again.
 4. Contract check: compare 2 to 4 prices that the letter gives as facts (that day's RTH low or high, the
    opening-range low, the spike base, single prints, the week's high or low, Friday's low) with facts.py.
-   They must match within 0.25. If they are off by a roll-sized gap (ES about 40-80, NQ about 200-400
-   points), the letter is on another contract: if `bars/contracts/<contract>_5m.csv` exists and has that
-   session, set `KINDLE_CONTRACT_ES=ESH7` (or `_NQ`, the letter's contract) for every command and check
-   again. If there is no matching data, or the bars are still old after the refresh: build the PDF with no
-   charts (`"_sections": {}`) and say why in the report.
+   They must match within 0.25.
+   Around a quarterly roll (for example the week of 12/13/2026, ESZ6 -> ESH7) the letter and the bars can
+   be on different contracts. Then every fact is off by about the same roll-sized amount (ES about 40-80,
+   NQ about 200-400 points; the differences agree within about 1 ES point or 4 NQ points). Fix it so:
+   - If `bars/contracts/<contract>_5m.csv` exists and has the session, set `KINDLE_CONTRACT_ES=ESH7`
+     (or `_NQ`) for every command.
+   - Otherwise shift the bars onto the letter's contract: `KINDLE_SHIFT_ES=<offset>` (and/or `_NQ`), the
+     offset = letter price minus bar price. If the bar file has already switched to the new contract at a
+     time T (a jump at a Sunday open; see `contracts.py` YF_SEGMENTS), use `KINDLE_SHIFT_ES="<offset>@<T ET>"`
+     so only the older bars move. Set it for every command (facts, charts, builder).
+   Run facts.py again: the facts must now match within about 1 ES point or 4 NQ points. Add to every chart
+   subtitle "Bars shifted +<offset> to <contract> (approx.)" and say it in the report.
+   If the facts do not agree, or the bars are still old after the refresh: build the PDF with no charts
+   (`"_sections": {}`) and say why in the report.
 5. Write the spec `/tmp/kindle/spec.json` (see below). Use facts.py output for times, single prints and
    ranges.
 6. Draw: `python3 kindle/tools/legend.py /tmp/kindle/fig/legend.png` and

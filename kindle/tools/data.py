@@ -1,8 +1,11 @@
 """Bar loading and TPO helpers for the PharmD Kindle builder (kindle/tools).
 
 Bars come from the repo's bars/ folder (yfinance ES=F / NQ=F continuous, ET timestamps).
-If the letter is on another contract than the continuous file (around a roll), set
-KINDLE_CONTRACT_ES=ESH7 (or KINDLE_CONTRACT_NQ=...) to read bars/contracts/<ES H 27>_5m.csv instead.
+Around a roll the letter can be on another contract than the continuous file:
+- KINDLE_CONTRACT_ES=ESH7 (or _NQ) reads bars/contracts/ESH27_5m.csv for 5-min bars, if that file exists;
+- KINDLE_SHIFT_ES=47.25 adds 47.25 to every bar's prices (all bar files), so the bars sit on the letter's
+  contract; KINDLE_SHIFT_ES="47.25@2026-12-13 18:00" shifts only the bars before that ET time (use this after
+  the continuous file itself has switched to the new contract at that time).
 """
 import os, pathlib
 import pandas as pd, numpy as np
@@ -26,7 +29,17 @@ def load(sym, tf="5m"):
     f = (_contract_file(sym) if tf == "5m" else None) or REPO / "bars" / f"{sym}_{tf}.csv"
     d = pd.read_csv(f)
     d["time"] = pd.to_datetime(d["time"], utc=True).dt.tz_convert("America/New_York")
-    return d.set_index("time").sort_index()
+    d = d.set_index("time").sort_index()
+    sh = os.environ.get(f"KINDLE_SHIFT_{sym}", "").strip()
+    if sh:
+        val, _, cut = sh.partition("@")
+        cols = ["Open", "High", "Low", "Close"]
+        if cut.strip():
+            m = d.index < pd.Timestamp(cut.strip(), tz="America/New_York")
+            d.loc[m, cols] = d.loc[m, cols] + float(val)
+        else:
+            d[cols] = d[cols] + float(val)
+    return d
 
 
 def rth(d, day):
