@@ -1,0 +1,1013 @@
+{
+ "_letter": "Balance, Inflection, and the Burden of Proof | Market Analysis for the Week of 12/6/2026 (sent 2026-12-05 16:51Z)",
+ "_kind": "weekly",
+ "_sections": {
+  "Levels": [
+   "levels-ES",
+   "levels-NQ"
+  ],
+  "COMMENTARY": [
+   "commentary-ES",
+   "commentary-NQ"
+  ],
+  "ES": [
+   "es_week"
+  ],
+  "ES · Trading Higher": [
+   "es_higher"
+  ],
+  "ES · Trading Lower": [
+   "es_lower"
+  ],
+  "NQ": [
+   "nq_week"
+  ],
+  "NQ · Trading Higher": [
+   "nq_higher"
+  ],
+  "NQ · Trading Lower": [
+   "nq_lower"
+  ]
+ },
+ "_derived": [
+  {
+   "value": 24976.5,
+   "why": "NQ 11/20 RTH low = bottom of the three-week RTH range (bars)"
+  },
+  {
+   "value": 29000,
+   "why": "his 'key 29k range'"
+  }
+ ],
+ "levels-ES": {
+  "panels": [
+   {
+    "title": "ES — 4-hour bars since 11/16, with every weekly level",
+    "subtitle": "Right: volume profiles (dark = 70% value area, line = POC). Starred (*) = stronger.",
+    "chart": "bars",
+    "sym": "ES",
+    "tf": "4h",
+    "start": "2026-11-15 18:00",
+    "end": "2026-12-04 17:00",
+    "height": 104,
+    "ylim": [
+     6880,
+     7560
+    ],
+    "vp": [
+     {
+      "label": "since\n11/16",
+      "start": "2026-11-15 18:00",
+      "end": "2026-12-04 17:00"
+     },
+     {
+      "label": "last\nweek",
+      "start": "2026-11-29 18:00",
+      "end": "2026-12-04 17:00"
+     }
+    ],
+    "vp_row": 2.0,
+    "vp_w": 11.0,
+    "levels": [
+     {
+      "lo": 7538,
+      "kind": "ref",
+      "tag": "11/16 week high"
+     },
+     {
+      "lo": 7490,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7504,
+      "txt": "7490–7504*"
+     },
+     {
+      "lo": 7461,
+      "kind": "weekly",
+      "tag": "monitor for LAAF",
+      "hi": 7469,
+      "txt": "7461–7469*"
+     },
+     {
+      "lo": 7436,
+      "kind": "weekly",
+      "tag": "monitor for LAAF",
+      "hi": 7438
+     },
+     {
+      "lo": 7412,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7420
+     },
+     {
+      "lo": 7388,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7396,
+      "txt": "7388–7396*"
+     },
+     {
+      "lo": 7346,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7350
+     },
+     {
+      "lo": 7308,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7322,
+      "txt": "7308–7322*"
+     },
+     {
+      "lo": 7278,
+      "kind": "ref",
+      "tag": "11/29 week low"
+     },
+     {
+      "lo": 7240,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7247
+     },
+     {
+      "lo": 7214,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7223,
+      "txt": "7214–7223*"
+     },
+     {
+      "lo": 7177,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7182
+     },
+     {
+      "lo": 7140,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7152,
+      "txt": "7140–7152*"
+     },
+     {
+      "lo": 7079,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7089
+     },
+     {
+      "lo": 7031,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7043
+     },
+     {
+      "lo": 6999,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7003,
+      "txt": "6999–7003*"
+     },
+     {
+      "lo": 6982,
+      "kind": "ref",
+      "tag": ""
+     },
+     {
+      "lo": 6947,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 6955
+     }
+    ]
+   }
+  ]
+ },
+ "levels-NQ": {
+  "panels": [
+   {
+    "title": "NQ — 4-hour bars since 11/16, with every weekly level",
+    "subtitle": "Right: volume profiles (dark = 70% value area, line = POC). Starred (*) = stronger.",
+    "chart": "bars",
+    "sym": "NQ",
+    "tf": "4h",
+    "start": "2026-11-15 18:00",
+    "end": "2026-12-04 17:00",
+    "height": 104,
+    "ylim": [
+     24850,
+     28500
+    ],
+    "vp": [
+     {
+      "label": "since\n11/16",
+      "start": "2026-11-15 18:00",
+      "end": "2026-12-04 17:00"
+     },
+     {
+      "label": "last\nweek",
+      "start": "2026-11-29 18:00",
+      "end": "2026-12-04 17:00"
+     }
+    ],
+    "vp_row": 10.0,
+    "vp_w": 11.0,
+    "levels": [
+     {
+      "lo": 28400,
+      "kind": "weekly",
+      "tag": "monitor for LAAF",
+      "hi": 28443,
+      "txt": "28400–28443*"
+     },
+     {
+      "lo": 28200,
+      "kind": "weekly",
+      "tag": "monitor failed reclaim",
+      "hi": 28233,
+      "txt": "28200–28233*"
+     },
+     {
+      "lo": 28096,
+      "kind": "weekly",
+      "tag": "monitor for LAAF",
+      "hi": 28129,
+      "txt": "28096–28129*"
+     },
+     {
+      "lo": 27793,
+      "kind": "weekly",
+      "tag": "monitor for LAAF",
+      "hi": 27838
+     },
+     {
+      "lo": 27588,
+      "kind": "weekly",
+      "tag": "monitor for LAAF",
+      "hi": 27622,
+      "txt": "27588–27622*"
+     },
+     {
+      "lo": 27425,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 27458
+     },
+     {
+      "lo": 27313,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 27339,
+      "txt": "27313–27339*"
+     },
+     {
+      "lo": 27201.5,
+      "kind": "ref",
+      "tag": ""
+     },
+     {
+      "lo": 26948,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 26969
+     },
+     {
+      "lo": 26669,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 26718,
+      "txt": "26669–26718*"
+     },
+     {
+      "lo": 26504,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 26569,
+      "txt": "26504–26569*"
+     },
+     {
+      "lo": 26369,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 26408,
+      "txt": "26369–26408*"
+     },
+     {
+      "lo": 26146,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 26208
+     },
+     {
+      "lo": 25931,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 25969,
+      "txt": "25931–25969*"
+     },
+     {
+      "lo": 25687,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 25730
+     },
+     {
+      "lo": 25438,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 25493,
+      "txt": "25438–25493*"
+     },
+     {
+      "lo": 24969,
+      "kind": "weekly",
+      "tag": "monitor for LBAF",
+      "hi": 25027,
+      "txt": "24969–25027*"
+     }
+    ]
+   }
+  ]
+ },
+ "commentary-ES": {
+  "panels": [
+   {
+    "title": "ES — weekly bars in 2026: the yearly profile, YTD VWAP and the mother bar",
+    "subtitle": "Dashed curve = YTD VWAP. Right: 2026 volume profile. Boxes from this letter's big-picture charts.",
+    "chart": "bars",
+    "sym": "ES",
+    "tf": "1w",
+    "start": "2026-01-01 18:00",
+    "end": "2026-12-04 17:00",
+    "height": 92,
+    "ylim": [
+     6300,
+     7950
+    ],
+    "vp": [
+     {
+      "label": "2026\nprofile",
+      "start": "2026-01-01 18:00",
+      "end": "2026-12-04 17:00"
+     }
+    ],
+    "vp_row": 5.0,
+    "vp_w": 16.0,
+    "vwap": [
+     {
+      "start": "2026-01-01 18:00",
+      "label": "YTD VWAP (approx.)"
+     }
+    ],
+    "boxes": [
+     {
+      "from": "2026-11-16",
+      "lo": 6898,
+      "hi": 7538.75,
+      "label": "mother bar",
+      "style": "dotted"
+     },
+     {
+      "from": "2026-11-16",
+      "lo": 7183,
+      "hi": 7217,
+      "style": "dashed"
+     }
+    ],
+    "levels": [
+     {
+      "lo": 7538.75,
+      "kind": "ref",
+      "tag": "11/15-week RTH high"
+     },
+     {
+      "lo": 7438.25,
+      "kind": "ref",
+      "tag": "last week's high (poor)"
+     },
+     {
+      "lo": 7183,
+      "kind": "range",
+      "tag": "yellow rectangle",
+      "hi": 7217,
+      "txt": "7183–7217",
+      "from": "2026-11-16"
+     },
+     {
+      "lo": 6898,
+      "kind": "ref",
+      "tag": "11/15-week RTH low"
+     }
+    ]
+   }
+  ]
+ },
+ "commentary-NQ": {
+  "panels": [
+   {
+    "title": "NQ — weekly bars in 2026: yearly profile, VWAPs, 3-week balance",
+    "subtitle": "Dashed curves = YTD VWAP and VWAP from the 10/6 ATH. Right: 2026 volume profile.",
+    "chart": "bars",
+    "sym": "NQ",
+    "tf": "1w",
+    "start": "2026-01-01 18:00",
+    "end": "2026-12-04 17:00",
+    "height": 92,
+    "ylim": [
+     22800,
+     31800
+    ],
+    "vp": [
+     {
+      "label": "2026\nprofile",
+      "start": "2026-01-01 18:00",
+      "end": "2026-12-04 17:00"
+     }
+    ],
+    "vp_row": 20.0,
+    "vp_w": 16.0,
+    "vwap": [
+     {
+      "start": "2026-01-01 18:00",
+      "label": "YTD VWAP (approx.)"
+     },
+     {
+      "start": "2026-10-06 11:00",
+      "label": "VWAP from ATH (approx.)"
+     }
+    ],
+    "boxes": [
+     {
+      "from": "2026-11-16",
+      "lo": 24976.5,
+      "hi": 27838,
+      "label": "3-week balance",
+      "style": "dotted"
+     }
+    ],
+    "levels": [
+     {
+      "lo": 29000,
+      "kind": "ref",
+      "tag": "the key 29k range"
+     },
+     {
+      "lo": 28096,
+      "kind": "range",
+      "tag": "two major levels (see list)",
+      "hi": 28233,
+      "txt": "28096–28233",
+      "from": "2026-10-05"
+     },
+     {
+      "lo": 27793,
+      "kind": "weekly",
+      "tag": "multi-week balance high",
+      "hi": 27838
+     },
+     {
+      "lo": 25969,
+      "kind": "range",
+      "tag": "yellow rectangle",
+      "hi": 26399,
+      "txt": "25969–26399",
+      "from": "2026-11-16"
+     }
+    ]
+   }
+  ]
+ },
+ "es_week": {
+  "panels": [
+   {
+    "title": "ES — 1-hour bars last week (11/30–12/4): the double distribution",
+    "subtitle": "Right: last week's volume profile. 7388–7396 splits the upper and the lower distribution.",
+    "chart": "bars",
+    "sym": "ES",
+    "tf": "1h",
+    "start": "2026-11-29 18:00",
+    "end": "2026-12-04 17:00",
+    "height": 100,
+    "vp": [
+     {
+      "label": "last\nweek",
+      "start": "2026-11-29 18:00",
+      "end": "2026-12-04 17:00"
+     }
+    ],
+    "vp_row": 1.0,
+    "vp_w": 16.0,
+    "levels": [
+     {
+      "lo": 7438.25,
+      "kind": "ref",
+      "tag": "poor high (Wed)",
+      "from": "2026-12-02 09:00"
+     },
+     {
+      "lo": 7436.5,
+      "kind": "ref",
+      "tag": "11/19 high",
+      "label": false
+     },
+     {
+      "lo": 7412,
+      "kind": "weekly",
+      "tag": "magnet · weekly VPOC area",
+      "hi": 7420
+     },
+     {
+      "lo": 7396.25,
+      "kind": "ref",
+      "tag": "post-NFP high",
+      "from": "2026-12-04 08:30"
+     },
+     {
+      "lo": 7388,
+      "kind": "weekly",
+      "tag": "splits the distributions",
+      "hi": 7396,
+      "txt": "7388–7396*"
+     },
+     {
+      "lo": 7384,
+      "kind": "ref",
+      "tag": "Fri RTH high",
+      "from": "2026-12-04 09:30"
+     },
+     {
+      "lo": 7346,
+      "kind": "weekly",
+      "tag": "A-period singles above (Fri)",
+      "hi": 7350
+     },
+     {
+      "lo": 7308,
+      "kind": "weekly",
+      "tag": "held 3 times; lost Fri",
+      "hi": 7322,
+      "txt": "7308–7322*"
+     },
+     {
+      "lo": 7284,
+      "kind": "ref",
+      "tag": "honorable mention (no closes below)"
+     },
+     {
+      "lo": 7278.25,
+      "kind": "ref",
+      "tag": "Fri low",
+      "from": "2026-12-04 15:00"
+     }
+    ]
+   }
+  ]
+ },
+ "es_higher": {
+  "panels": [
+   {
+    "title": "ES — 4-hour bars since 11/16: the trading-higher path",
+    "subtitle": "Read from the bottom up: 7308–7322 must be reclaimed first.",
+    "chart": "bars",
+    "sym": "ES",
+    "tf": "4h",
+    "start": "2026-11-15 18:00",
+    "end": "2026-12-04 17:00",
+    "height": 100,
+    "ylim": [
+     7255,
+     7560
+    ],
+    "levels": [
+     {
+      "lo": 7538.75,
+      "kind": "ref",
+      "tag": "11/15-week RTH high"
+     },
+     {
+      "lo": 7490,
+      "kind": "weekly",
+      "tag": "major supply",
+      "hi": 7504,
+      "txt": "7490–7504*"
+     },
+     {
+      "lo": 7461,
+      "kind": "weekly",
+      "tag": "respect; less keen to short",
+      "hi": 7469,
+      "txt": "7461–7469*"
+     },
+     {
+      "lo": 7438.25,
+      "kind": "ref",
+      "tag": "poor high: LAAF watch / squeeze"
+     },
+     {
+      "lo": 7436.5,
+      "kind": "ref",
+      "tag": "11/19 high"
+     },
+     {
+      "lo": 7412,
+      "kind": "weekly",
+      "tag": "magnet",
+      "hi": 7420
+     },
+     {
+      "lo": 7396.25,
+      "kind": "ref",
+      "tag": "post-NFP high"
+     },
+     {
+      "lo": 7388,
+      "kind": "weekly",
+      "tag": "firm reclaim → 7412–7420",
+      "hi": 7396,
+      "txt": "7388–7396*"
+     },
+     {
+      "lo": 7384,
+      "kind": "ref",
+      "tag": "Fri RTH high (LBAF target)"
+     },
+     {
+      "lo": 7346,
+      "kind": "weekly",
+      "tag": "checkpoint (A-period singles)",
+      "hi": 7350
+     },
+     {
+      "lo": 7308,
+      "kind": "weekly",
+      "tag": "reclaim = trading higher",
+      "hi": 7322,
+      "txt": "7308–7322*"
+     },
+     {
+      "lo": 7284,
+      "kind": "ref",
+      "tag": "Fri low area: direct move up"
+     }
+    ]
+   }
+  ]
+ },
+ "es_lower": {
+  "panels": [
+   {
+    "title": "ES — 4-hour bars since 11/16: the trading-lower path",
+    "subtitle": "Right: volume since 11/16. Little volume or value was built below 7140–7152.",
+    "chart": "bars",
+    "sym": "ES",
+    "tf": "4h",
+    "start": "2026-11-15 18:00",
+    "end": "2026-12-04 17:00",
+    "height": 104,
+    "ylim": [
+     6880,
+     7340
+    ],
+    "vp": [
+     {
+      "label": "since\n11/16",
+      "start": "2026-11-15 18:00",
+      "end": "2026-12-04 17:00"
+     }
+    ],
+    "vp_row": 2.0,
+    "vp_w": 14.0,
+    "boxes": [
+     {
+      "from": "2026-11-19 18:00",
+      "lo": 7177,
+      "hi": 7223,
+      "label": "best higher-low area",
+      "style": "dashed"
+     }
+    ],
+    "levels": [
+     {
+      "lo": 7308,
+      "kind": "weekly",
+      "tag": "must reclaim for higher",
+      "hi": 7322,
+      "txt": "7308–7322*"
+     },
+     {
+      "lo": 7278.25,
+      "kind": "ref",
+      "tag": "this week's low: LBAF watch"
+     },
+     {
+      "lo": 7240,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7247
+     },
+     {
+      "lo": 7214,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7223,
+      "txt": "7214–7223*"
+     },
+     {
+      "lo": 7177,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 7182
+     },
+     {
+      "lo": 7140,
+      "kind": "weekly",
+      "tag": "last line of defense",
+      "hi": 7152,
+      "txt": "7140–7152*"
+     },
+     {
+      "lo": 6982.5,
+      "kind": "ref",
+      "tag": "11/22-week low"
+     },
+     {
+      "lo": 6898,
+      "kind": "ref",
+      "tag": "11/15-week low: the lows"
+     }
+    ]
+   }
+  ]
+ },
+ "nq_week": {
+  "panels": [
+   {
+    "title": "NQ — 1-hour bars last week (11/30–12/4)",
+    "subtitle": "Right: last week's volume profile (double distribution; cleaner on RTH-only).",
+    "chart": "bars",
+    "sym": "NQ",
+    "tf": "1h",
+    "start": "2026-11-29 18:00",
+    "end": "2026-12-04 17:00",
+    "height": 100,
+    "vp": [
+     {
+      "label": "last\nweek",
+      "start": "2026-11-29 18:00",
+      "end": "2026-12-04 17:00"
+     }
+    ],
+    "vp_row": 5.0,
+    "vp_w": 16.0,
+    "levels": [
+     {
+      "lo": 27793,
+      "kind": "weekly",
+      "tag": "3-week RTH range top",
+      "hi": 27838
+     },
+     {
+      "lo": 27588,
+      "kind": "weekly",
+      "tag": "stiff resistance Tue/Wed",
+      "hi": 27622,
+      "txt": "27588–27622*"
+     },
+     {
+      "lo": 27313,
+      "kind": "weekly",
+      "tag": "key level",
+      "hi": 27339,
+      "txt": "27313–27339*"
+     },
+     {
+      "lo": 27201.5,
+      "kind": "ref",
+      "tag": ""
+     },
+     {
+      "lo": 27169,
+      "kind": "ref",
+      "tag": "daily: Fri lower high",
+      "from": "2026-12-04 09:30"
+     },
+     {
+      "lo": 27069,
+      "kind": "ref",
+      "tag": "daily: Fri lower high",
+      "from": "2026-12-04 09:30"
+     },
+     {
+      "lo": 26948,
+      "kind": "weekly",
+      "tag": "key level",
+      "hi": 26969
+     },
+     {
+      "lo": 26825,
+      "kind": "ref",
+      "tag": "Sunday open"
+     },
+     {
+      "lo": 26818.75,
+      "kind": "ref",
+      "tag": "Fri low: mark it",
+      "from": "2026-12-04 15:00"
+     }
+    ]
+   }
+  ]
+ },
+ "nq_higher": {
+  "panels": [
+   {
+    "title": "NQ — 4-hour bars since 11/16: the trading-higher path",
+    "subtitle": "Read from the bottom up: back above 26948–26969 first.",
+    "chart": "bars",
+    "sym": "NQ",
+    "tf": "4h",
+    "start": "2026-11-15 18:00",
+    "end": "2026-12-04 17:00",
+    "height": 100,
+    "ylim": [
+     26700,
+     28500
+    ],
+    "levels": [
+     {
+      "lo": 29000,
+      "kind": "ref",
+      "tag": "key 29k range",
+      "fit": false
+     },
+     {
+      "lo": 28200,
+      "kind": "weekly",
+      "tag": "failed-reclaim watch",
+      "hi": 28233,
+      "txt": "28200–28233*"
+     },
+     {
+      "lo": 28096,
+      "kind": "weekly",
+      "tag": "LAAF watch; AVWAP from ATH",
+      "hi": 28129,
+      "txt": "28096–28129*"
+     },
+     {
+      "lo": 27793,
+      "kind": "weekly",
+      "tag": "balance high: LAAF → back down",
+      "hi": 27838
+     },
+     {
+      "lo": 27588,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 27622,
+      "txt": "27588–27622*"
+     },
+     {
+      "lo": 27425,
+      "kind": "weekly",
+      "tag": "",
+      "hi": 27458
+     },
+     {
+      "lo": 27313,
+      "kind": "weekly",
+      "tag": "firm reclaim = upper distribution",
+      "hi": 27339,
+      "txt": "27313–27339*"
+     },
+     {
+      "lo": 27201.5,
+      "kind": "ref",
+      "tag": ""
+     },
+     {
+      "lo": 27169,
+      "kind": "ref",
+      "tag": "daily"
+     },
+     {
+      "lo": 27069,
+      "kind": "ref",
+      "tag": "daily"
+     },
+     {
+      "lo": 26948,
+      "kind": "weekly",
+      "tag": "back above = lower distribution",
+      "hi": 26969
+     }
+    ]
+   }
+  ]
+ },
+ "nq_lower": {
+  "panels": [
+   {
+    "title": "NQ — 4-hour bars since 11/16: the trading-lower path",
+    "subtitle": "Right: volume since 11/16. Little value was built below 25931–25969.",
+    "chart": "bars",
+    "sym": "NQ",
+    "tf": "4h",
+    "start": "2026-11-15 18:00",
+    "end": "2026-12-04 17:00",
+    "height": 104,
+    "ylim": [
+     24850,
+     27050
+    ],
+    "vp": [
+     {
+      "label": "since\n11/16",
+      "start": "2026-11-15 18:00",
+      "end": "2026-12-04 17:00"
+     }
+    ],
+    "vp_row": 10.0,
+    "vp_w": 14.0,
+    "boxes": [
+     {
+      "from": "2026-11-29 18:00",
+      "lo": 25969,
+      "hi": 26399,
+      "label": "yellow rectangle",
+      "style": "dashed"
+     }
+    ],
+    "levels": [
+     {
+      "lo": 26948,
+      "kind": "weekly",
+      "tag": "must reclaim (with Fri low)",
+      "hi": 26969
+     },
+     {
+      "lo": 26818.75,
+      "kind": "ref",
+      "tag": "Fri low: quick LBAF watch"
+     },
+     {
+      "lo": 26669,
+      "kind": "weekly",
+      "tag": "best look for bulls",
+      "hi": 26718,
+      "txt": "26669–26718*"
+     },
+     {
+      "lo": 26504,
+      "kind": "weekly",
+      "tag": "best look for bulls",
+      "hi": 26569,
+      "txt": "26504–26569*"
+     },
+     {
+      "lo": 26369,
+      "kind": "weekly",
+      "tag": "rectangle top · ATH backtest",
+      "hi": 26408,
+      "txt": "26369–26408*"
+     },
+     {
+      "lo": 26146,
+      "kind": "weekly",
+      "tag": "Thanksgiving-week RTH gap",
+      "hi": 26208
+     },
+     {
+      "lo": 25931,
+      "kind": "weekly",
+      "tag": "rectangle bottom",
+      "hi": 25969,
+      "txt": "25931–25969*"
+     },
+     {
+      "lo": 25687,
+      "kind": "weekly",
+      "tag": "demand (incl. 2026 open)",
+      "hi": 25730
+     },
+     {
+      "lo": 25438,
+      "kind": "weekly",
+      "tag": "demand",
+      "hi": 25493,
+      "txt": "25438–25493*"
+     },
+     {
+      "lo": 24969,
+      "kind": "weekly",
+      "tag": "LBAF watch · double bottom",
+      "hi": 25027,
+      "txt": "24969–25027*"
+     }
+    ]
+   }
+  ]
+ }
+}

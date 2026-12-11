@@ -1,0 +1,974 @@
+{
+ "_letter": "Friday's ES & NQ Trading Plan | December 11, 2026 (sent 2026-12-10 23:13Z = 6:13 PM ET)",
+ "_kind": "daily",
+ "_sections": {
+  "Levels": [
+   "levels-ES",
+   "levels-NQ"
+  ],
+  "Commentary": [
+   "commentary-ES",
+   "commentary-NQ"
+  ],
+  "ES": [
+   "es_price"
+  ],
+  "ES · Trading Lower": [
+   "es_lower"
+  ],
+  "ES · Trading Higher": [
+   "es_higher"
+  ],
+  "NQ": [
+   "nq_price"
+  ],
+  "NQ · Trading Lower": [
+   "nq_lower"
+  ],
+  "NQ · Trading Higher": [
+   "nq_higher"
+  ],
+  "TRADES": [
+   "trades-ES",
+   "trades-NQ"
+  ]
+ },
+ "_derived": [
+  {
+   "value": 7273.75,
+   "why": "ES Thu 12/10 RTH high (bars)"
+  },
+  {
+   "value": 27030.75,
+   "why": "NQ Thu 12/10 RTH high (bars)"
+  },
+  {
+   "value": 7150.25,
+   "why": "ES C-period single prints (bars)"
+  },
+  {
+   "value": 7151,
+   "why": "ES C-period single prints (bars)"
+  },
+  {
+   "value": 7096.5,
+   "why": "ES G-period single prints (bars)"
+  },
+  {
+   "value": 7107,
+   "why": "ES G-period single prints (bars)"
+  },
+  {
+   "value": 7058.25,
+   "why": "ES M-period spike single prints (bars)"
+  },
+  {
+   "value": 26183.25,
+   "why": "NQ H-period single prints (bars)"
+  },
+  {
+   "value": 26191.75,
+   "why": "NQ H-period single prints (bars)"
+  },
+  {
+   "value": 26050.5,
+   "why": "NQ M-period spike single prints (bars)"
+  },
+  {
+   "value": 24976.5,
+   "why": "NQ 11/20 RTH low = bottom of the three-week range (bars)"
+  }
+ ],
+ "levels-ES": {
+  "panels": [
+   {
+    "title": "ES — 1-hour bars this week, with tonight's daily levels",
+    "subtitle": "Dotted lines = Thursday's RTH high and low (he asks you to mark these yourself).",
+    "chart": "bars",
+    "sym": "ES",
+    "tf": "1h",
+    "start": "2026-12-06 18:00",
+    "end": "2026-12-10 18:45",
+    "after": "2026-12-10 18:13",
+    "height": 58,
+    "levels": [
+     {
+      "lo": 7274,
+      "hi": 7278,
+      "kind": "daily",
+      "tag": "daily"
+     },
+     {
+      "lo": 7273.75,
+      "kind": "ref",
+      "tag": "Thu RTH high",
+      "label": false
+     },
+     {
+      "lo": 7196.25,
+      "kind": "line",
+      "txt": "7196.25*",
+      "tag": "monitor for LAAF"
+     },
+     {
+      "lo": 7096,
+      "hi": 7109,
+      "kind": "daily",
+      "tag": "daily"
+     },
+     {
+      "lo": 7058.5,
+      "kind": "line",
+      "tag": "spike base"
+     },
+     {
+      "lo": 7044.25,
+      "kind": "ref",
+      "tag": "Thu RTH low"
+     },
+     {
+      "lo": 6809,
+      "hi": 6813,
+      "kind": "daily",
+      "tag": "daily (far below)",
+      "fit": false
+     }
+    ]
+   }
+  ]
+ },
+ "levels-NQ": {
+  "panels": [
+   {
+    "title": "NQ — 1-hour bars this week, with tonight's daily levels",
+    "chart": "bars",
+    "sym": "NQ",
+    "tf": "1h",
+    "start": "2026-12-06 18:00",
+    "end": "2026-12-10 18:45",
+    "after": "2026-12-10 18:13",
+    "height": 58,
+    "levels": [
+     {
+      "lo": 27069,
+      "hi": 27083,
+      "kind": "daily",
+      "tag": "daily"
+     },
+     {
+      "lo": 27030.75,
+      "kind": "ref",
+      "tag": "Thu RTH high"
+     },
+     {
+      "lo": 26816,
+      "hi": 26822,
+      "kind": "daily",
+      "tag": "daily"
+     },
+     {
+      "lo": 26603,
+      "hi": 26635,
+      "kind": "daily",
+      "tag": "daily"
+     },
+     {
+      "lo": 26273,
+      "kind": "line",
+      "tag": "monitor for LAAF"
+     },
+     {
+      "lo": 26050.75,
+      "kind": "line",
+      "tag": "spike base"
+     },
+     {
+      "lo": 25968.5,
+      "kind": "ref",
+      "tag": "Thu RTH low"
+     },
+     {
+      "lo": 25199,
+      "kind": "daily",
+      "tag": "daily (far below)",
+      "fit": false
+     }
+    ]
+   }
+  ]
+ },
+ "commentary-ES": {
+  "panels": [
+   {
+    "title": "ES — daily bars: this week's range broke inside the multi-week balance",
+    "subtitle": "Boxes from the 12/6 weekly letter. Right: volume profiles (dark = 70% value area, black line = POC).",
+    "chart": "bars",
+    "sym": "ES",
+    "tf": "1d",
+    "start": "2026-11-01 18:00",
+    "end": "2026-12-10 17:00",
+    "height": 70,
+    "gutter": 0.36,
+    "levels": [
+     {
+      "lo": 7438.25,
+      "kind": "ref",
+      "tag": "last week's high (poor high)",
+      "from": "2026-12-02"
+     },
+     {
+      "lo": 7209,
+      "hi": 7278,
+      "kind": "range",
+      "txt": "7209–7278",
+      "tag": "this week's range, broken",
+      "from": "2026-12-07"
+     },
+     {
+      "lo": 7031,
+      "hi": 7043,
+      "kind": "weekly",
+      "tag": "prior ATH"
+     },
+     {
+      "lo": 6982.5,
+      "kind": "ref",
+      "tag": "11/22-week low",
+      "from": "2026-11-25"
+     },
+     {
+      "lo": 6898,
+      "kind": "ref",
+      "tag": "11/20 low · box bottom",
+      "from": "2026-11-20"
+     }
+    ],
+    "boxes": [
+     {
+      "from": "2026-11-16",
+      "lo": 6898,
+      "hi": 7538.75,
+      "label": "mother bar",
+      "style": "dotted"
+     },
+     {
+      "from": "2026-11-19",
+      "lo": 6898,
+      "hi": 7436.5,
+      "label": "11/19–20 range",
+      "style": "dashed",
+      "label_pos": "bottom"
+     }
+    ],
+    "ylim": [
+     6880,
+     7560
+    ],
+    "after": "2026-12-10 18:13",
+    "vp": [
+     {
+      "label": "since\n11/16",
+      "start": "2026-11-15 18:00",
+      "end": "2026-12-10 17:00"
+     },
+     {
+      "label": "last\nweek",
+      "start": "2026-11-29 18:00",
+      "end": "2026-12-04 17:00"
+     },
+     {
+      "label": "this\nweek",
+      "start": "2026-12-06 18:00",
+      "end": "2026-12-10 17:00"
+     }
+    ],
+    "vp_row": 2.0,
+    "vp_w": 11.0
+   }
+  ]
+ },
+ "commentary-NQ": {
+  "panels": [
+   {
+    "title": "NQ — daily bars: this week's range broke inside the three-week balance",
+    "subtitle": "Boxes from the 12/6 weekly letter. Right: volume profiles (dark = 70% value area, black line = POC).",
+    "chart": "bars",
+    "sym": "NQ",
+    "tf": "1d",
+    "start": "2026-11-01 18:00",
+    "end": "2026-12-10 17:00",
+    "height": 70,
+    "gutter": 0.36,
+    "levels": [
+     {
+      "lo": 27793,
+      "hi": 27838,
+      "kind": "weekly",
+      "tag": "balance high"
+     },
+     {
+      "lo": 26369,
+      "hi": 26969,
+      "kind": "range",
+      "txt": "26369–26969",
+      "tag": "this week's range, broken",
+      "from": "2026-12-07"
+     },
+     {
+      "lo": 25931,
+      "hi": 25969,
+      "kind": "weekly",
+      "tag": "yellow rectangle low"
+     },
+     {
+      "lo": 24969,
+      "hi": 25027,
+      "kind": "weekly",
+      "tag": "the lows (11/20 · 11/25)"
+     }
+    ],
+    "boxes": [
+     {
+      "from": "2026-11-16",
+      "lo": 24976.5,
+      "hi": 27838,
+      "label": "three-week balance",
+      "style": "dotted"
+     },
+     {
+      "from": "2026-11-30",
+      "lo": 25969,
+      "hi": 26399,
+      "label": "yellow rectangle",
+      "style": "dashed",
+      "label_pos": "bottom"
+     }
+    ],
+    "ylim": [
+     24900,
+     28300
+    ],
+    "after": "2026-12-10 18:13",
+    "vp": [
+     {
+      "label": "since\n11/16",
+      "start": "2026-11-15 18:00",
+      "end": "2026-12-10 17:00"
+     },
+     {
+      "label": "last\nweek",
+      "start": "2026-11-29 18:00",
+      "end": "2026-12-04 17:00"
+     },
+     {
+      "label": "this\nweek",
+      "start": "2026-12-06 18:00",
+      "end": "2026-12-10 17:00"
+     }
+    ],
+    "vp_row": 10.0,
+    "vp_w": 11.0
+   }
+  ]
+ },
+ "es_price": {
+  "panels": [
+   {
+    "title": "ES — Thursday 12/10 cash session in 30-min periods (TPO letters A–M)",
+    "subtitle": "Hatched = single prints (only one period traded there). Profile: black rows = single prints.",
+    "chart": "tpo",
+    "sym": "ES",
+    "day": "2026-12-10",
+    "height": 104,
+    "row": 1.0,
+    "gutter": 0.42,
+    "levels": [
+     {
+      "lo": 7214,
+      "hi": 7223,
+      "kind": "weekly",
+      "txt": "7214–7223*",
+      "tag": "firm reclaim = difficult ask"
+     },
+     {
+      "lo": 7209.5,
+      "kind": "ref",
+      "tag": "Mon RTH low · reclaim"
+     },
+     {
+      "lo": 7196.25,
+      "kind": "line",
+      "tag": "A low = 5 & 30-min OR low",
+      "period": "A"
+     },
+     {
+      "lo": 7181,
+      "hi": 7196.25,
+      "kind": "singles",
+      "tag": "B-period single prints",
+      "period": "B"
+     },
+     {
+      "lo": 7177,
+      "hi": 7182,
+      "kind": "weekly",
+      "tag": "LAAF = setup until it trades"
+     },
+     {
+      "lo": 7140,
+      "hi": 7152,
+      "kind": "weekly",
+      "txt": "7140–7152*",
+      "tag": "2 ticks of singles inside"
+     },
+     {
+      "lo": 7150.25,
+      "hi": 7151,
+      "kind": "singles",
+      "period": "C",
+      "label": false
+     },
+     {
+      "lo": 7096,
+      "hi": 7109,
+      "kind": "daily",
+      "tag": "new daily · single prints"
+     },
+     {
+      "lo": 7096.5,
+      "hi": 7107,
+      "kind": "singles",
+      "period": "G",
+      "label": false
+     },
+     {
+      "lo": 7079,
+      "hi": 7089,
+      "kind": "weekly",
+      "tag": "may be S/R; caution below"
+     },
+     {
+      "lo": 7058.5,
+      "kind": "line",
+      "tag": "spike base (L-period low)",
+      "period": "L"
+     },
+     {
+      "lo": 7044.25,
+      "hi": 7058.25,
+      "kind": "singles",
+      "period": "M",
+      "label": false
+     },
+     {
+      "lo": 7044.25,
+      "kind": "ref",
+      "tag": "RTH low = end of spike"
+     },
+     {
+      "lo": 7031,
+      "hi": 7043,
+      "kind": "weekly",
+      "tag": "prior ATH = proxy for low"
+     }
+    ]
+   }
+  ]
+ },
+ "es_lower": {
+  "panels": [
+   {
+    "title": "ES — 4-hour bars since 11/20: the levels below Thursday's low",
+    "subtitle": "Starred (*) = stronger. Below 6947–6955 are his extra levels. Bars above 7,250 are cut off.",
+    "chart": "bars",
+    "sym": "ES",
+    "tf": "4h",
+    "start": "2026-11-19 18:00",
+    "end": "2026-12-10 18:45",
+    "after": "2026-12-10 18:13",
+    "height": 98,
+    "every_day": false,
+    "ylim": [
+     6808,
+     7250
+    ],
+    "levels": [
+     {
+      "lo": 7058.5,
+      "kind": "line",
+      "tag": "spike base = min. reclaim"
+     },
+     {
+      "lo": 7031,
+      "hi": 7043,
+      "kind": "weekly",
+      "tag": "prior ATH · LBAF watch"
+     },
+     {
+      "lo": 6999,
+      "hi": 7003,
+      "kind": "weekly",
+      "txt": "6999–7003*",
+      "tag": "\"important\": guards 6982.5"
+     },
+     {
+      "lo": 6982.5,
+      "kind": "ref",
+      "tag": "11/22-week low (11/25)"
+     },
+     {
+      "lo": 6947,
+      "hi": 6955,
+      "kind": "weekly",
+      "tag": "incl. 11/20 spike base"
+     },
+     {
+      "lo": 6925,
+      "hi": 6928,
+      "kind": "daily",
+      "txt": "6925–6928*",
+      "tag": "2026 RTH open"
+     },
+     {
+      "lo": 6898,
+      "hi": 6902,
+      "kind": "daily",
+      "txt": "6898–6902*",
+      "tag": "2026 ETH open"
+     },
+     {
+      "lo": 6878,
+      "hi": 6883,
+      "kind": "daily",
+      "txt": "6878–6883*",
+      "tag": "monitor for LBAF"
+     },
+     {
+      "lo": 6864,
+      "hi": 6869,
+      "kind": "daily",
+      "txt": "6864–6869*"
+     },
+     {
+      "lo": 6837,
+      "hi": 6847,
+      "kind": "daily",
+      "txt": "6837–6847*"
+     },
+     {
+      "lo": 6817,
+      "hi": 6822,
+      "kind": "daily",
+      "txt": "6817–6822*"
+     }
+    ],
+    "vp": [
+     {
+      "label": "VP since\n11/20",
+      "start": "2026-11-19 18:00",
+      "end": "2026-12-10 17:00"
+     }
+    ],
+    "vp_row": 2.0,
+    "vp_w": 14.0
+   }
+  ]
+ },
+ "es_higher": {
+  "panels": [
+   {
+    "title": "ES — 5-min bars, Thursday open to Friday overnight: the trading-higher path",
+    "subtitle": "Read from the bottom up. Shaded = after the 1 PM PT close. Bars end when the PDF was built.",
+    "chart": "bars",
+    "sym": "ES",
+    "tf": "5m",
+    "start": "2026-12-10 09:30",
+    "end": "2026-12-10 18:45",
+    "after": "2026-12-10 18:13",
+    "height": 98,
+    "levels": [
+     {
+      "lo": 7214,
+      "hi": 7223,
+      "kind": "weekly",
+      "txt": "7214–7223*",
+      "tag": "firm reclaim needed"
+     },
+     {
+      "lo": 7177,
+      "hi": 7182,
+      "kind": "weekly",
+      "tag": "LAAF can end the rally"
+     },
+     {
+      "lo": 7157,
+      "hi": 7163,
+      "kind": "minor",
+      "tag": "minor supply"
+     },
+     {
+      "lo": 7140,
+      "hi": 7152,
+      "kind": "weekly",
+      "txt": "7140–7152*",
+      "tag": "weekly"
+     },
+     {
+      "lo": 7120,
+      "hi": 7130,
+      "kind": "minor",
+      "tag": "minor supply"
+     },
+     {
+      "lo": 7096,
+      "hi": 7109,
+      "kind": "daily",
+      "tag": "firm base = relief rally"
+     },
+     {
+      "lo": 7079,
+      "hi": 7089,
+      "kind": "weekly",
+      "tag": "rejection → back to 7058.5"
+     },
+     {
+      "lo": 7058.5,
+      "kind": "line",
+      "tag": "spike base: reclaim first",
+      "from": "2026-12-10 15:00"
+     }
+    ]
+   }
+  ]
+ },
+ "nq_price": {
+  "panels": [
+   {
+    "title": "NQ — Thursday 12/10 cash session in 30-min periods (TPO letters A–M)",
+    "subtitle": "No B-period singles on NQ. Hatched = single prints. Profile: black rows = single prints.",
+    "chart": "tpo",
+    "sym": "NQ",
+    "day": "2026-12-10",
+    "height": 104,
+    "row": 4.0,
+    "gutter": 0.42,
+    "levels": [
+     {
+      "lo": 26369,
+      "hi": 26408,
+      "kind": "weekly",
+      "txt": "26369–26408*",
+      "tag": "NQ's key test"
+     },
+     {
+      "lo": 26273,
+      "kind": "line",
+      "tag": "daily · monitor for LAAF",
+      "period": "E"
+     },
+     {
+      "lo": 26219,
+      "hi": 26273,
+      "kind": "singles",
+      "tag": "single prints (large)",
+      "period": "G"
+     },
+     {
+      "lo": 26146,
+      "hi": 26208,
+      "kind": "weekly",
+      "tag": "weekly"
+     },
+     {
+      "lo": 26183.25,
+      "hi": 26191.75,
+      "kind": "singles",
+      "period": "H",
+      "label": false
+     },
+     {
+      "lo": 26050.75,
+      "kind": "line",
+      "tag": "spike base (L-period low)",
+      "period": "L"
+     },
+     {
+      "lo": 25968.5,
+      "hi": 26050.5,
+      "kind": "singles",
+      "period": "M",
+      "label": false
+     },
+     {
+      "lo": 25968.5,
+      "kind": "ref",
+      "txt": "25969",
+      "tag": "RTH low (25968.5) \"meme\""
+     },
+     {
+      "lo": 25931,
+      "hi": 25969,
+      "kind": "weekly",
+      "txt": "25931–25969*",
+      "tag": "proxy for the low"
+     }
+    ]
+   }
+  ]
+ },
+ "nq_lower": {
+  "panels": [
+   {
+    "title": "NQ — 4-hour bars since 11/20: the levels below Thursday's low",
+    "subtitle": "\"Follow the levels to the downside.\" Weekly levels from the 12/6 letter. Top cut off.",
+    "chart": "bars",
+    "sym": "NQ",
+    "tf": "4h",
+    "start": "2026-11-19 18:00",
+    "end": "2026-12-10 18:45",
+    "after": "2026-12-10 18:13",
+    "height": 98,
+    "ylim": [
+     24900,
+     26800
+    ],
+    "levels": [
+     {
+      "lo": 26050.75,
+      "kind": "line",
+      "tag": "spike base: must reclaim"
+     },
+     {
+      "lo": 25931,
+      "hi": 25969,
+      "kind": "weekly",
+      "txt": "25931–25969*",
+      "tag": "low proxy · higher-low edge"
+     },
+     {
+      "lo": 25863,
+      "kind": "ref",
+      "tag": "honorable mention (Jensen rally)"
+     },
+     {
+      "lo": 25687,
+      "hi": 25730,
+      "kind": "weekly",
+      "tag": "weekly"
+     },
+     {
+      "lo": 25438,
+      "hi": 25493,
+      "kind": "weekly",
+      "txt": "25438–25493*",
+      "tag": "weekly"
+     },
+     {
+      "lo": 25199,
+      "kind": "daily",
+      "tag": "daily"
+     },
+     {
+      "lo": 24969,
+      "hi": 25027,
+      "kind": "weekly",
+      "txt": "24969–25027*",
+      "tag": "LBAF watch · double bottom"
+     }
+    ],
+    "boxes": [
+     {
+      "from": "2026-11-30",
+      "lo": 25969,
+      "hi": 26399,
+      "label": "yellow rectangle (higher-low area)",
+      "style": "dashed",
+      "fit": false
+     }
+    ],
+    "vp": [
+     {
+      "label": "VP since\n11/20",
+      "start": "2026-11-19 18:00",
+      "end": "2026-12-10 17:00"
+     }
+    ],
+    "vp_row": 10.0,
+    "vp_w": 14.0
+   }
+  ]
+ },
+ "nq_higher": {
+  "panels": [
+   {
+    "title": "NQ — 5-min bars, Thursday open to Friday overnight: the trading-higher path",
+    "subtitle": "Read from the bottom up. Shaded = after the 1 PM PT close. Bars end when the PDF was built.",
+    "chart": "bars",
+    "sym": "NQ",
+    "tf": "5m",
+    "start": "2026-12-10 09:30",
+    "end": "2026-12-10 18:45",
+    "after": "2026-12-10 18:13",
+    "height": 98,
+    "levels": [
+     {
+      "lo": 26816,
+      "hi": 26822,
+      "kind": "daily",
+      "tag": "rotation target"
+     },
+     {
+      "lo": 26669,
+      "hi": 26718,
+      "kind": "weekly",
+      "txt": "26669–26718*",
+      "tag": "rotation target"
+     },
+     {
+      "lo": 26603,
+      "hi": 26635,
+      "kind": "daily",
+      "tag": "rejection risk"
+     },
+     {
+      "lo": 26504,
+      "hi": 26569,
+      "kind": "weekly",
+      "txt": "26504–26569*",
+      "tag": "rejection risk"
+     },
+     {
+      "lo": 26369,
+      "hi": 26408,
+      "kind": "weekly",
+      "txt": "26369–26408*",
+      "tag": "crucial: sellers must defend"
+     },
+     {
+      "lo": 26273,
+      "kind": "line",
+      "tag": "monitor for LAAF",
+      "from": "2026-12-10 11:30"
+     },
+     {
+      "lo": 26219,
+      "hi": 26273,
+      "kind": "singles",
+      "tag": "single prints to fill",
+      "from": "2026-12-10 12:30"
+     },
+     {
+      "lo": 26146,
+      "hi": 26208,
+      "kind": "weekly",
+      "tag": "first target after reclaim"
+     },
+     {
+      "lo": 26050.75,
+      "kind": "line",
+      "tag": "spike base: reclaim first",
+      "from": "2026-12-10 15:00"
+     }
+    ]
+   }
+  ]
+ },
+ "trades-ES": {
+  "panels": [
+   {
+    "title": "ES — 30-min bars: tonight's graded short setups",
+    "subtitle": "Badge = his grade. All are short fail / LAAF. He cut each grade for context.",
+    "chart": "bars",
+    "sym": "ES",
+    "tf": "30m",
+    "start": "2026-12-08 18:00",
+    "end": "2026-12-10 18:45",
+    "after": "2026-12-10 18:13",
+    "height": 70,
+    "levels": [
+     {
+      "lo": 7177,
+      "hi": 7182,
+      "kind": "setup",
+      "badge": "A-",
+      "tag": "was A+",
+      "from": "2026-12-09 18:00"
+     },
+     {
+      "lo": 7140,
+      "hi": 7152,
+      "kind": "setup",
+      "badge": "B-",
+      "tag": "was B+",
+      "from": "2026-12-09 18:00"
+     },
+     {
+      "lo": 7096,
+      "hi": 7109,
+      "kind": "setup",
+      "badge": "C+",
+      "tag": "at best (was B/B-)",
+      "from": "2026-12-09 18:00"
+     },
+     {
+      "lo": 7058.5,
+      "kind": "line",
+      "tag": "spike base: reclaim to hold longs",
+      "from": "2026-12-09 18:00"
+     },
+     {
+      "lo": 7044.25,
+      "kind": "ref",
+      "tag": "Thu low: short below / LBAF long",
+      "from": "2026-12-09 18:00"
+     }
+    ]
+   }
+  ]
+ },
+ "trades-NQ": {
+  "panels": [
+   {
+    "title": "NQ — 30-min bars: tonight's graded short setups",
+    "chart": "bars",
+    "sym": "NQ",
+    "tf": "30m",
+    "start": "2026-12-08 18:00",
+    "end": "2026-12-10 18:45",
+    "after": "2026-12-10 18:13",
+    "height": 70,
+    "levels": [
+     {
+      "lo": 26369,
+      "hi": 26408,
+      "kind": "setup",
+      "badge": "B/B+",
+      "tag": "was A/A+ (also failed reclaim)",
+      "from": "2026-12-09 18:00"
+     },
+     {
+      "lo": 26146,
+      "hi": 26208,
+      "kind": "setup",
+      "badge": "C/C+",
+      "tag": "was B/B-",
+      "from": "2026-12-09 18:00"
+     },
+     {
+      "lo": 26050.75,
+      "kind": "line",
+      "tag": "spike base: reclaim to hold longs",
+      "from": "2026-12-09 18:00"
+     },
+     {
+      "lo": 25968.5,
+      "kind": "ref",
+      "tag": "Thu low: short below / LBAF long",
+      "from": "2026-12-09 18:00"
+     }
+    ],
+    "subtitle": "Badge = his grade. Both are short setups; he cut each grade for context."
+   }
+  ]
+ }
+}
