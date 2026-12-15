@@ -1,0 +1,698 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-16",
+ "status": "draft",
+ "notes": "All prices are on the March (H) contracts, ESH2027 / NQH2027 (the second daily plan after the roll). In the letter the NQ trades come before the ES trades. The letter gives no price for Tuesday's low on ES ('Mark each day's RTH high and low on your own chart each day'): 6957.5 in es1 and es2 is Tuesday's RTH low (also the low of the full day) from the repo's 5-minute H bars; the same bars give his NQ low 26001. es1 is marked unsure: its zone runs from that bar price 6957.5 to the low edge 6947 of the weekly 6947-6955, his 'reasonable proxy' for the SPX multi-week balance low; he puts that SPX low at 'roughly 6945-6947' on ES, just below the zone, and the LBAF is 'ideally in conjunction with a LBAF of the SPX 6882 low'. 6882 / 6882.66 (the November low; Tuesday's letter wrote 6882.69) and 6316 (the YTD low) are SPX prices, not ES levels. es3: he gives no target; its targets are the SPX demand he names on ES, 'roughly' 6898-6902 down to 6864-6869 (the weekly list also has 6925-6928 between them; this letter does not name it). The daily list still tags 7118 'Monitor for LAAF' (that LAAF set Tuesday's ETH high); it is not in the TRADES section today, so it is a level only. NQ: 'If SPX can stick a LBAF of its multi-week balance low, then I would perhaps become open to front-running an attempted reclaim of 146-208' is commentary with no grade at the same level as nq1; it is not a separate trade. He names the November low on NQ without a price. Both LAAF shorts (7031-7043 and 26369-26408) are downgraded: to get there price must reject Tuesday's spike. The letter names no event. 'Additional opportunities are implied by the weekly and daily commentary' (he names none). His chart pictures are not in the email text.",
+ "bias": "'For the second consecutive session, both ES and NQ closed on large downward spikes.' Sellers 'showed some signs of fatigue', but 'buyers remain remarkably weak'. NQ threatens a multi-day balance breakdown; ES and SPX test the lower edge of a multi-week balance. 'The implications of acceptance versus rejection of these spikes are quite significant, both for the developing auction and potentially for the remainder of the year.' But 'directional clarity does not necessarily translate into high-quality trade opportunities': even the 'traditionally highest-quality setups warrant considerable downgrades'. On the ES downside: 'It is a sell until proven otherwise, and we'll take that one day at a time.'",
+ "wildcard": "Acceptance or rejection of Tuesday's closing spikes. NQ: acceptance below the spike base 26141.5 (26146-26208) → 'longs are not safe' → Tuesday's low 26001 → 25931-25969 → a retest of the November low. Spike rejected → buyers can work back up through the box range, but a failed breakdown is confirmed only when buyers take out Tuesday's high 'without subsequently producing a bearish engulfing candle'. ES: a downside break of 6947-6955 and of the SPX November low (SPX 6882.66) with continuation 'would be quite bearish', with potential for a retest of the YTD low (SPX 6316); the bullish RTH gap from 4/7 to 4/8 is in between. A hold or LBAF of 'these now relatively equal lows' can trigger some relief; bulls then must take out a prior day's high and overlap value higher. If NQ's break sustains and SPX also breaks down with continuation: 'my buy button will be deactivated — with the exception of buying to cover'.",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Tue: 'A relatively boring day, really (until the close lol)': sellers 'seemed a bit fatigued, but buyers remain weak'. The LAAF of 7118 set the ETH high. After the opening drive lower, ES stayed below 7031-7043 (which included Monday's after-hours low) and did not trade above its OR5 high. Value gapped lower against Monday (on the ESH2027 chart; the roll gap hides it on ES1!). Single prints are left from the opening selloff in A-period (above 7063) and in B-period (7043 to 7050). A large downward spike into the close: base 6984.5. 'ES wanted to die, but NQ held on' until the final 10 minutes, while non-tech 'was massacred'. The ESZ contract took out the November low by three ticks; SPX 'came just shy' of its November low.",
+   "pivot": "6982-6985: the new daily level for the base of Tuesday's spike 6984.5 (the weekly 6982, extended). 'I'll start the analysis from 6982-6985.' Below it: Tuesday's low and 6947-6955, his proxy for the SPX multi-week balance low.",
+   "higher": "6982-6985 reclaimed (ideally after a sweep of the SPX November low): 'bulls have something to work with' → sustained strength above 6999-7003 → a rotation to 7031-7043 ('not convinced the path is particularly clean'; easier with an active LBAF of Tuesday's low and of the SPX low). At 7031-7043 monitor for a LAAF (B-period single prints above it, 7043 to 7050) → fresh weakness back toward 6999-7003 and 6982-6985. A firm base above 7031-7043 → 7066-7073, 'the last meaningful structural hurdle protecting today's high' (the high is roughly last week's low on the ESH2027 chart).",
+   "lower": "Holding below 6982-6985 → Tuesday's low → 6947-6955. A LBAF of Tuesday's low (ideally after a sweep of the SPX November low, SPX 6882.66) → back to 6982-6985. A downside break of 6947-6955 and of the SPX November low is 'objectively a continuation short'; SPX has some demand that is roughly 6898-6902 down to 6864-6869 on ES. A responsive bid from below the multi-week balance has little structural significance unless it triggers a reclaim AND 30-minute higher highs and higher lows on a cash-hours basis. 'It is a sell until proven otherwise.' Break with continuation: potential for a retest of the YTD low (SPX 6316), with the bullish RTH gap from 4/7 to 4/8 in between.",
+   "levels": [
+    {
+     "p": [
+      7118
+     ],
+     "label": "daily · Monitor for LAAF · the LAAF of it set Tue's ETH high",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7066,
+      7073
+     ],
+     "label": "daily · last structural hurdle that protects Tue's high · target of a firm base above 7031-7043",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7063
+     ],
+     "label": "Tue A-period single prints sit above here",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7043,
+      7050
+     ],
+     "label": "Tue B-period single prints",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7031,
+      7043
+     ],
+     "label": "weekly* · monitor for a LAAF · LAAF short B- (would have been A+)",
+     "kind": "up"
+    },
+    {
+     "p": [
+      6999,
+      7003
+     ],
+     "label": "weekly* · sustained strength above = rotation to 7031-7043",
+     "kind": "up"
+    },
+    {
+     "p": [
+      6982,
+      6985
+     ],
+     "label": "daily · the weekly 6982 extended · Tue spike base 6984.5 · weakness below short B-",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      6984.5
+     ],
+     "label": "Tue spike base",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      6947,
+      6955
+     ],
+     "label": "weekly · proxy for the SPX multi-week balance low · breakdown short B-",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6945,
+      6947
+     ],
+     "label": "about the SPX multi-week balance low (SPX 6882) on ES",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      6898,
+      6902
+     ],
+     "label": "weekly* · rough SPX demand from here down to 6864-6869",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6864,
+      6869
+     ],
+     "label": "weekly* · low end of the rough SPX demand",
+     "kind": "down"
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Tue: the LAAF of 26504-26569 set the ETH high. NQ spent the entire cash session below 26504-26569 and consolidated for much of the day between 26146-26208 and 26369-26408; it did not trade above its OR5 high. Value was compressed within Monday's lower range, overlapping slightly lower. A-period single prints are left above 26412. A large downward spike into the close: base 26141.5, low 26001. Before the spike he saw NQ in a multi-day balance (on QQQ, last Thursday's range was a 'mother bar' that held all of Friday's and Monday's ranges); the spike is a break of that balance.",
+   "pivot": "26146-26208: the weekly level just above Tuesday's spike base 26141.5; the spike base is 'particularly important'. 'I'll start the analysis from' 26146-26208. Acceptance below the spike base: 'longs are not safe'. Spike rejected: buyers can work back up through the box range.",
+   "higher": "A firm reclaim of 26146-26208 → 26336 at least (Monday's spike base; keep it on the chart one more day) → 26369-26408. A LAAF of 26369-26408 → back to 26146-26208. A firm base above 26369-26408 → 26504-26569, which includes Tuesday's high. Tuesday's high taken out with no bearish engulfing candle after it 'would start to look like a LBAF of this recent multi-day balance off a capitulation spike'; still monitor for a LAAF of Tuesday's high: a meaningful swing low needs buyers 'to completely leave behind prices below' 26504-26569. Trading back inside the box alone 'does not confirm a failed breakdown'.",
+   "lower": "Holding below 26146-26208 'looks like a multi-day balance break to the downside' → Tuesday's low 26001 and 25931-25969 (the first targets). A sustained break with continuation targets the November low: 'I'll simply follow the levels to the downside.' If SPX sticks a LBAF of its multi-week balance low, he is 'perhaps' open to front-run an attempted reclaim of 26146-26208. If the break sustains and SPX also breaks down with continuation: 'my buy button will be deactivated — with the exception of buying to cover'.",
+   "levels": [
+    {
+     "p": [
+      27069,
+      27083
+     ],
+     "label": "daily",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26828,
+      26852
+     ],
+     "label": "daily",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26594,
+      26619
+     ],
+     "label": "daily",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26504,
+      26569
+     ],
+     "label": "weekly* · the LAAF of it set Tue's ETH high · includes Tue's high · target of a firm base above 26369-26408",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26412
+     ],
+     "label": "Tue A-period single prints sit above here",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26369,
+      26408
+     ],
+     "label": "weekly* · monitor for a LAAF · LAAF short C+/B- (would have been A/A+)",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26336
+     ],
+     "label": "Mon spike base · keep on the chart one more day",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26146,
+      26208
+     ],
+     "label": "weekly · just above Tue spike base · reclaim long B/B- · weakness below short B/B+",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      26141.5
+     ],
+     "label": "Tue spike base · 'particularly important'",
+     "kind": "ref",
+     "strong": true
+    },
+    {
+     "p": [
+      26001
+     ],
+     "label": "Tue low · first target below 26146-26208",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      25931,
+      25969
+     ],
+     "label": "weekly* · first targets, with Tue's low",
+     "kind": "down"
+    },
+    {
+     "p": [
+      25863
+     ],
+     "label": "daily",
+     "kind": "down"
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "LBAF of Tuesday's low 6957.5 (6947-6955)",
+   "dir": "long",
+   "tag": "B- · ideally with a LBAF of the SPX November low · 'I don't expect this to be particularly clean'",
+   "gate": "look below and fail of Tuesday's low 6957.5, ideally together with a look below and fail of the SPX November low; the weekly level 6947-6955 just below Tuesday's low is his proxy for that SPX low (roughly 6945-6947 on ES)",
+   "tgt": "6982-6985 → 6999-7003 → 7031-7043",
+   "stop": "downside break of the weekly level and of the SPX November low with continuation ('objectively a continuation short') → 6898-6902 (rough SPX demand, down to 6864-6869)",
+   "quote": "I have to be willing to long a LBAF of today’s low, ideally in conjunction with a LBAF of the SPX 6882 low. However, I don’t expect this to be particularly clean and can’t grade it highly. B-.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     6947,
+     6957.5
+    ],
+    "tgt": [
+     [
+      6982,
+      6985
+     ],
+     [
+      6999,
+      7003
+     ],
+     [
+      7031,
+      7043
+     ]
+    ],
+    "invalid": [
+     6898
+    ],
+    "stop": [
+     6942.25
+    ],
+    "be": [
+     6972.75
+    ]
+   },
+   "risk": {
+    "entry": "6957.5",
+    "stop": "6942.25",
+    "stop_pts": "15.25",
+    "be": "6972.75",
+    "his": "6898",
+    "his_pts": "59.5",
+    "mic": "MES",
+    "ours": [
+     "6.6",
+     "13.1"
+    ],
+    "his_n": [
+     "1.7",
+     "3.4"
+    ],
+    "tgts": [
+     {
+      "p": "6982-6985",
+      "ours": "1.6",
+      "his": "0.4"
+     },
+     {
+      "p": "6999-7003",
+      "ours": "2.7",
+      "his": "0.7"
+     },
+     {
+      "p": "7031-7043",
+      "ours": "4.8",
+      "his": "1.2"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "Persistent weakness below 6982-6985",
+   "dir": "short",
+   "tag": "B- · below the base of Tuesday's spike · keeps Tuesday's low and 6947-6955 in play",
+   "gate": "persistent weakness below the daily level 6982-6985 (the base of Tuesday's spike, 6984.5)",
+   "tgt": "6957.5 (Tuesday's low) → 6947-6955",
+   "stop": "the level is reclaimed, ideally after a sweep of the SPX November low ('bulls have something to work with') → sustained strength above 6999-7003 → a rotation to 7031-7043",
+   "quote": "Short persistent weakness below 6982-6985 is a B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     6982,
+     6985
+    ],
+    "tgt": [
+     6957.5,
+     [
+      6947,
+      6955
+     ]
+    ],
+    "invalid": [
+     6999
+    ],
+    "stop": [
+     6997.25
+    ],
+    "be": [
+     6966.75
+    ]
+   },
+   "risk": {
+    "entry": "6982",
+    "stop": "6997.25",
+    "stop_pts": "15.25",
+    "be": "6966.75",
+    "his": "6999",
+    "his_pts": "17",
+    "mic": "MES",
+    "ours": [
+     "6.6",
+     "13.1"
+    ],
+    "his_n": [
+     "5.9",
+     "11.8"
+    ],
+    "tgts": [
+     {
+      "p": "6957.5",
+      "ours": "1.6",
+      "his": "1.4"
+     },
+     {
+      "p": "6947-6955",
+      "ours": "1.8",
+      "his": "1.6"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es3",
+   "instrument": "ES",
+   "name": "Breakdown below 6947-6955",
+   "dir": "short",
+   "tag": "B- · with SPX below its November low · 'objectively a continuation short' · read his post on reclaim longs and breakdown shorts",
+   "gate": "downside break of the weekly level 6947-6955 and of the SPX November low (roughly 6945-6947 on ES), with continuation",
+   "tgt": "6898-6902 → 6864-6869",
+   "stop": "a responsive bid from below the multi-week balance that triggers a reclaim of the level AND 30-minute higher highs and higher lows on a cash-hours basis → back to 6982-6985",
+   "quote": "Breakdown short below 6947-6955 (SPX 6882) is a B-. Make sure you’ve read my recent post on reclaim longs and breakdown shorts.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     6947,
+     6955
+    ],
+    "tgt": [
+     [
+      6898,
+      6902
+     ],
+     [
+      6864,
+      6869
+     ]
+    ],
+    "invalid": [
+     6982
+    ],
+    "stop": [
+     6962.25
+    ],
+    "be": [
+     6931.75
+    ]
+   },
+   "risk": {
+    "entry": "6947",
+    "stop": "6962.25",
+    "stop_pts": "15.25",
+    "be": "6931.75",
+    "his": "6982",
+    "his_pts": "35",
+    "mic": "MES",
+    "ours": [
+     "6.6",
+     "13.1"
+    ],
+    "his_n": [
+     "2.9",
+     "5.7"
+    ],
+    "tgts": [
+     {
+      "p": "6898-6902",
+      "ours": "3.0",
+      "his": "1.3"
+     },
+     {
+      "p": "6864-6869",
+      "ours": "5.1",
+      "his": "2.2"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es4",
+   "instrument": "ES",
+   "name": "LAAF of 7031-7043",
+   "dir": "short",
+   "tag": "B- · would have been an A+ · downgraded 'for much the same reasons discussed on NQ'",
+   "gate": "look above and fail of the weekly level 7031-7043; Tuesday's B-period single prints sit above it, from 7043 to 7050",
+   "tgt": "6999-7003 → 6982-6985",
+   "stop": "a firm base above the level → 7066-7073, the last structural hurdle that protects Tuesday's high",
+   "quote": "Short a LAAF of 7031-7043 would have been an A+, but is downgraded to a B- for much the same reasons discussed on NQ.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7031,
+     7043
+    ],
+    "tgt": [
+     [
+      6999,
+      7003
+     ],
+     [
+      6982,
+      6985
+     ]
+    ],
+    "invalid": [
+     7066
+    ],
+    "stop": [
+     7046.25
+    ],
+    "be": [
+     7015.75
+    ]
+   },
+   "risk": {
+    "entry": "7031",
+    "stop": "7046.25",
+    "stop_pts": "15.25",
+    "be": "7015.75",
+    "his": "7066",
+    "his_pts": "35",
+    "mic": "MES",
+    "ours": [
+     "6.6",
+     "13.1"
+    ],
+    "his_n": [
+     "2.9",
+     "5.7"
+    ],
+    "tgts": [
+     {
+      "p": "6999-7003",
+      "ours": "1.8",
+      "his": "0.8"
+     },
+     {
+      "p": "6982-6985",
+      "ours": "3.0",
+      "his": "1.3"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "Reclaim of 26146-26208",
+   "dir": "long",
+   "tag": "B/B- · 'Be sure you've read my recent post on reclaim longs'",
+   "gate": "firm reclaim of the weekly level 26146-26208, just above the base of Tuesday's spike 26141.5 (the spike is rejected)",
+   "tgt": "26336 (Monday's spike base, 'at least') → 26369-26408",
+   "stop": "no reclaim: acceptance below the spike base (a multi-day balance break to the downside, 'longs are not safe') → Tuesday's low 26001 and 25931-25969",
+   "quote": "Long a reclaim of 146-208 is a B/B-. Be sure you’ve read my recent post on reclaim longs.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26146,
+     26208
+    ],
+    "tgt": [
+     26336,
+     [
+      26369,
+      26408
+     ]
+    ],
+    "invalid": [
+     26001
+    ],
+    "stop": [
+     26127.5
+    ],
+    "be": [
+     26288.5
+    ]
+   },
+   "risk": {
+    "entry": "26208",
+    "stop": "26127.5",
+    "stop_pts": "80.5",
+    "be": "26288.5",
+    "his": "26001",
+    "his_pts": "207",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.2"
+    ],
+    "his_n": [
+     "1.2",
+     "2.4"
+    ],
+    "tgts": [
+     {
+      "p": "26336",
+      "ours": "1.6",
+      "his": "0.6"
+     },
+     {
+      "p": "26369-26408",
+      "ours": "2.0",
+      "his": "0.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "Persistent weakness below 26146-26208",
+   "dir": "short",
+   "tag": "B/B+ · the multi-day balance break to the downside · sustained with continuation = the November low",
+   "gate": "persistent weakness below the weekly level 26146-26208 (acceptance below the base of Tuesday's spike 26141.5)",
+   "tgt": "26001 (Tuesday's low) → 25931-25969",
+   "stop": "a firm reclaim of the level (the spike is rejected) → 26336 (Monday's spike base) → 26369-26408",
+   "quote": "Short persistent weakness below 146-208 is a B/B+.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26146,
+     26208
+    ],
+    "tgt": [
+     26001,
+     [
+      25931,
+      25969
+     ]
+    ],
+    "invalid": [
+     26336
+    ],
+    "stop": [
+     26226.5
+    ],
+    "be": [
+     26065.5
+    ]
+   },
+   "risk": {
+    "entry": "26146",
+    "stop": "26226.5",
+    "stop_pts": "80.5",
+    "be": "26065.5",
+    "his": "26336",
+    "his_pts": "190",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.2"
+    ],
+    "his_n": [
+     "1.3",
+     "2.6"
+    ],
+    "tgts": [
+     {
+      "p": "26001",
+      "ours": "1.8",
+      "his": "0.8"
+     },
+     {
+      "p": "25931-25969",
+      "ours": "2.2",
+      "his": "0.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq3",
+   "instrument": "NQ",
+   "name": "LAAF of 26369-26408",
+   "dir": "short",
+   "tag": "C+/B- · would have been an A/A+ · to get there price must reject Tuesday's spike (a possible LBAF of the multi-day balance)",
+   "gate": "look above and fail of the weekly level 26369-26408; Tuesday's A-period single prints sit above 26412",
+   "tgt": "26146-26208",
+   "stop": "a firm base above the level → a rotation to 26504-26569, which includes Tuesday's high",
+   "quote": "Short a LAAF of 26369-26408 would have been an A/A+ if not for the fact that getting there would potentially imply rejection of today’s spike and a LBAF of the multi-day balance. It is now a C+/B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26369,
+     26408
+    ],
+    "tgt": [
+     [
+      26146,
+      26208
+     ]
+    ],
+    "invalid": [
+     26504
+    ],
+    "stop": [
+     26449.5
+    ],
+    "be": [
+     26288.5
+    ]
+   },
+   "risk": {
+    "entry": "26369",
+    "stop": "26449.5",
+    "stop_pts": "80.5",
+    "be": "26288.5",
+    "his": "26504",
+    "his_pts": "135",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.2"
+    ],
+    "his_n": [
+     "1.9",
+     "3.7"
+    ],
+    "tgts": [
+     {
+      "p": "26146-26208",
+      "ours": "2.0",
+      "his": "1.2"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 10.11,
+  "NQ": 53.75
+ },
+ "stop_floor": {
+  "ES": 15.25,
+  "NQ": 80.5
+ }
+}
