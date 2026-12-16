@@ -1,0 +1,1003 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-17",
+ "status": "draft",
+ "notes": "All prices are on the March (H) contracts, ESH2027 / NQH2027. In the letter the NQ trades come before the ES trades. The letter gives no price for Wednesday's high on ES or NQ and no price for Wednesday's low on ES ('Mark each day's RTH high and low on your own chart each day'). 7058.5 (ES RTH high, in es1 and es2), 26646.25 (NQ RTH high, in nq1, nq2 and nq5) and 6948.75 (ES RTH low, in es5's stop text) are from the repo's 5-minute H bars. They agree with the letter: the ES high is just below Tuesday's A-period single prints (above 7063) and the daily 7066-7073, the NQ high is just below 26669-26718, the ES low is inside 6947-6955; the same bars give his NQ low 26062 and both after-hours wicks (7019.5 and 26451). The zones of es1 and nq5 run from that bar price to the top of the level he names just above the high (7073 and 26718): he ties each LAAF to that level. es1: he gives no target; its targets are the first levels below the high in his commentary (7031-7043, then the new daily level 7019), the same shape as his NQ targets. es4: he gives one target only (6977-6982). nq4: its target is his 'If 146-208 holds then 369-408 can come right back into play'. nq6 is marked unsure: it has no grade and he 'can't PLAN on' it (a reactive long only 'if buyers present themselves'); its level is the demand 'in the 300-326 range', the daily 26300-26326. Commentary only, not in the TRADES section, so not trades here: 'A LBAF of today's ES low that also takes out the 6882 SPX low on a cash-hours basis could offer a bullish setup'; a possible swing short on FRIDAY (a LAAF of Thursday's high if that high is set just below 7140-7152); the daily list still tags 7118 'Monitor for LAAF'. 6882 (the November low) is an SPX price, not an ES level. He writes '27k' for 27000. He names the November low on NQ without a price. The letter names no event. 'additional opportunities are implied by the weekly and daily commentary' (he names none). His chart pictures are not in the email text.",
+ "bias": "Tuesday's plan turned on acceptance or rejection of the downward spikes: 'Today, buyers made a fairly compelling case for rejection.' NQ made an RTH LBAF of a key weekly level and left bullish single prints; ES found buyers near the lower edge of its multi-week balance, and SPX 'once again narrowly' avoided a breach of its November low in cash hours. NQ 'has managed to bring its daily timeframe back into balance, while ES has yet to accomplish that relatively modest feat'. 'I'm willing to give buyers some latitude following today's initiative buying. That does not mean I'm willing to blindly buy dips, nor does it mean I'm particularly interested in chasing strength.' Bulls are 'well-positioned into tomorrow as long as the single prints or the demand which resulted in their formation hold'.",
+ "wildcard": "Do Wednesday's single prints and the demand under them hold? ES: bulls are 'okay' as long as 6999-7003 holds, with clarity in strength above 7031; a prior day's high taken out with no bearish engulfing candle after it brings the daily timeframe back into balance. 6999-7003 firmly flipped to resistance → bulls 'at meaningful risk' → 6977-6982 (monitor for a LBAF) → 6947-6955 and Wednesday's low. NQ: 26369-26408 'has become a bit of a' must hold, with clarity in strength above 26504; a downside break of Wednesday's low 26062 with continuation 'would effectively negate today's constructive auction' → Tuesday's low 26001 and 25931-25969 → a retest of the November low. Upside: if bulls 'can find their feet off this low' he generally expects resolution to 7118 and 7140-7152 on ES, but he is 'extremely cautious anywhere near 7140-7152': a rally that fails there is 'a particularly weak structural outcome', and if Thursday's high is set just below it he would probably look for a LAAF of Thursday's high on Friday as a potential swing short. An upside break of the developing multi-day balance with continuation 'could trigger a far more substantial rally'. A downside break of Wednesday's low and the SPX November low with continuation brings back Tuesday's bearish scenario: 'a failure to produce even a meaningful multi-day balance before breaking lower would be particularly bearish'.",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Wed: overnight, a back test of the 6925-6928 yearly open triggered a reclaim of 6947-6955. US500 (closer to SPX, same hours as ES) swept the November low. 6947-6955 held at the RTH low, which made SPX cash and SPY 'effectively a double bottom'; SPX again narrowly avoided a breach of its November low in cash hours. There was 'some very decent buying' off the low; it left single prints, technically from 7018.75 to 7027.5; a move lower after hours came down to 7019.5. Wednesday's upper distribution has its lower edge at 7031, the bottom of the weekly 7031-7043. Unlike NQ, ES 'has not taken out a prior day's high without subsequently producing a bearish engulfing candle since last Wednesday': its daily timeframe is not back in balance yet.",
+   "pivot": "7019: a new daily level, 'which would effectively represent a fill of today's single prints'. 'I'll start the analysis from 7019.' Some minor demand is just below 7019; more meaningful demand is 7000-7007 and protects 6999-7003. Bulls are 'okay' as long as 6999-7003 holds, with clarity in strength above 7031.",
+   "higher": "7019 holds or is reclaimed, with more clarity above 7031 → Wednesday's high in play. Monitor for a LAAF of Wednesday's high (Tuesday's A-period single prints above 7063 and the daily 7066-7073 are above it). A firm base above 7073 → 7095 (effectively Tuesday's high and last week's low on ESH2027; the prospective upper edge of a developing multi-day balance, 'an overshoot would not surprise me at all'). If bulls find their feet off this low: 'I generally expect resolution to 7118 and 7140-7152'. Extremely cautious anywhere near 7140-7152: if Thursday's high is set just below it, he would probably look for a LAAF of Thursday's high on Friday as a potential swing short. Otherwise an upside break of the developing multi-day balance with continuation could trigger a far more substantial rally.",
+   "lower": "A quick LBAF of 7019, or even a deeper excursion into the demand around 6999-7003, can be 'okay' as long as at least 7031 is firmly reclaimed. 6999-7003 firmly flipped to resistance → bulls at meaningful risk: in theory back to 6947-6955, but 6977-6982 (the weekly 6982, extended) is monitored for a LBAF and buyers get the benefit of the doubt on an initial excursion below it. Persistent weakness below 6977-6982 → 6947-6955 back in play, inclusive of Wednesday's low. A LBAF of Wednesday's ES low that also takes out the SPX November low (SPX 6882) on a cash-hours basis could offer a bullish setup; bulls then need to reclaim both 6999-7003 and 7031-7043. A downside break of Wednesday's low and the SPX November low with continuation → Tuesday's bigger-picture bearish scenario: 'I'll simply follow the weekly levels to the downside.'",
+   "levels": [
+    {
+     "p": [
+      7140,
+      7152
+     ],
+     "label": "weekly* · expected resolution with 7118 if bulls find their feet · 'extremely cautious' near it · possible swing short on Friday",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7118
+     ],
+     "label": "daily · Monitor for LAAF",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7095
+     ],
+     "label": "daily · effectively Tue high and last week's low on ESH2027 · prospective top of a developing multi-day balance",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7066,
+      7073
+     ],
+     "label": "daily · above Wed's high · a firm base above 7073 targets 7095",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7063
+     ],
+     "label": "Tue A-period single prints sit above here",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7031,
+      7043
+     ],
+     "label": "weekly* · 7031 = lower edge of Wed's upper distribution · clarity in strength above 7031",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7018.75,
+      7027.5
+     ],
+     "label": "Wed single prints",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7019.5
+     ],
+     "label": "Wed after-hours wick · LBAF long B-",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7019
+     ],
+     "label": "daily · new · a fill of Wed's single prints · analysis starts here",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      7000,
+      7007
+     ],
+     "label": "more meaningful demand that protects 6999-7003",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      6999,
+      7003
+     ],
+     "label": "weekly* · bulls 'okay' as long as it holds · hold long B/B- (as high as 7007) · weakness below short B-",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6977,
+      6982
+     ],
+     "label": "daily · the weekly 6982 extended · Monitor for LBAF · LBAF long B-",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6947,
+      6955
+     ],
+     "label": "weekly · held at Wed's RTH low · back in play on persistent weakness below 6977-6982",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6925,
+      6928
+     ],
+     "label": "weekly* · yearly open · the overnight back test of it triggered the reclaim of 6947-6955",
+     "kind": "down"
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Wed: overnight NQ 'looked a lot worse off relative to its recent multi-day balance', but 'it turned out to be noise': the RTH LBAF of 26146-26208 set the low (26062) and triggered a rotation to the other side of this week's developing profile. Bullish single prints are left between 26422 and 26490; the after-hours move 'unofficially filled a portion' of them (wick 26451). Wednesday's upper distribution has its lower edge at 26504, the bottom of the weekly 26504-26569. NQ 'has managed to bring its daily timeframe back into balance'.",
+   "pivot": "26369-26408: it 'has become a bit of a' must hold and would be a fill of the single prints if seen. 'I'll start the analysis from' 26369-26408. Clarity in strength above 26504.",
+   "higher": "26369-26408 holds → buyers can attempt a reclaim of 26504-26569 (at least 26504) → back to Wednesday's high. Monitor for a LAAF of Wednesday's high (26669-26718 is just above) → back to 26504-26569 → 26369-26408 in play again. A firm bid above 26669-26718 → 'most likely' a run for 26948-26969 and Monday's NQH high 26999.5; 26828-26852 is in between, 'but it must trigger a LAAF of today's high to find a rotation toward' 26504 and potentially 26369-26408. 27000 is the prospective balance high; he is open to a move to 27201.5 and 27313-27339.",
+   "lower": "The demand 26300-26326 MUST produce a 'substantial enough' first pass effect 'if seen', so that 26369-26408 and at least 26504 are reclaimed. If not → 26146-26208 back in play. 26146-26208 holds → 26369-26408 'can come right back into play'. 'Honestly even seeing 146-208 would be a terrible look but I am still open to buyers protecting today's low there.' A downside break of Wednesday's low 26062 with continuation negates Wednesday's constructive auction → Tuesday's low 26001 and 25931-25969. Sustained weakness below there → Tuesday's bearish scenario, a retest of the November low.",
+   "levels": [
+    {
+     "p": [
+      27313,
+      27339
+     ],
+     "label": "weekly* · 'open to a move' here",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27201.5
+     ],
+     "label": "weekly · 'open to a move' here",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27069,
+      27083
+     ],
+     "label": "daily",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27000
+     ],
+     "label": "'27k' · prospective balance high",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26999.5
+     ],
+     "label": "Mon NQH high",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26948,
+      26969
+     ],
+     "label": "weekly · target of a firm bid above 26669-26718",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26828,
+      26852
+     ],
+     "label": "daily · in between · must trigger a LAAF of Wed's high to rotate lower",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26669,
+      26718
+     ],
+     "label": "weekly* · just above Wed's high · LAAF of the high short B/B-",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26504,
+      26569
+     ],
+     "label": "weekly* · 26504 = lower edge of Wed's upper distribution · clarity in strength above 26504 · buyers MUST reclaim at least 26504",
+     "kind": "up"
+    },
+    {
+     "p": [
+      26422,
+      26490
+     ],
+     "label": "Wed single prints",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26451
+     ],
+     "label": "Wed after-hours wick · LBAF long B-",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26369,
+      26408
+     ],
+     "label": "weekly* · 'must hold' · a fill of the single prints · hold long B/B- · weakness below short B/B-",
+     "kind": "pivot",
+     "strong": true
+    },
+    {
+     "p": [
+      26300,
+      26326
+     ],
+     "label": "daily · demand · MUST give a 'first pass' effect · reactive long only (no grade)",
+     "kind": "down"
+    },
+    {
+     "p": [
+      26146,
+      26208
+     ],
+     "label": "weekly · the RTH LBAF of it set Wed's low · protects Wed's low · hold / LBAF long B/B-",
+     "kind": "down"
+    },
+    {
+     "p": [
+      26156,
+      26177
+     ],
+     "label": "the range he prefers for a hold of 26146-26208",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26062
+     ],
+     "label": "Wed low · a break with continuation negates Wed's auction",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      26001
+     ],
+     "label": "Tue low",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      25931,
+      25969
+     ],
+     "label": "weekly* · back in play below Wed's low, with Tue's low",
+     "kind": "down"
+    },
+    {
+     "p": [
+      25863
+     ],
+     "label": "daily",
+     "kind": "down"
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "LAAF of Wednesday's high 7058.5",
+   "dir": "short",
+   "tag": "B/B- · Tuesday's A-period single prints above 7063 and the daily 7066-7073 are just above the high",
+   "gate": "look above and fail of Wednesday's RTH high 7058.5; Tuesday's A-period single prints sit above 7063 and the daily level 7066-7073 is just above them",
+   "tgt": "7031-7043 → 7019",
+   "stop": "a firm base above 7073 → 7095 (effectively Tuesday's high and last week's low on ESH2027)",
+   "quote": "Short a LAAF of today’s high is a B/B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7058.5,
+     7073
+    ],
+    "tgt": [
+     [
+      7031,
+      7043
+     ],
+     7019
+    ],
+    "invalid": [
+     7073
+    ],
+    "stop": [
+     7074.25
+    ],
+    "be": [
+     7042.75
+    ]
+   },
+   "risk": {
+    "entry": "7058.5",
+    "stop": "7074.25",
+    "stop_pts": "15.75",
+    "be": "7042.75",
+    "his": "7073",
+    "his_pts": "14.5",
+    "mic": "MES",
+    "ours": [
+     "6.3",
+     "12.7"
+    ],
+    "his_n": [
+     "6.9",
+     "13.8"
+    ],
+    "tgts": [
+     {
+      "p": "7031-7043",
+      "ours": "1.0",
+      "his": "1.1"
+     },
+     {
+      "p": "7019",
+      "ours": "2.5",
+      "his": "2.7"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "LBAF of 7019.5 (the after-hours wick)",
+   "dir": "long",
+   "tag": "B- · 'for similar reasons as discussed on NQ' · buyers must reclaim at least 7031",
+   "gate": "look below and fail of the after-hours wick low 7019.5, just above the new daily level 7019 (a fill of Wednesday's single prints, which run from 7018.75 up to 7027.5); buyers must reclaim at least 7031",
+   "tgt": "7031-7043 → 7058.5 (Wednesday's high)",
+   "stop": "buyers do not reclaim at least the bottom of the weekly level above; a deeper excursion into the demand around 6999-7003 (the more meaningful demand is 7000-7007)",
+   "quote": "Long a LBAF of 7019.5 (the after-hours wick). B- for similar reasons as discussed on NQ, given that buyers must reclaim at least 7031.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7019.5
+    ],
+    "tgt": [
+     [
+      7031,
+      7043
+     ],
+     7058.5
+    ],
+    "invalid": [
+     6999
+    ],
+    "stop": [
+     7003.75
+    ],
+    "be": [
+     7035.25
+    ]
+   },
+   "risk": {
+    "entry": "7019.5",
+    "stop": "7003.75",
+    "stop_pts": "15.75",
+    "be": "7035.25",
+    "his": "6999",
+    "his_pts": "20.5",
+    "mic": "MES",
+    "ours": [
+     "6.3",
+     "12.7"
+    ],
+    "his_n": [
+     "4.9",
+     "9.8"
+    ],
+    "tgts": [
+     {
+      "p": "7031-7043",
+      "ours": "0.7",
+      "his": "0.6"
+     },
+     {
+      "p": "7058.5",
+      "ours": "2.5",
+      "his": "1.9"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es3",
+   "instrument": "ES",
+   "name": "Hold of 6999-7003 (or as high as 7007)",
+   "dir": "long",
+   "tag": "B/B- · or as high as 7007 · the more meaningful demand 7000-7007 protects the level",
+   "gate": "hold of the weekly level 6999-7003, or as high as 7007 (the more meaningful demand is 7000-7007)",
+   "tgt": "7019 → 7031-7043",
+   "stop": "the level is firmly flipped to resistance (bulls are 'at meaningful risk') → 6977-6982 (monitor for a LBAF); in theory, trapped below the level can resolve back to 6947-6955",
+   "quote": "Long a hold of 6999-7003 (or as high as 7007). B/B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     6999,
+     7007
+    ],
+    "tgt": [
+     7019,
+     [
+      7031,
+      7043
+     ]
+    ],
+    "invalid": [
+     6977
+    ],
+    "stop": [
+     6991.25
+    ],
+    "be": [
+     7022.75
+    ]
+   },
+   "risk": {
+    "entry": "7007",
+    "stop": "6991.25",
+    "stop_pts": "15.75",
+    "be": "7022.75",
+    "his": "6977",
+    "his_pts": "30",
+    "mic": "MES",
+    "ours": [
+     "6.3",
+     "12.7"
+    ],
+    "his_n": [
+     "3.3",
+     "6.7"
+    ],
+    "tgts": [
+     {
+      "p": "7019",
+      "ours": "0.8",
+      "his": "0.4"
+     },
+     {
+      "p": "7031-7043",
+      "ours": "1.5",
+      "his": "0.8"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es4",
+   "instrument": "ES",
+   "name": "Persistent weakness below 6999-7003",
+   "dir": "short",
+   "tag": "B- · targeting 6977-6982 · bulls are at meaningful risk only when 6999-7003 is firmly flipped to resistance",
+   "gate": "persistent weakness below the weekly level 6999-7003 (the level is firmly flipped to resistance)",
+   "tgt": "6977-6982",
+   "stop": "the level stays support or is firmly reclaimed (bulls are 'okay') → 7019 → clarity in strength above 7031",
+   "quote": "Short persistent weakness below 6999-7003, targeting 6977-6982. B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     6999,
+     7003
+    ],
+    "tgt": [
+     [
+      6977,
+      6982
+     ]
+    ],
+    "invalid": [
+     7019
+    ],
+    "stop": [
+     7014.75
+    ],
+    "be": [
+     6983.25
+    ]
+   },
+   "risk": {
+    "entry": "6999",
+    "stop": "7014.75",
+    "stop_pts": "15.75",
+    "be": "6983.25",
+    "his": "7019",
+    "his_pts": "20",
+    "mic": "MES",
+    "ours": [
+     "6.3",
+     "12.7"
+    ],
+    "his_n": [
+     "5.0",
+     "10.0"
+    ],
+    "tgts": [
+     {
+      "p": "6977-6982",
+      "ours": "1.1",
+      "his": "0.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es5",
+   "instrument": "ES",
+   "name": "LBAF of 6977-6982",
+   "dir": "long",
+   "tag": "B- · the weekly 6982 extended · buyers get the benefit of the doubt on an initial excursion below it",
+   "gate": "look below and fail of the daily level 6977-6982 (the weekly 6982, extended for Thursday; 'Monitor for LBAF')",
+   "tgt": "6999-7003 → 7019",
+   "stop": "persistent weakness below the level → 6947-6955 back in play, inclusive of Wednesday's low 6948.75",
+   "quote": "Long a LBAF of 6977-6982. B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     6977,
+     6982
+    ],
+    "tgt": [
+     [
+      6999,
+      7003
+     ],
+     7019
+    ],
+    "invalid": [
+     6947
+    ],
+    "stop": [
+     6966.25
+    ],
+    "be": [
+     6997.75
+    ]
+   },
+   "risk": {
+    "entry": "6982",
+    "stop": "6966.25",
+    "stop_pts": "15.75",
+    "be": "6997.75",
+    "his": "6947",
+    "his_pts": "35",
+    "mic": "MES",
+    "ours": [
+     "6.3",
+     "12.7"
+    ],
+    "his_n": [
+     "2.9",
+     "5.7"
+    ],
+    "tgts": [
+     {
+      "p": "6999-7003",
+      "ours": "1.1",
+      "his": "0.5"
+     },
+     {
+      "p": "7019",
+      "ours": "2.3",
+      "his": "1.1"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "LBAF of 26451 (the after-hours wick)",
+   "dir": "long",
+   "tag": "B- · buyers MUST reclaim at least 26504 · 'might be the cleanest way to play a defense of today's single prints without completely filling them'",
+   "gate": "look below and fail of the after-hours wick low 26451: a defense of Wednesday's single prints (they run from 26422 up to 26490) without a complete fill; buyers MUST reclaim at least 26504",
+   "tgt": "26504-26569 → 26646.25 (Wednesday's high)",
+   "stop": "buyers do not reclaim at least the bottom of the weekly level above and the single prints fill completely → 26369-26408, the 'must hold'",
+   "quote": "Long a LBAF of 451 (the after-hours wick). This might be the cleanest way to play a defense of today’s single prints without completely filling them. Keep in mind that buyers MUST reclaim at least 504, which warrants a lower grading. B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26451
+    ],
+    "tgt": [
+     [
+      26504,
+      26569
+     ],
+     26646.25
+    ],
+    "invalid": [
+     26369
+    ],
+    "stop": [
+     26370.0
+    ],
+    "be": [
+     26532.0
+    ]
+   },
+   "risk": {
+    "entry": "26451",
+    "stop": "26370",
+    "stop_pts": "81",
+    "be": "26532",
+    "his": "26369",
+    "his_pts": "82",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.2"
+    ],
+    "his_n": [
+     "3.0",
+     "6.1"
+    ],
+    "tgts": [
+     {
+      "p": "26504-26569",
+      "ours": "0.7",
+      "his": "0.6"
+     },
+     {
+      "p": "26646.2",
+      "ours": "2.4",
+      "his": "2.4"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "Hold of 26369-26408",
+   "dir": "long",
+   "tag": "B/B- · 'a bit more comfortable' with this one · bulls would be better off protecting the single prints",
+   "gate": "hold of the weekly level 26369-26408, the 'must hold' (a fill of Wednesday's single prints if seen)",
+   "tgt": "26504-26569 → 26646.25 (Wednesday's high)",
+   "stop": "the level fails and the underlying demand is cleared, at least through 26300 (the daily 26300-26326 gives no 'first pass' effect) → 26146-26208 comes back in play",
+   "quote": "I’m a bit more comfortable trying a long on a hold of 369-408, even though bulls would be better off protecting the single prints. I’ll rate this a B/B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26369,
+     26408
+    ],
+    "tgt": [
+     [
+      26504,
+      26569
+     ],
+     26646.25
+    ],
+    "invalid": [
+     26300
+    ],
+    "stop": [
+     26327.0
+    ],
+    "be": [
+     26489.0
+    ]
+   },
+   "risk": {
+    "entry": "26408",
+    "stop": "26327",
+    "stop_pts": "81",
+    "be": "26489",
+    "his": "26300",
+    "his_pts": "108",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.2"
+    ],
+    "his_n": [
+     "2.3",
+     "4.6"
+    ],
+    "tgts": [
+     {
+      "p": "26504-26569",
+      "ours": "1.2",
+      "his": "0.9"
+     },
+     {
+      "p": "26646.2",
+      "ours": "2.9",
+      "his": "2.2"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq3",
+   "instrument": "NQ",
+   "name": "Persistent weakness below 26369-26408",
+   "dir": "short",
+   "tag": "B/B- · only after clearing the underlying demand, at least through 26300",
+   "gate": "persistent weakness below the weekly level 26369-26408 after the underlying demand is cleared, at least through 26300 (the daily level 26300-26326)",
+   "tgt": "26146-26208",
+   "stop": "the underlying demand gives a substantial 'first pass' effect and the level is reclaimed → at least 26504 (26504-26569)",
+   "quote": "Short persistent weakness below 369-408 after clearing the underlying demand, at least through 300. B/B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26369,
+     26408
+    ],
+    "tgt": [
+     [
+      26146,
+      26208
+     ]
+    ],
+    "invalid": [
+     26504
+    ],
+    "stop": [
+     26450.0
+    ],
+    "be": [
+     26288.0
+    ]
+   },
+   "risk": {
+    "entry": "26369",
+    "stop": "26450",
+    "stop_pts": "81",
+    "be": "26288",
+    "his": "26504",
+    "his_pts": "135",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.2"
+    ],
+    "his_n": [
+     "1.9",
+     "3.7"
+    ],
+    "tgts": [
+     {
+      "p": "26146-26208",
+      "ours": "2.0",
+      "his": "1.2"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq4",
+   "instrument": "NQ",
+   "name": "Hold / LBAF of 26146-26208",
+   "dir": "long",
+   "tag": "B/B- · he prefers a hold of the level, ideally in the 26156-26177 range · the level protects Wednesday's low",
+   "gate": "hold (preferred, ideally in the 26156-26177 range) or look below and fail of the weekly level 26146-26208, which protects Wednesday's low 26062",
+   "tgt": "26369-26408",
+   "stop": "a downside break of Wednesday's low 26062 with continuation ('would effectively negate today's constructive auction') → Tuesday's low 26001 and 25931-25969",
+   "quote": "Long a hold or LBAF of 146-208, which protects today’s low. In this case, I would actually prefer a hold of the level, ideally in the 156-177 range. B/B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26146,
+     26208
+    ],
+    "tgt": [
+     [
+      26369,
+      26408
+     ]
+    ],
+    "invalid": [
+     26062
+    ],
+    "stop": [
+     26127.0
+    ],
+    "be": [
+     26289.0
+    ]
+   },
+   "risk": {
+    "entry": "26208",
+    "stop": "26127",
+    "stop_pts": "81",
+    "be": "26289",
+    "his": "26062",
+    "his_pts": "146",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.2"
+    ],
+    "his_n": [
+     "1.7",
+     "3.4"
+    ],
+    "tgts": [
+     {
+      "p": "26369-26408",
+      "ours": "2.0",
+      "his": "1.1"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq5",
+   "instrument": "NQ",
+   "name": "LAAF of Wednesday's high 26646.25",
+   "dir": "short",
+   "tag": "B/B- · targeting 26504-26569 and 26369-26408 · the weekly 26669-26718 is just above the high",
+   "gate": "look above and fail of Wednesday's RTH high 26646.25; the weekly level 26669-26718 is just above it",
+   "tgt": "26504-26569 → 26369-26408",
+   "stop": "a firm bid above 26718, the top of the weekly 26669-26718 → 'most likely' a run for 26948-26969 and Monday's NQH high 26999.5 (26828-26852 in between)",
+   "quote": "Short a LAAF of today’s high, targeting 504-569 and then 369-408. B/B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26646.25,
+     26718
+    ],
+    "tgt": [
+     [
+      26504,
+      26569
+     ],
+     [
+      26369,
+      26408
+     ]
+    ],
+    "invalid": [
+     26718
+    ],
+    "stop": [
+     26727.25
+    ],
+    "be": [
+     26565.25
+    ]
+   },
+   "risk": {
+    "entry": "26646.2",
+    "stop": "26727.2",
+    "stop_pts": "81",
+    "be": "26565.2",
+    "his": "26718",
+    "his_pts": "71.75",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.2"
+    ],
+    "his_n": [
+     "3.5",
+     "7.0"
+    ],
+    "tgts": [
+     {
+      "p": "26504-26569",
+      "ours": "1.0",
+      "his": "1.1"
+     },
+     {
+      "p": "26369-26408",
+      "ours": "2.9",
+      "his": "3.3"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq6",
+   "instrument": "NQ",
+   "name": "Reactive long at the demand 26300-26326",
+   "dir": "long",
+   "tag": "no grade · 'I can't PLAN on a long' here · a reactive long only if buyers present themselves",
+   "gate": "buyers present themselves at the demand in the low 26300s (the daily level 26300-26326); it must give a substantial 'first pass' effect",
+   "tgt": "26369-26408 → 26504-26569",
+   "stop": "no substantial 'first pass' effect: the demand is cleared → 26146-26208 comes back in play",
+   "quote": "I can’t PLAN on a long at the demand in the low 300s, but I’m willing to consider a reactive long if buyers present themselves.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     26300,
+     26326
+    ],
+    "tgt": [
+     [
+      26369,
+      26408
+     ],
+     [
+      26504,
+      26569
+     ]
+    ],
+    "invalid": [
+     26146
+    ],
+    "stop": [
+     26245.0
+    ],
+    "be": [
+     26407.0
+    ]
+   },
+   "risk": {
+    "entry": "26326",
+    "stop": "26245",
+    "stop_pts": "81",
+    "be": "26407",
+    "his": "26146",
+    "his_pts": "180",
+    "mic": "MNQ",
+    "ours": [
+     "3.1",
+     "6.2"
+    ],
+    "his_n": [
+     "1.4",
+     "2.8"
+    ],
+    "tgts": [
+     {
+      "p": "26369-26408",
+      "ours": "0.5",
+      "his": "0.2"
+     },
+     {
+      "p": "26504-26569",
+      "ours": "2.2",
+      "his": "1.0"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 10.52,
+  "NQ": 53.93
+ },
+ "stop_floor": {
+  "ES": 15.75,
+  "NQ": 81.0
+ }
+}
