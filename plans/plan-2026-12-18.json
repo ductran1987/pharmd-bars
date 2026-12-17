@@ -1,0 +1,808 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-18",
+ "status": "draft",
+ "notes": "All prices are on the March (H) contracts, ESH2027 / NQH2027. Friday is OPEX ('tomorrow is OPEX'); next week is 'the holiday-shortened week'. In the letter the NQ trades come before the ES trades. The TRADES section has three lines for NQ and three lines for ES. Two NQ lines hold a second setup at a different level: each is written here as its own trade and marked unsure. nq2 is the front-run of nq1 ('a reactive long on a responsive bid within the single prints'): no grade, he calls front-running 'risky'; its zone is Thursday's D-period single prints 27396-27478 (he 'particularly' likes the weekly 27425-27458 inside them). nq4 is 'a LAAF of 588-622' (the weekly 27588-27622), 'with a slightly lower grading' than the C+/B- of nq3: he writes no grade for it and no target, so its target is the first level below it in his commentary (27516-27526). es3 and nq5 are the weakness shorts that he only calls 'implied' (no grade, 'I'll update premarket if applicable'): marked unsure. es3's level is the weekly 7209-7214 ('7203 for increased certainty'); nq5's level is 27396 (Thursday's IB high). es1: the invalidation is a firm base above 7278, because he says the failure at 7262 can follow 'a test of today's high and 7274-7278'. Commentary only, not in the TRADES section, so not trades here: on ES a front-run of the reclaim of 7221-7223 from lower ('carries additional risk'); a bullish response below 7174 with a reclaim of 7177-7185; the daily list tags 6977-6982 'Monitor for LBAF'. The letter gives no price for Thursday's lows, for Wednesday's highs (the RTH gap) or for last week's highs ('Mark each day's RTH high and low on your own chart each day'). He writes NQ prices in short form (516-526 = 27516-27526, 712 = 27712). 'additional opportunities are implied by the weekly and daily commentary' (he names none). His chart pictures (the QQQ and SPY weekly profiles) are not in the email text.",
+ "bias": "Wednesday's 'good' buying 'certainly translated into today's auction, and then some'. After a large gap up and 'only a minor inventory correction ahead of the open', both ES and NQ 'immediately lifted their respective overnight highs with continuation'; 'ES didn't trade a single tick below its open today'. Thursday was 'exceptionally bullish', but weekly value 'remains firmly overlapping lower', so 'I find it prudent to exercise some caution on the long side'. Heading into OPEX: 'It's hard to want to be short after a day like today, but it's equally hard to want to chase longs.' The multiple sets of single prints give 'a fairly clear framework for distinguishing a healthy inventory correction from something potentially more sinister'. 'Let's trade what's in front of us tomorrow rather than get too far ahead of ourselves.'",
+ "wildcard": "Do Thursday's single prints get a responsive bid ('a healthy inventory correction') or not ('something potentially more sinister')? ES: bulls are 'reasonably well positioned' as long as 7221-7223 holds, inclusive of a LBAF (from 7209-7214 or otherwise); buyers can be reactive anywhere between 7221-7223 and 7203. He is 'cautious about getting too bearish until we're back within today's IB' (mark 7203). Persistent weakness below 7209-7214 (7203 for increased certainty) → 7177-7185, 'with the potential for a complete unravel below there'. The large bullish RTH gap between Wednesday's high and Thursday's low 'needs to be negated for sellers to reassert meaningful control'. NQ: 'bulls are fine above' 27516-27526; a test of the D-period single prints 27396-27478 (he likes the weekly 27425-27458) 'could and should' get a bullish response; no response is 'a bit of a yellow flag (maybe orange)'. Persistent weakness below 27425-27458 and 27396 → 27240-27265; persistent weakness below 27240-27265 risks 'a complete unravel' to 27050-27069 and Thursday's low. A move back below 27313-27339 puts NQH and QQQ back below last week's highs and changes the developing weekly candles. Upside: both spike bases (7262 and 27667) need acceptance above them. ES 7274-7278 holds the heaviest supply on the H contract. NQ with sustained strength above 27667 and Thursday's high: a move to 28096-28129 'would not be unreasonable'. Friday is OPEX.",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Thu: a large gap up. After 'only a minor inventory correction ahead of the open' buyers 'immediately lifted' the overnight high with continuation ('the rules of trading true gaps'); ES 'didn't trade a single tick below its open'. A large bullish RTH gap is left between Wednesday's high and Thursday's low. Single prints left behind: A-period below 7174; a small B-period set captured by the weekly 7177-7185; a larger set between 7203 and 7218, with the weekly 7209-7214 in the middle; a small set at 7221-7223. The range from 7221-7223 down to 7209-7214 'reasonably defines the lower edge of today's upper distribution'. An upward spike into the close has its base at 7262. RTH high 7270; an after-hours excursion into the weekly 7274-7278 resolved back to 7240-7247, which contains Thursday's VPOC. The weekly candle would be a massive hammer off a double bottom, but ES/SPY 'will very likely close the week with value overlapping lower'.",
+   "pivot": "7221-7223: 'I'll use 7221-7223 as the starting point for my analysis.' It is a daily level for the small set of single prints; with 7209-7214 it defines the lower edge of Thursday's upper distribution. Mark 7203 (the edge of Thursday's IB): he is 'cautious about getting too bearish until we're back within today's IB'.",
+   "higher": "7221-7223 holds, inclusive of a LBAF (from 7209-7214 or otherwise) → 7240-7247 (Thursday's VPOC) → 7262 (the spike base) → Thursday's high 7270 and 7274-7278. No acceptance above 7262 (after a test of Thursday's high and 7274-7278 or otherwise) → back to 7240-7247 and potentially 7221-7223. From the weekly plan: 7274-7278 was the top of the Monday/Tuesday box on the Z contract, and on the H contract the heaviest supply sits in it; 'A firm base above 7274-7278, AFTER testing both 7308-7322 and 7346-7350, would be a good look for bulls.'",
+   "lower": "'Trading Less Highly'. The bullish RTH gap between Wednesday's high and Thursday's low must be negated for sellers to reassert meaningful control. The safer bullish trade is a LBAF of 7221-7223; a front-run of that reclaim from lower 'carries additional risk'; buyers can be reactive anywhere between 7221-7223 and 7203. Below 7203 some demand can give a 'first pass' effect. Persistent weakness below 7209-7214 (7203 for increased certainty) → 7177-7185 → the potential for 'a complete unravel below there'. An excursion below 7174 (the A-period single prints) with a meaningfully bullish response and a reclaim of 7177-7185 → back to 7203 and potentially 7209-7214.",
+   "levels": [
+    {
+     "p": [
+      7346,
+      7350
+     ],
+     "label": "weekly · from the weekly plan: test it and 7308-7322 before a firm base above 7274-7278",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7308,
+      7322
+     ],
+     "label": "weekly* · from the weekly plan: test it and 7346-7350 before a firm base above 7274-7278",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7274,
+      7278
+     ],
+     "label": "weekly · top of the Mon/Tue box on Z · heaviest supply on H · tested after hours on Thu",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7270
+     ],
+     "label": "Thu RTH high",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7262
+     ],
+     "label": "daily · Thu upward spike base · fail / LAAF short C+/B-",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7240,
+      7247
+     ],
+     "label": "weekly · contains Thu's VPOC",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7221,
+      7223
+     ],
+     "label": "daily · small set of single prints · analysis starts here · hold / LBAF long B+",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      7203,
+      7218
+     ],
+     "label": "Thu single prints (the larger set)",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7209,
+      7214
+     ],
+     "label": "weekly* · middle of the single prints · weakness below short is implied (no grade)",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7203
+     ],
+     "label": "edge of Thu's IB · 'for increased certainty'",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7177,
+      7185
+     ],
+     "label": "weekly · captures the small B-period single prints · target of persistent weakness",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7174
+     ],
+     "label": "Thu A-period single prints sit below here",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7118,
+      7120
+     ],
+     "label": "daily",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7095
+     ],
+     "label": "daily",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7066,
+      7073
+     ],
+     "label": "daily",
+     "kind": "down"
+    },
+    {
+     "p": [
+      6977,
+      6982
+     ],
+     "label": "daily · Monitor for LBAF",
+     "kind": "down"
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Thu: 'a 4.5% move higher' that he did not expect. After the large gap up NQ 'immediately lifted' its overnight high with continuation. NQ and QQQ 'have now bullish engulfed last week's range', but weekly value 'remains firmly overlapping lower'. The spike base is 27667; the RTH high is 27712. Single prints left behind: A-period below 27243 (captured by 27240-27265); D-period between 27396 and 27478 (the weekly 27425-27458 sits in the middle; 27396 is Thursday's IB high); 'technically a baby set' between 27490 and 27494. The weekly candle would be a massive hammer off a meaningful higher low.",
+   "pivot": "27516-27526: 'I'll start the analysis from 516-526, even though I think an excursion down to 425-458 would be okay.' There is 'clarity that bulls are fine above' 27516-27526. Mark 27478 and 27396 (Thursday's IB high): 'the analytical framework is similar to that of ES'.",
+   "higher": "27516-27526 holds, inclusive of a LBAF → 27588-27622 → 27667 (the spike base) → Thursday's RTH high 27712. No acceptance above 27667 → back to 27588-27622 and potentially 27516-27526. Sustained strength above 27667 and Thursday's high → 'I'll simply monitor the levels to the upside for continuation'; from the weekly plan, 'an eventual move to 28096-28129 would not be unreasonable'.",
+   "lower": "'Trading Less Highly'. He is 'patient in adopting a bearish view'. Below 27516-27526 → a test of the D-period single prints (below 27478): anywhere in 27396-27478 'could and should provide a responsive bid' (he likes the weekly 27425-27458); no bid is 'a bit of a yellow flag (maybe orange)'. Any response must reclaim 27516-27526 ('certainly 425-458 and 478 at a bare minimum'). Persistent weakness below 27425-27458 and 27396, following any response from demand → 27240-27265 and a test of the A-period single prints (below 27243). A bullish response there → back to 27313-27339 and potentially 27396, but buyers must reclaim 27516-27526. A move back below 27313-27339 puts NQH and QQQ back below last week's highs. Persistent weakness below 27240-27265 → risk of 'a complete unravel' to 27050-27069 and Thursday's low.",
+   "levels": [
+    {
+     "p": [
+      28096,
+      28129
+     ],
+     "label": "weekly* · from the weekly plan: a move here 'would not be unreasonable'",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27953,
+      27969
+     ],
+     "label": "daily",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27712
+     ],
+     "label": "Thu RTH high",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27667
+     ],
+     "label": "daily · Thu spike base · persistent failures / LAAF short C+/B-",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27588,
+      27622
+     ],
+     "label": "weekly* · LAAF short, 'slightly lower grading' · long target",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27516,
+      27526
+     ],
+     "label": "daily · analysis starts here · 'bulls are fine above' · LBAF long B/B+",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      27490,
+      27494
+     ],
+     "label": "Thu 'baby set' of single prints",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27396,
+      27478
+     ],
+     "label": "Thu D-period single prints · responsive bid expected · reactive long (no grade)",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27425,
+      27458
+     ],
+     "label": "weekly · middle of the D-period single prints · 'I particularly like' it",
+     "kind": "down"
+    },
+    {
+     "p": [
+      27396
+     ],
+     "label": "Thu IB high · weakness below short is implied (no grade)",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27313,
+      27339
+     ],
+     "label": "weekly* · below it NQH and QQQ are back below last week's highs",
+     "kind": "down"
+    },
+    {
+     "p": [
+      27240,
+      27265
+     ],
+     "label": "daily · captures the top of the A-period single prints · target of persistent weakness",
+     "kind": "down"
+    },
+    {
+     "p": [
+      27243
+     ],
+     "label": "Thu A-period single prints sit below here",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27050,
+      27069
+     ],
+     "label": "daily · 'complete unravel' target with Thu's low",
+     "kind": "down"
+    },
+    {
+     "p": [
+      26828,
+      26852
+     ],
+     "label": "daily",
+     "kind": "down"
+    },
+    {
+     "p": [
+      26300,
+      26326
+     ],
+     "label": "daily",
+     "kind": "down"
+    },
+    {
+     "p": [
+      25863
+     ],
+     "label": "daily",
+     "kind": "down"
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "Fail / LAAF of 7262",
+   "dir": "short",
+   "tag": "C+/B- · 7262 is the base of Thursday's upward spike",
+   "gate": "failure at, or look above and fail of, the daily level 7262 (the base of Thursday's upward spike): no acceptance above it, whether after a test of Thursday's RTH high 7270 and the weekly level above it or otherwise",
+   "tgt": "7240-7247 → 7221-7223",
+   "stop": "a firm base above 7278, the top of the weekly 7274-7278 (acceptance above the spike base and Thursday's high 7270) → 7308-7322 and 7346-7350",
+   "quote": "Short a failure at or LAAF of 7262 is a C+/B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7262
+    ],
+    "tgt": [
+     [
+      7240,
+      7247
+     ],
+     [
+      7221,
+      7223
+     ]
+    ],
+    "invalid": [
+     7278
+    ],
+    "stop": [
+     7273.25
+    ],
+    "be": [
+     7250.75
+    ]
+   },
+   "risk": {
+    "entry": "7262",
+    "stop": "7273.25",
+    "stop_pts": "11.25",
+    "be": "7250.75",
+    "his": "7278",
+    "his_pts": "16",
+    "mic": "MES",
+    "ours": [
+     "8.9",
+     "17.8"
+    ],
+    "his_n": [
+     "6.2",
+     "12.5"
+    ],
+    "tgts": [
+     {
+      "p": "7240-7247",
+      "ours": "1.3",
+      "his": "0.9"
+     },
+     {
+      "p": "7221-7223",
+      "ours": "3.5",
+      "his": "2.4"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "Hold / LBAF of 7221-7223",
+   "dir": "long",
+   "tag": "B+ · whether the LBAF comes from 7209-7214 or otherwise · 'The safer way to express a bullish view'",
+   "gate": "hold of the daily level 7221-7223, or a look below and fail of it, whether the look below comes from the weekly level 7209-7214 or otherwise",
+   "tgt": "7240-7247 → 7262",
+   "stop": "back within Thursday's IB below 7203, with persistent weakness below 7209-7214 → 7177-7185, 'with the potential for a complete unravel below there'",
+   "quote": "Long a hold or LBAF of 7221-7223 is a B+, whether the LBAF comes from 7209-7214 or otherwise.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7221,
+     7223
+    ],
+    "tgt": [
+     [
+      7240,
+      7247
+     ],
+     7262
+    ],
+    "invalid": [
+     7203
+    ],
+    "stop": [
+     7211.75
+    ],
+    "be": [
+     7234.25
+    ]
+   },
+   "risk": {
+    "entry": "7223",
+    "stop": "7211.75",
+    "stop_pts": "11.25",
+    "be": "7234.25",
+    "his": "7203",
+    "his_pts": "20",
+    "mic": "MES",
+    "ours": [
+     "8.9",
+     "17.8"
+    ],
+    "his_n": [
+     "5.0",
+     "10.0"
+    ],
+    "tgts": [
+     {
+      "p": "7240-7247",
+      "ours": "1.5",
+      "his": "0.8"
+     },
+     {
+      "p": "7262",
+      "ours": "3.5",
+      "his": "1.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es3",
+   "instrument": "ES",
+   "name": "Persistent weakness below 7209-7214 (7203 for increased certainty)",
+   "dir": "short",
+   "tag": "no grade · implied · 'I would need to see how the auction develops before assigning a grading'",
+   "gate": "persistent weakness below the weekly level 7209-7214; below 7203 (back within Thursday's IB) there is increased certainty",
+   "tgt": "7177-7185",
+   "stop": "a reclaim of 7221-7223 (a look below and fail; buyers can be reactive anywhere down to 7203, and demand below 7203 can give a 'first pass' effect) → 7240-7247 and 7262",
+   "quote": "Shorting persistent weakness below 7209-7214 (7203 for increased certainty) is implied, but I would need to see how the auction develops before assigning a grading. I’ll update premarket if applicable.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7209,
+     7214
+    ],
+    "tgt": [
+     [
+      7177,
+      7185
+     ]
+    ],
+    "invalid": [
+     7221
+    ],
+    "stop": [
+     7220.25
+    ],
+    "be": [
+     7197.75
+    ]
+   },
+   "risk": {
+    "entry": "7209",
+    "stop": "7220.25",
+    "stop_pts": "11.25",
+    "be": "7197.75",
+    "his": "7221",
+    "his_pts": "12",
+    "mic": "MES",
+    "ours": [
+     "8.9",
+     "17.8"
+    ],
+    "his_n": [
+     "8.3",
+     "16.7"
+    ],
+    "tgts": [
+     {
+      "p": "7177-7185",
+      "ours": "2.1",
+      "his": "2.0"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "LBAF of 27516-27526",
+   "dir": "long",
+   "tag": "B/B+ · whether from 27425-27458 or otherwise",
+   "gate": "look below and fail of the daily level 27516-27526, whether the look below comes from the weekly level 27425-27458 or otherwise (Thursday's D-period single prints run from 27396 up to 27478)",
+   "tgt": "27588-27622 → 27667",
+   "stop": "persistent weakness below 27396 (Thursday's IB high) and 27425-27458: no responsive bid in the D-period single prints ('a bit of a yellow flag (maybe orange)') → 27240-27265",
+   "quote": "Long a LBAF of 516-526, whether from 425-458 or otherwise, is a B/B+.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27516,
+     27526
+    ],
+    "tgt": [
+     [
+      27588,
+      27622
+     ],
+     27667
+    ],
+    "invalid": [
+     27396
+    ],
+    "stop": [
+     27469.75
+    ],
+    "be": [
+     27582.25
+    ]
+   },
+   "risk": {
+    "entry": "27526",
+    "stop": "27469.8",
+    "stop_pts": "56.25",
+    "be": "27582.2",
+    "his": "27396",
+    "his_pts": "130",
+    "mic": "MNQ",
+    "ours": [
+     "4.4",
+     "8.9"
+    ],
+    "his_n": [
+     "1.9",
+     "3.8"
+    ],
+    "tgts": [
+     {
+      "p": "27588-27622",
+      "ours": "1.1",
+      "his": "0.5"
+     },
+     {
+      "p": "27667",
+      "ours": "2.5",
+      "his": "1.1"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "Reactive long in the single prints 27396-27478 (front-run of the reclaim of 27516-27526)",
+   "dir": "long",
+   "tag": "no grade · front-run of the reclaim, 'risky' · 'a reasonable way to attempt it'",
+   "gate": "a responsive bid inside Thursday's D-period single prints 27396-27478 (he particularly likes the weekly level 27425-27458 inside them), to front-run the reclaim of 27516-27526",
+   "tgt": "27516-27526 → 27588-27622",
+   "stop": "persistent weakness below 27396 (Thursday's IB high) and 27425-27458, following any response from demand → 27240-27265 and a test of the A-period single prints",
+   "quote": "Front-running the reclaim is risky, but a reactive long on a responsive bid within the single prints is a reasonable way to attempt it.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27396,
+     27478
+    ],
+    "tgt": [
+     [
+      27516,
+      27526
+     ],
+     [
+      27588,
+      27622
+     ]
+    ],
+    "invalid": [
+     27396
+    ],
+    "stop": [
+     27421.75
+    ],
+    "be": [
+     27534.25
+    ]
+   },
+   "risk": {
+    "entry": "27478",
+    "stop": "27421.8",
+    "stop_pts": "56.25",
+    "be": "27534.2",
+    "his": "27396",
+    "his_pts": "82",
+    "mic": "MNQ",
+    "ours": [
+     "4.4",
+     "8.9"
+    ],
+    "his_n": [
+     "3.0",
+     "6.1"
+    ],
+    "tgts": [
+     {
+      "p": "27516-27526",
+      "ours": "0.7",
+      "his": "0.5"
+     },
+     {
+      "p": "27588-27622",
+      "ours": "2.0",
+      "his": "1.3"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq3",
+   "instrument": "NQ",
+   "name": "Persistent failures at / LAAF of 27667",
+   "dir": "short",
+   "tag": "C+/B- · 27667 is the base of Thursday's spike",
+   "gate": "persistent failures at, or look above and fail of, the daily level 27667 (the base of Thursday's spike): bulls cannot establish acceptance above it",
+   "tgt": "27588-27622 → 27516-27526",
+   "stop": "sustained strength above 27712 (Thursday's RTH high) and the spike base → the levels to the upside for continuation (a move to 28096-28129 'would not be unreasonable')",
+   "quote": "Short persistent failures at or a LAAF of 667 is a C+/B-.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27667
+    ],
+    "tgt": [
+     [
+      27588,
+      27622
+     ],
+     [
+      27516,
+      27526
+     ]
+    ],
+    "invalid": [
+     27712
+    ],
+    "stop": [
+     27723.25
+    ],
+    "be": [
+     27610.75
+    ]
+   },
+   "risk": {
+    "entry": "27667",
+    "stop": "27723.2",
+    "stop_pts": "56.25",
+    "be": "27610.8",
+    "his": "27712",
+    "his_pts": "45",
+    "mic": "MNQ",
+    "ours": [
+     "4.4",
+     "8.9"
+    ],
+    "his_n": [
+     "5.6",
+     "11.1"
+    ],
+    "tgts": [
+     {
+      "p": "27588-27622",
+      "ours": "0.8",
+      "his": "1.0"
+     },
+     {
+      "p": "27516-27526",
+      "ours": "2.5",
+      "his": "3.1"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq4",
+   "instrument": "NQ",
+   "name": "LAAF of 27588-27622",
+   "dir": "short",
+   "tag": "no grade · 'a slightly lower grading' than the C+/B- of the short at 27667",
+   "gate": "look above and fail of the weekly level 27588-27622 (the short at the spike base 27667 'could also play out' this way)",
+   "tgt": "27516-27526",
+   "stop": "acceptance above 27667, the base of Thursday's spike → Thursday's RTH high 27712",
+   "quote": "I would add that this could also play out as a LAAF of 588-622, albeit with a slightly lower grading.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27588,
+     27622
+    ],
+    "tgt": [
+     [
+      27516,
+      27526
+     ]
+    ],
+    "invalid": [
+     27667
+    ],
+    "stop": [
+     27644.25
+    ],
+    "be": [
+     27531.75
+    ]
+   },
+   "risk": {
+    "entry": "27588",
+    "stop": "27644.2",
+    "stop_pts": "56.25",
+    "be": "27531.8",
+    "his": "27667",
+    "his_pts": "79",
+    "mic": "MNQ",
+    "ours": [
+     "4.4",
+     "8.9"
+    ],
+    "his_n": [
+     "3.2",
+     "6.3"
+    ],
+    "tgts": [
+     {
+      "p": "27516-27526",
+      "ours": "1.1",
+      "his": "0.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq5",
+   "instrument": "NQ",
+   "name": "Persistent weakness below 27396",
+   "dir": "short",
+   "tag": "no grade · implied · 'I would need to see how the auction develops before assigning a grading'",
+   "gate": "persistent weakness below 27396 (Thursday's IB high, the bottom of the D-period single prints), following any response from the demand within Thursday's IB",
+   "tgt": "27240-27265",
+   "stop": "a response from demand that reclaims 27516-27526 (27425-27458 and 27478 'at a bare minimum') → the trading higher scenario: 27588-27622 and 27667",
+   "quote": "Shorting persistent weakness below 396 is implied, but I would need to see how the auction develops before assigning a grading. I’ll update premarket if applicable.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27396
+    ],
+    "tgt": [
+     [
+      27240,
+      27265
+     ]
+    ],
+    "invalid": [
+     27516
+    ],
+    "stop": [
+     27452.25
+    ],
+    "be": [
+     27339.75
+    ]
+   },
+   "risk": {
+    "entry": "27396",
+    "stop": "27452.2",
+    "stop_pts": "56.25",
+    "be": "27339.8",
+    "his": "27516",
+    "his_pts": "120",
+    "mic": "MNQ",
+    "ours": [
+     "4.4",
+     "8.9"
+    ],
+    "his_n": [
+     "2.1",
+     "4.2"
+    ],
+    "tgts": [
+     {
+      "p": "27240-27265",
+      "ours": "2.3",
+      "his": "1.1"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 7.45,
+  "NQ": 37.48
+ },
+ "stop_floor": {
+  "ES": 11.25,
+  "NQ": 56.25
+ }
+}
