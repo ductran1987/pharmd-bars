@@ -1,0 +1,956 @@
+{
+ "source": "pharmdks",
+ "type": "weekly",
+ "week_of": "2026-12-20",
+ "title": "A Rally to the Inflection Point | Market Analysis for the Week of 12/20/2026",
+ "sent": "2026-12-19T20:48:23Z",
+ "url": "https://www.pharmdks.com/p/a-rally-to-the-inflection-point-market",
+ "status": "transcribed",
+ "contract": {
+  "ES": "ESH7",
+  "NQ": "NQH7"
+ },
+ "roll_note": "NQ did so this past week with the benefit of contract roll, while QQQ made a marginally lower low relative to the prior week. We also note that NQ (non-back-adjusted, as always) has now broken above the top of the box as of Friday, again partially attributable to contract roll. We\u2019ll use QQQ later in the commentary to normalize for this.",
+ "ref_note": "Title 'A Rally to the Inflection Point | Market Analysis for the Week of 12/20/2026' (12/20 is Sunday; holiday-shortened week). CONTRACT: no explicit roll sentence this week; the roll to the March 2027 (H) contracts was announced in the 12/13 letter and this letter speaks of 'following contract roll', so the file is on ESH7/NQH7 (roll_note holds this letter's roll mentions). Both lists start 'Will add higher if needed' and end 'Will add lower if needed' ('I\u2019ll add additional levels in either direction by Wednesday if needed'). NQ '28200-28233* Monitor for Failed reclaim' is not a LAAF/LBAF tag: tag '' and no tag trade (commentary wnq2 covers the short). NQ '27201-27243* monitor for LBAF' is written lower-case in the list. ES tags 7490-7504 (wes11), 7346-7350 (wes7), 7203-7218 (wes4) and NQ tags 28096-28136 (wnq1), 27479-27520 (wnq9) are covered by commentary trades, so no tag trades for them. ES bullish RTH gap written as Wednesday's 7059 high to Thursday's 7120 low (list levels 7058-7063 and 7120-7140 sit at its edges); NQ bullish RTH gap 26646-26985 (list levels 26612-26646 and 26969-27007 at its edges). NQ zone 25931-25969 is a level from the 12/6 and 12/13 lists, in a recap sentence (contract not stated; NQ 'with the benefit of contract roll'). SPX/SPY numbers are not transcribed (SPY 749.82 weekly mother bar high; 7427 SPX lower high from 12/2; roughly 7515 SPX = ES 7558-7569). 'the 29k range' (NQ) has no exact price: no zone. Friday's high is not numbered for ES (wes7 tgt FRI_HIGH; wes8 'a LAAF of Friday\u2019s high' keeps gate 7388-7396, the level that produces it) or NQ ('The 28096-28136 level, inclusive of Friday\u2019s high'; wnq5 gate WEEK_HIGH = this past week's high = Friday's high). Friday's low on NQ is 'captured by the 27479-27520 level' (no number). wes1 read as a short (7346-7350 lost and offered, 7293-7300 the target as 'an important hold'). wes5 gate is 7174-7184 (the level that triggers the LBAF of 7203-7218); tgt [] ('the aforementioned upside rotation' = back to 7293-7300, implied). wes10 gate 7412-7420 (the level that must not trigger a LAAF); it repeats the wes9 target. wes11 gate 7490-7504 (the level that the LAAF is of; 7558-7569 'or otherwise' is the trigger). wnq4 gate spans 28096-28136 and 28200-28233. wnq7 quote has two sentences ('Should it hold' = 27793-27838). NQ short caution 'above these levels' = 28096-28136 and 28200-28233 from the sentence before: range [28233, null]. Not made trades (borderline): ES 'Any bullish response from a level below 7346-7350 must ultimately facilitate a reclaim of 7346-7350 to put the trading higher scenario back in play' (requirement); ES 'Below 7203-7218, the entirety of the two-day rally to end the week comes into serious question' (no target; wes5/wes6 follow); ES 'I would avoid fishing for lower highs while the daily timeframe is framing higher, and I would caution against seriously entertaining new all-time highs until a prior month\u2019s high has been taken out' (no level); ES 'While taking out 7436-7438 would represent a break of the lower high on ES, it would not accomplish the same on SPX' (no trade); NQ 'A LAAF carries meaningful bearish potential' at 28096-28136 before the Trading Higher section (same as wnq1); NQ 'buyers may simply be afforded an opportunity to buy a constructive dip before subsequently taking out this past week\u2019s high' (no level); NQ 'Any bullish response from these levels will need to trigger a LBAF of Friday\u2019s low, captured by 27479-27520' (requirement; levels in the 27200-27500 cluster); NQ 'downside expectations should be managed until sellers have at least taken out a prior day\u2019s RTH low' (no level); NQ Thursday's low area as 'a natural area to monitor for another daily higher low' (26969-27007 is tagged Monitor for LBAF: wnq13).",
+ "levels": {
+  "ES": [
+   {
+    "zone": [
+     7593,
+     7600
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "7593-7600*"
+   },
+   {
+    "zone": [
+     7558,
+     7569
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "7558-7569*"
+   },
+   {
+    "zone": [
+     7531,
+     7539
+    ],
+    "strong": false,
+    "tag": "",
+    "line": "7531-7539"
+   },
+   {
+    "zone": [
+     7490,
+     7504
+    ],
+    "strong": true,
+    "tag": "monitor for laaf",
+    "line": "7490-7504* Monitor for LAAF"
+   },
+   {
+    "zone": [
+     7461,
+     7469
+    ],
+    "strong": true,
+    "tag": "monitor for laaf",
+    "line": "7461-7469* Monitor for LAAF"
+   },
+   {
+    "zone": [
+     7436,
+     7438
+    ],
+    "strong": false,
+    "tag": "monitor for laaf",
+    "line": "7436-7438 Monitor for LAAF"
+   },
+   {
+    "zone": [
+     7412,
+     7420
+    ],
+    "strong": false,
+    "tag": "",
+    "line": "7412-7420"
+   },
+   {
+    "zone": [
+     7388,
+     7396
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "7388-7396*"
+   },
+   {
+    "zone": [
+     7346,
+     7350
+    ],
+    "strong": true,
+    "tag": "monitor for lbaf",
+    "line": "7346-7350* Monitor for LBAF"
+   },
+   {
+    "zone": [
+     7293,
+     7300
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "7293-7300*"
+   },
+   {
+    "zone": [
+     7203,
+     7218
+    ],
+    "strong": true,
+    "tag": "monitor for lbaf",
+    "line": "7203-7218* Monitor for LBAF"
+   },
+   {
+    "zone": [
+     7174,
+     7184
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "7174-7184*"
+   },
+   {
+    "zone": [
+     7120,
+     7140
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "7120-7140*"
+   },
+   {
+    "zone": [
+     7058,
+     7063
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "7058-7063*"
+   }
+  ],
+  "NQ": [
+   {
+    "zone": [
+     29038,
+     29069
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "29038-29069*"
+   },
+   {
+    "zone": [
+     28944,
+     28969
+    ],
+    "strong": false,
+    "tag": "",
+    "line": "28944-28969"
+   },
+   {
+    "zone": [
+     28847,
+     28869
+    ],
+    "strong": false,
+    "tag": "",
+    "line": "28847-28869"
+   },
+   {
+    "zone": [
+     28684,
+     28722
+    ],
+    "strong": false,
+    "tag": "",
+    "line": "28684-28722"
+   },
+   {
+    "zone": [
+     28583,
+     28608
+    ],
+    "strong": false,
+    "tag": "",
+    "line": "28583-28608"
+   },
+   {
+    "zone": [
+     28400,
+     28443
+    ],
+    "strong": true,
+    "tag": "monitor for laaf",
+    "line": "28400-28443* Monitor for LAAF"
+   },
+   {
+    "zone": [
+     28200,
+     28233
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "28200-28233* Monitor for Failed reclaim"
+   },
+   {
+    "zone": [
+     28096,
+     28136
+    ],
+    "strong": true,
+    "tag": "monitor for laaf",
+    "line": "28096-28136* Monitor for LAAF"
+   },
+   {
+    "zone": [
+     27793,
+     27838
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "27793-27838*"
+   },
+   {
+    "zone": [
+     27479,
+     27520
+    ],
+    "strong": true,
+    "tag": "monitor for lbaf",
+    "line": "27479-27520* Monitor for LBAF"
+   },
+   {
+    "zone": [
+     27396,
+     27425
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "27396-27425*"
+   },
+   {
+    "zone": [
+     27313,
+     27339
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "27313-27339*"
+   },
+   {
+    "zone": [
+     27201,
+     27243
+    ],
+    "strong": true,
+    "tag": "monitor for lbaf",
+    "line": "27201-27243* monitor for LBAF"
+   },
+   {
+    "zone": [
+     26969,
+     27007
+    ],
+    "strong": true,
+    "tag": "monitor for lbaf",
+    "line": "26969-27007* Monitor for LBAF"
+   },
+   {
+    "zone": [
+     26769,
+     26819
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "26769-26819*"
+   },
+   {
+    "zone": [
+     26612,
+     26646
+    ],
+    "strong": true,
+    "tag": "",
+    "line": "26612-26646*"
+   }
+  ]
+ },
+ "zones": {
+  "ES": [
+   {
+    "zone": [
+     7059,
+     7120
+    ],
+    "type": "zone",
+    "label": "bullish RTH gap (Wed high 7059 to Thu low 7120) \u00b7 carry forward",
+    "quote": "Thursday\u2019s gap-and-go auction left behind a large bullish RTH gap between Wednesday\u2019s 7059 high and Thursday\u2019s 7120 low, which we\u2019ll carry forward."
+   },
+   {
+    "zone": [
+     7300,
+     7300
+    ],
+    "type": "ref",
+    "label": "lower edge of this year's upper distribution",
+    "quote": "Keep in mind that 7300 also effectively represents the lower edge of this year\u2019s upper distribution."
+   },
+   {
+    "zone": [
+     7242,
+     7242
+    ],
+    "type": "ref",
+    "label": "Friday's RTH low \u00b7 keep marked all week",
+    "quote": "Below 7293-7300, Friday\u2019s RTH low at 7242 comes into play."
+   },
+   {
+    "zone": [
+     7240,
+     7247
+    ],
+    "type": "zone",
+    "label": "removed weekly level (this past week's)",
+    "quote": "I\u2019ve removed this past week\u2019s 7240-7247 weekly level, but I would keep Friday\u2019s low marked on your chart throughout the week."
+   }
+  ],
+  "NQ": [
+   {
+    "zone": [
+     25931,
+     25969
+    ],
+    "type": "zone",
+    "label": "level that captured the RTH lows of the past two weeks",
+    "quote": "The respective RTH lows of the past two weeks were captured by the 25931-25969 level, with excursions lower during ETH sessions."
+   },
+   {
+    "zone": [
+     26646,
+     26985
+    ],
+    "type": "zone",
+    "label": "massive bullish RTH gap \u00b7 carry forward",
+    "quote": "Thursday\u2019s move left behind a massive bullish RTH gap between 26646 and 26985, which we\u2019ll need to carry forward."
+   },
+   {
+    "zone": [
+     27953,
+     27969
+    ],
+    "type": "zone",
+    "label": "likely daily level",
+    "quote": "I will likely have a daily level in the 27953-27969 range, below which 27793-27838 can come into play."
+   },
+   {
+    "zone": [
+     27200,
+     27500
+    ],
+    "type": "zone",
+    "label": "cluster of important weekly levels",
+    "quote": "I still have a cluster of important weekly levels in the 27200-27500 range."
+   }
+  ]
+ },
+ "trades": [
+  {
+   "id": "wes1",
+   "instrument": "ES",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "7346-7350 lost and offered \u2192 7293-7300",
+   "dir": "short",
+   "kind": "break",
+   "gate": [
+    7346,
+    7350
+   ],
+   "tgt": [
+    [
+     7293,
+     7300
+    ]
+   ],
+   "mindful": [],
+   "condition": "and subsequently offered",
+   "quote": "If 7346-7350 is lost and subsequently offered, then 7293-7300 becomes an important hold.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes2",
+   "instrument": "ES",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "below 7293-7300 \u2192 Friday's RTH low 7242",
+   "dir": "short",
+   "kind": "break",
+   "gate": [
+    7293,
+    7300
+   ],
+   "tgt": [
+    7242
+   ],
+   "mindful": [],
+   "condition": "",
+   "quote": "Below 7293-7300, Friday\u2019s RTH low at 7242 comes into play.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes3",
+   "instrument": "ES",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "persistent weakness below 7293-7300 \u2192 7203-7218",
+   "dir": "short",
+   "kind": "break",
+   "gate": [
+    7293,
+    7300
+   ],
+   "tgt": [
+    [
+     7203,
+     7218
+    ]
+   ],
+   "mindful": [],
+   "condition": "",
+   "quote": "Generally, persistent weakness below 7293-7300 targets 7203-7218, another higher-timeframe decision point.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes4",
+   "instrument": "ES",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "hold of 7203-7218 \u2192 7293-7300",
+   "dir": "long",
+   "kind": "fade",
+   "gate": [
+    7203,
+    7218
+   ],
+   "tgt": [
+    [
+     7293,
+     7300
+    ]
+   ],
+   "mindful": [],
+   "condition": "once Friday\u2019s low and open are reclaimed",
+   "quote": "A hold of 7203-7218 looks reasonably rotational back to 7293-7300 once Friday\u2019s low and open are reclaimed, mindful of any daily levels in between.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes5",
+   "instrument": "ES",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "7174-7184 triggers a LBAF of 7203-7218",
+   "dir": "long",
+   "kind": "fade",
+   "gate": [
+    7174,
+    7184
+   ],
+   "tgt": [],
+   "mindful": [],
+   "condition": "could potentially",
+   "quote": "The 7174-7184 level could potentially trigger a LBAF of 7203-7218 and facilitate the aforementioned upside rotation.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes6",
+   "instrument": "ES",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "persistent weakness below 7174-7184 \u2192 7120-7140",
+   "dir": "short",
+   "kind": "break",
+   "gate": [
+    7174,
+    7184
+   ],
+   "tgt": [
+    [
+     7120,
+     7140
+    ]
+   ],
+   "mindful": [],
+   "condition": "absent a LBAF",
+   "quote": "Persistent weakness below 7174-7184, absent a LBAF, opens a relatively clean path back to Thursday\u2019s open and low in the 7120-7140 range.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes7",
+   "instrument": "ES",
+   "section": "Trading Higher",
+   "source": "commentary",
+   "name": "7346-7350 holds (incl. LBAF) \u2192 Friday's high / 7388-7396",
+   "dir": "long",
+   "kind": "fade",
+   "gate": [
+    7346,
+    7350
+   ],
+   "tgt": [
+    "FRI_HIGH",
+    [
+     7388,
+     7396
+    ]
+   ],
+   "mindful": [],
+   "condition": "inclusive of a LBAF",
+   "quote": "If 7346-7350 holds, inclusive of a LBAF, then Friday\u2019s high and the 7388-7396 level are in play.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes8",
+   "instrument": "ES",
+   "section": "Trading Higher",
+   "source": "commentary",
+   "name": "7388-7396 produces a LAAF of Friday's high \u2192 7346-7350",
+   "dir": "short",
+   "kind": "fade",
+   "gate": [
+    7388,
+    7396
+   ],
+   "tgt": [
+    [
+     7346,
+     7350
+    ]
+   ],
+   "mindful": [],
+   "condition": "",
+   "quote": "We\u2019ll need to monitor for 7388-7396 (or otherwise) to produce a LAAF of Friday\u2019s high, as this could bring 7346-7350 back into play, with the trading lower scenario below there.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes9",
+   "instrument": "ES",
+   "section": "Trading Higher",
+   "source": "commentary",
+   "name": "firm base above 7388-7396 \u2192 poor high 7436-7438",
+   "dir": "long",
+   "kind": "break",
+   "gate": [
+    7388,
+    7396
+   ],
+   "tgt": [
+    [
+     7436,
+     7438
+    ]
+   ],
+   "mindful": [],
+   "condition": "",
+   "quote": "With a firm base above 7388-7396, I generally expect the poor high at 7436-7438 to be taken out.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes10",
+   "instrument": "ES",
+   "section": "Trading Higher",
+   "source": "commentary",
+   "name": "through 7412-7420 (no LAAF trigger) \u2192 7436-7438",
+   "dir": "long",
+   "kind": "break",
+   "gate": [
+    7412,
+    7420
+   ],
+   "tgt": [
+    [
+     7436,
+     7438
+    ]
+   ],
+   "mindful": [],
+   "condition": "As long as 7412-7420 does not trigger a LAAF of 7388-7396 and Friday\u2019s high",
+   "quote": "As long as 7412-7420 does not trigger a LAAF of 7388-7396 and Friday\u2019s high, I expect resolution to 7436-7438.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes11",
+   "instrument": "ES",
+   "section": "Trading Higher",
+   "source": "commentary",
+   "name": "LAAF of 7490-7504 (from 7558-7569 or otherwise)",
+   "dir": "short",
+   "kind": "fade",
+   "gate": [
+    7490,
+    7504
+   ],
+   "tgt": [],
+   "mindful": [],
+   "condition": "",
+   "quote": "From there, we\u2019ll need to monitor for a LAAF of 7490-7504 ES (and 7427 SPX), whether from the 7558-7569 level (roughly 7515 SPX) or otherwise.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq1",
+   "instrument": "NQ",
+   "section": "Trading Higher",
+   "source": "commentary",
+   "name": "LAAF of 28096-28136",
+   "dir": "short",
+   "kind": "fade",
+   "gate": [
+    28096,
+    28136
+   ],
+   "tgt": [],
+   "mindful": [],
+   "condition": "",
+   "quote": "We\u2019ll need to keep in mind throughout the week that a LAAF of 28096-28136 has the potential to trigger meaningful weakness.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq2",
+   "instrument": "NQ",
+   "section": "Trading Higher",
+   "source": "commentary",
+   "name": "28200-28233 triggers a LAAF (prime suspect)",
+   "dir": "short",
+   "kind": "fade",
+   "gate": [
+    28200,
+    28233
+   ],
+   "tgt": [],
+   "mindful": [],
+   "condition": "",
+   "quote": "The 28200-28233 level is quite nearby and would naturally be the prime suspect for triggering a LAAF.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq3",
+   "instrument": "NQ",
+   "section": "Trading Higher",
+   "source": "commentary",
+   "name": "persistent strength above 28200-28233 \u2192 29038-29069",
+   "dir": "long",
+   "kind": "break",
+   "gate": [
+    28200,
+    28233
+   ],
+   "tgt": [
+    [
+     29038,
+     29069
+    ]
+   ],
+   "mindful": [],
+   "condition": "potentially",
+   "quote": "While persistent strength above 28200-28233 potentially opens the door to 29038-29069, there are plenty of levels on both NQ and QQQ that could prove problematic in between.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq4",
+   "instrument": "NQ",
+   "section": "Trading Higher",
+   "source": "commentary",
+   "name": "firm base above 28096-28136 and 28200-28233 (fully long-biased)",
+   "dir": "long",
+   "kind": "break",
+   "gate": [
+    28096,
+    28233
+   ],
+   "tgt": [],
+   "mindful": [],
+   "condition": "",
+   "quote": "To be clear, I will be fully long-biased with a firm base above 28096-28136 and 28200-28233.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq5",
+   "instrument": "NQ",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "fresh, active LAAF of this past week's high",
+   "dir": "short",
+   "kind": "fade",
+   "gate": [
+    "WEEK_HIGH",
+    "WEEK_HIGH"
+   ],
+   "tgt": [],
+   "mindful": [],
+   "condition": "",
+   "quote": "Keep in mind that a fresh, active LAAF of this past week\u2019s high is more likely to attract responsive sellers.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq6",
+   "instrument": "NQ",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "below the 27953-27969 daily level \u2192 27793-27838",
+   "dir": "short",
+   "kind": "break",
+   "gate": [
+    27953,
+    27969
+   ],
+   "tgt": [
+    [
+     27793,
+     27838
+    ]
+   ],
+   "mindful": [],
+   "condition": "",
+   "quote": "I will likely have a daily level in the 27953-27969 range, below which 27793-27838 can come into play.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq7",
+   "instrument": "NQ",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "hold of 27793-27838 \u2192 27953-27969 / 28096-28136",
+   "dir": "long",
+   "kind": "fade",
+   "gate": [
+    27793,
+    27838
+   ],
+   "tgt": [
+    [
+     27953,
+     27969
+    ],
+    [
+     28096,
+     28136
+    ]
+   ],
+   "mindful": [],
+   "condition": "",
+   "quote": "Seeing 27793-27838 could simply represent some repair of the thin structure left behind by Friday\u2019s C- and D-period single prints. Should it hold, then the prospective daily level at 27953-27969 will become important on the way back to 28096-28136.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq8",
+   "instrument": "NQ",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "persistent weakness below 27793-27838 \u2192 27479-27520",
+   "dir": "short",
+   "kind": "break",
+   "gate": [
+    27793,
+    27838
+   ],
+   "tgt": [
+    [
+     27479,
+     27520
+    ]
+   ],
+   "mindful": [],
+   "condition": "",
+   "quote": "While a quick LBAF of 27793-27838 could be perfectly fine, persistent weakness below there has the potential to resolve to 27479-27520.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq9",
+   "instrument": "NQ",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "hold or LBAF of 27479-27520 \u2192 27793-27838",
+   "dir": "long",
+   "kind": "fade",
+   "gate": [
+    27479,
+    27520
+   ],
+   "tgt": [
+    [
+     27793,
+     27838
+    ]
+   ],
+   "mindful": [],
+   "condition": "",
+   "quote": "A hold or LBAF of 27479-27520 has rotational potential back to 27793-27838.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq10",
+   "instrument": "NQ",
+   "section": "Trading Lower",
+   "source": "commentary",
+   "name": "persistent weakness below 27201-27243 \u2192 26969-27007",
+   "dir": "short",
+   "kind": "break",
+   "gate": [
+    27201,
+    27243
+   ],
+   "tgt": [
+    [
+     26969,
+     27007
+    ]
+   ],
+   "mindful": [],
+   "condition": "",
+   "quote": "Otherwise, persistent weakness below 27201-27243 could facilitate a liquidation to 26969-27007, inclusive of Thursday\u2019s low, and bring the bullish RTH gap into play.",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes12",
+   "instrument": "ES",
+   "section": "levels",
+   "source": "level_tag",
+   "name": "LAAF of 7461-7469",
+   "dir": "short",
+   "kind": "fade",
+   "gate": [
+    7461,
+    7469
+   ],
+   "tgt": [],
+   "mindful": [],
+   "condition": "",
+   "quote": "7461-7469* Monitor for LAAF",
+   "stop_hint": ""
+  },
+  {
+   "id": "wes13",
+   "instrument": "ES",
+   "section": "levels",
+   "source": "level_tag",
+   "name": "LAAF of 7436-7438",
+   "dir": "short",
+   "kind": "fade",
+   "gate": [
+    7436,
+    7438
+   ],
+   "tgt": [],
+   "mindful": [],
+   "condition": "",
+   "quote": "7436-7438 Monitor for LAAF",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq11",
+   "instrument": "NQ",
+   "section": "levels",
+   "source": "level_tag",
+   "name": "LAAF of 28400-28443",
+   "dir": "short",
+   "kind": "fade",
+   "gate": [
+    28400,
+    28443
+   ],
+   "tgt": [],
+   "mindful": [],
+   "condition": "",
+   "quote": "28400-28443* Monitor for LAAF",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq12",
+   "instrument": "NQ",
+   "section": "levels",
+   "source": "level_tag",
+   "name": "LBAF of 27201-27243",
+   "dir": "long",
+   "kind": "fade",
+   "gate": [
+    27201,
+    27243
+   ],
+   "tgt": [],
+   "mindful": [],
+   "condition": "",
+   "quote": "27201-27243* monitor for LBAF",
+   "stop_hint": ""
+  },
+  {
+   "id": "wnq13",
+   "instrument": "NQ",
+   "section": "levels",
+   "source": "level_tag",
+   "name": "LBAF of 26969-27007",
+   "dir": "long",
+   "kind": "fade",
+   "gate": [
+    26969,
+    27007
+   ],
+   "tgt": [],
+   "mindful": [],
+   "condition": "",
+   "quote": "26969-27007* Monitor for LBAF",
+   "stop_hint": ""
+  }
+ ],
+ "cautions": [
+  {
+   "instrument": "ES",
+   "side": "long",
+   "range": [
+    7461,
+    7504
+   ],
+   "zones": [
+    [
+     7461,
+     7469
+    ],
+    [
+     7490,
+     7504
+    ]
+   ],
+   "quote": "I urged caution into 7461-7469 and particularly 7490-7504 a couple of weeks ago, and that assessment stands."
+  },
+  {
+   "instrument": "NQ",
+   "side": "short",
+   "range": [
+    28233,
+    null
+   ],
+   "zones": [
+    [
+     28096,
+     28136
+    ],
+    [
+     28200,
+     28233
+    ]
+   ],
+   "quote": "I have little interest in fading an active upside break of a multi-week balance and will take few, if any, shorts above these levels until a fresh multi-day balance has formed."
+  }
+ ]
+}
