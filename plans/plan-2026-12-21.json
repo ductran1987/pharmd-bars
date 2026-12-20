@@ -1,0 +1,841 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-21",
+ "status": "draft",
+ "notes": "All prices are on the March (H) contracts, ESH2027 / NQH2027 (the weekly file for 12/20 says ESH7 / NQH7; this letter names no contract). Monday's letter came on Sunday 12/20. It is a short letter: 'Most of the commentary heading into Sunday night/Monday would be pure reiteration of the weekly plan, so I'll just add some additional color where relevant.' For ES he writes 'Trading Higher: No additions needed.' and he names no starting level for the ES analysis; the ES pivot here is 7346-7350, the level that his B+/A- long and his B/B+ short both turn on. In the letter the NQ trades come before the ES trades. ES: Friday's high 7384, VPOC 7369, IB high 7314, open 7266 and low 7242 are all from the letter. es2: he gives no target; its targets are the first levels above it in his commentary (7314, then 7346-7350: 'any bid in the trading lower scenario must ultimately facilitate a reclaim of 7346-7350'). es3: the zone runs from Friday's high 7384 to the top 7396 of the weekly 7388-7396, the level just above the high that he ties to it (buyers must 'break Friday's high and sustain trade above the 7388-7396 level'; es5 is written '7388-7396/Friday's high'). He gives no target for es3; its targets are the first prices below the high in his commentary (7369, Friday's VPOC, then 7346-7350). es5 and nq5 are true-gap-up trades: the words 'gap up' are in the name, so ZoneGate skips them (intended). es5 is marked unsure: this letter names no level above 7388-7396, so its targets 7412-7420 and 7436-7438 are from the weekly plan file for 12/20 in the repo ('With a firm base above 7388-7396, I generally expect the poor high at 7436-7438 to be taken out'). nq5: one target only (28200-28233); he names no level above it in this letter ('a long with meaningful upside targets'). nq2: one target only (27953-27969: 'rotational potential back to 953-969'); the daily 27884-27896 is in between. NQ: the letter gives no price for Friday's high, open or low (the low is 'captured by 27479-27520'; 'Mark each session's RTH high and low on your own charts'). The weekly / daily and star (*) labels of the levels are from the weekly plan file for 12/20. The daily list tags 27953-27969 and 27884-27896 'Monitor for LBAF'; a LBAF of 27884-27896 ('monitor for a LBAF there') is not in the TRADES section, so it is a level only. The daily levels 7160-7165 and 27050-27069 are in the lists only, not in the commentary (levels far outside the prior day's range 'may be included simply to carry forward important structural references'). He writes NQ prices in short form (953-969 = 27953-27969). The letter names no event for Monday; it is Christmas week (the weekly file calls it holiday-shortened). 'additional opportunities are implied by the weekly and daily commentary' (he names none). His chart pictures are not in the email text.",
+ "bias": "'An extraordinary two-day rally to end the week left buyers in control of the daily timeframe, but also left behind some incredibly thin structure on both ES and NQ.' 'Absent fresh initiative buying to start the week, some repair of that structure could come into play. That would not necessarily be bearish, particularly given the potential for buyers to step in at more favorable locations.' The higher-timeframe location of NQ/QQQ 'remains particularly interesting': 'The implications of a sustained upside break of its multi-week balance warrant considerable respect.' Monday's plan is about 'the structure left behind on Friday, the potential for P-shaped profile breakdowns, and the conditions under which I would favor buying a constructive dip versus trading continued strength'. 'As always, there is a meaningful difference between identifying the potential for a move lower and identifying a market in which we should be short-biased.'",
+ "wildcard": "Fresh initiative buying, or repair of Friday's thin structure? Both Friday profiles are P-shaped. ES: absent initiative buyers who break Friday's high 7384 and sustain trade above 7388-7396, 'some structure repair can come into play'; it 'could theoretically target' Friday's open (7266, within the daily 7262-7270) and low (7242). Persistent weakness below 7346-7350 brings the P-breakdown into play (first target 7314). Working against it: a test of the single prints can get a response from buyers (trapped shorts covering and/or initiative buying), and any bid must in the end reclaim 7346-7350 to put the weekly trading higher scenario back in play. NQ: as long as 27953-27969 holds (inclusive of a LBAF), 28096-28136 remains in play; continuation above 28096-28136 and 28200-28233 'is a long with meaningful upside targets'. If that plays out overnight, Monday's cash session is a true gap up: 'As long as we don't see sustained trade below 28096-28136 during cash, I'll maintain a long bias.' If 27953-27969 is lost and offered → structure repair back within Friday's range: 27884-27896, then 27793-27838 (repair back to the top of NQ's multi-week balance 'would not be inherently bearish'). Only when 27669-27689 is offered does a move to Friday's low, captured by 27479-27520, 'look imminent'.",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Thu and Fri: 'An extraordinary two-day rally to end the week left buyers in control of the daily timeframe, but also left behind some incredibly thin structure'. Friday's profile is P-shaped. Aside from the consolidation between 7346-7350 and Friday's high (7384), much of the rest of Friday's range is single prints 'from one period or another'. The largest set of single prints is from the 10:30-11 period (C-period); 7314, Friday's IB high, would be a fill of it. Friday's VPOC is 7369. Friday's open is 7266, within the daily 7262-7270, which also captures Thursday's spike. Friday's low is 7242.",
+   "pivot": "7346-7350: the bottom of Friday's consolidation, which runs up to Friday's high 7384. He names no starting level for ES in this letter ('pure reiteration of the weekly plan'); his B+/A- long (hold / LBAF, at least 7348.5) and his B/B+ short (persistent weakness below it, the P-breakdown) both turn on this level. Any bid from lower must in the end reclaim 7346-7350.",
+   "higher": "'Trading Higher: No additions needed.' (the weekly plan stands). In this letter: 7346-7350 holds or a LBAF of it (at least 7348.5) → right back to 7369 (Friday's VPOC) → 7384 (Friday's high). Initiative buyers must break Friday's high and sustain trade above 7388-7396; absent that, structure repair can come into play. Monitor for a LAAF of Friday's high (short, B/B-). A true gap up that holds 7388-7396 / Friday's high from above is a long (B/B-). From the weekly plan file for 12/20, not in this letter: a firm base above 7388-7396 → 7412-7420 → the poor high 7436-7438.",
+   "lower": "A LBAF of 7346-7350 (at least 7348.5) → right back to 7369 and 7384. Persistent weakness below 7346-7350 → the P-breakdown comes into play → 7314 (first target; a fill of the largest set of single prints). 'The ease with which these single prints fill (or don't) can offer a nuanced clue about the relative strength of buyers and sellers.' Some minor demand sits between 7314 and 7293-7300; any bid must in the end reclaim 7346-7350 to put the weekly trading higher scenario back in play. Persistent weakness below 7293-7300 → a backtest of Friday's open 7266 and Thursday's spike, both captured by 7262-7270 → below there, Friday's low 7242 is 'the last major target for the P-breakdown trade, so monitor for continuation from there'.",
+   "levels": [
+    {
+     "p": [
+      7436,
+      7438
+     ],
+     "label": "weekly · poor high · from the weekly plan, not named in this letter · expected with a firm base above 7388-7396",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7412,
+      7420
+     ],
+     "label": "weekly · from the weekly plan, not named in this letter",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7388,
+      7396
+     ],
+     "label": "weekly* · buyers must break Fri high and sustain trade above it · true gap up that holds it from above = long B/B-",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7384
+     ],
+     "label": "Fri high · LAAF short B/B-",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7369
+     ],
+     "label": "Fri VPOC",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7346,
+      7350
+     ],
+     "label": "weekly* · Monitor for LBAF (weekly list) · bottom of Fri's consolidation · hold / LBAF long B+/A- (at least 7348.5) · weakness below short B/B+",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      7314
+     ],
+     "label": "daily · new · Fri IB high · a fill of the largest set of single prints (C-period) · first target of the P-breakdown",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7293,
+      7300
+     ],
+     "label": "weekly* · some minor demand between 7314 and here · hold / LBAF long B/B+",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7262,
+      7270
+     ],
+     "label": "daily · captures Fri open 7266 and Thu's spike · target of persistent weakness below 7293-7300",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7266
+     ],
+     "label": "Fri open",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7242
+     ],
+     "label": "Fri low · last major target of the P-breakdown",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7160,
+      7165
+     ],
+     "label": "daily · in the list only, not in the commentary",
+     "kind": "down"
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Fri: Friday's APBL (afternoon pullback low) held at the daily 27953-27969, so he keeps that level. 'As with ES, much of the rest of Friday's range to the downside consists of single prints, and the profile is generally P-shaped.' 27669-27689 captures Thursday's spike base and Friday's C-period low. Friday's low is captured by 27479-27520. NQ/QQQ sit at the upper edge of a multi-week balance (the weekly plan); repair of Friday's single prints back to the top of that balance (27793-27838) 'would not be inherently bearish'.",
+   "pivot": "27953-27969: 'I'll start my analysis from 27953-27969.' It is the daily level kept from Friday (Friday's APBL held there; 'Monitor for LBAF'). 'The risk of a move back to Friday's open and low is still there for NQ if 953-969 is offered, though the path may be somewhat less clean than for ES.'",
+   "higher": "27953-27969 holds (inclusive of a LBAF) → 28096-28136 'remains in play'. Monitor for a LAAF of 28096-28136 → it 'could potentially resolve back to' 27953-27969. Continuation above 28096-28136 and 28200-28233 'is a long with meaningful upside targets'. If this plays out overnight: 'we'll approach Monday's cash session as the true gap up it would be'; as long as there is no sustained trade below 28096-28136 during cash, he keeps a long bias.",
+   "lower": "27953-27969 lost and offered → some structure repair back within Friday's range. Bulls control the shorter timeframes, so 'expectations for downside should be managed'; any bid from lower must in the end reclaim 27953-27969. → 27884-27896 ('a reasonable probability of interrupting a breakdown trade', monitor for a LBAF there) → 27793-27838 (structural significance; a hold or LBAF of it 'has rotational potential back to' 27953-27969). 'It isn't until 27669-27689 is offered that a move to Friday's low, captured by 27479-27520, would look imminent.'",
+   "levels": [
+    {
+     "p": [
+      28200,
+      28233
+     ],
+     "label": "weekly* · continuation above it and 28096-28136 = 'a long with meaningful upside targets'",
+     "kind": "up"
+    },
+    {
+     "p": [
+      28096,
+      28136
+     ],
+     "label": "weekly* · Monitor for LAAF (weekly list) · in play while 27953-27969 holds · LAAF short B- · true gap up that holds it from above = long B/B+",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27953,
+      27969
+     ],
+     "label": "daily · kept from Fri · Monitor for LBAF · Fri APBL held here · analysis starts here · hold / LBAF long B+/A- · weakness below short B-",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      27884,
+      27896
+     ],
+     "label": "daily · new · Monitor for LBAF · intermediate level · can interrupt a breakdown",
+     "kind": "down"
+    },
+    {
+     "p": [
+      27793,
+      27838
+     ],
+     "label": "weekly* · structural significance · top of the multi-week balance · hold / LBAF long B/B+",
+     "kind": "down"
+    },
+    {
+     "p": [
+      27669,
+      27689
+     ],
+     "label": "daily · new · Thu spike base and Fri C-period low · once offered, a move to Fri low 'would look imminent'",
+     "kind": "down"
+    },
+    {
+     "p": [
+      27479,
+      27520
+     ],
+     "label": "weekly* · Monitor for LBAF (weekly list) · captures Fri low",
+     "kind": "down"
+    },
+    {
+     "p": [
+      27050,
+      27069
+     ],
+     "label": "daily · in the list only, not in the commentary",
+     "kind": "down"
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "Hold / LBAF of 7346-7350",
+   "dir": "long",
+   "tag": "B+/A- · 'A LBAF is preferred' · the LBAF must get back to at least 7348.5",
+   "gate": "hold of the weekly level 7346-7350, or a look below and fail of it (preferred; back above at least 7348.5). It is the bottom of Friday's consolidation",
+   "tgt": "7369 (Friday's VPOC) → 7384 (Friday's high)",
+   "stop": "persistent weakness below the level: the P-breakdown comes into play → 7314 (Friday's IB high), the first target of the breakdown",
+   "quote": "Long a hold/LBAF of 7346-7350. A LBAF is preferred. B+/A-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7346,
+     7350
+    ],
+    "tgt": [
+     7369,
+     7384
+    ],
+    "invalid": [
+     7314
+    ],
+    "stop": [
+     7340.5
+    ],
+    "be": [
+     7359.5
+    ]
+   },
+   "risk": {
+    "entry": "7350",
+    "stop": "7340.5",
+    "stop_pts": "9.5",
+    "be": "7359.5",
+    "his": "7314",
+    "his_pts": "36",
+    "mic": "MES",
+    "ours": [
+     "10.5",
+     "21.1"
+    ],
+    "his_n": [
+     "2.8",
+     "5.6"
+    ],
+    "tgts": [
+     {
+      "p": "7369",
+      "ours": "2.0",
+      "his": "0.5"
+     },
+     {
+      "p": "7384",
+      "ours": "3.6",
+      "his": "0.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "Hold / LBAF of 7293-7300",
+   "dir": "long",
+   "tag": "B/B+ · some minor demand sits between 7314 and the level · any bid must in the end reclaim 7346-7350",
+   "gate": "hold of the weekly level 7293-7300, or a look below and fail of it",
+   "tgt": "7314 → 7346-7350",
+   "stop": "persistent weakness below the level → 7262-7270 (a backtest of Friday's open 7266 and Thursday's spike); below there, Friday's low 7242 is the last major target of the P-breakdown",
+   "quote": "Long a hold/LBAF of 7293-7300 B/B+",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7293,
+     7300
+    ],
+    "tgt": [
+     7314,
+     [
+      7346,
+      7350
+     ]
+    ],
+    "invalid": [
+     7262
+    ],
+    "stop": [
+     7290.5
+    ],
+    "be": [
+     7309.5
+    ]
+   },
+   "risk": {
+    "entry": "7300",
+    "stop": "7290.5",
+    "stop_pts": "9.5",
+    "be": "7309.5",
+    "his": "7262",
+    "his_pts": "38",
+    "mic": "MES",
+    "ours": [
+     "10.5",
+     "21.1"
+    ],
+    "his_n": [
+     "2.6",
+     "5.3"
+    ],
+    "tgts": [
+     {
+      "p": "7314",
+      "ours": "1.5",
+      "his": "0.4"
+     },
+     {
+      "p": "7346-7350",
+      "ours": "4.8",
+      "his": "1.2"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es3",
+   "instrument": "ES",
+   "name": "LAAF of Friday's high 7384",
+   "dir": "short",
+   "tag": "B/B- · the weekly 7388-7396 is just above the high · Friday's profile is P-shaped",
+   "gate": "look above and fail of Friday's high 7384; the weekly level 7388-7396 is just above it (no initiative buyers who break the high and sustain trade above that level)",
+   "tgt": "7369 (Friday's VPOC) → 7346-7350",
+   "stop": "initiative buyers break Friday's high and sustain trade above 7396, the top of the weekly 7388-7396 → the weekly trading higher scenario",
+   "quote": "Short a LAAF of Friday’s high B/B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7384,
+     7396
+    ],
+    "tgt": [
+     7369,
+     [
+      7346,
+      7350
+     ]
+    ],
+    "invalid": [
+     7396
+    ],
+    "stop": [
+     7393.5
+    ],
+    "be": [
+     7374.5
+    ]
+   },
+   "risk": {
+    "entry": "7384",
+    "stop": "7393.5",
+    "stop_pts": "9.5",
+    "be": "7374.5",
+    "his": "7396",
+    "his_pts": "12",
+    "mic": "MES",
+    "ours": [
+     "10.5",
+     "21.1"
+    ],
+    "his_n": [
+     "8.3",
+     "16.7"
+    ],
+    "tgts": [
+     {
+      "p": "7369",
+      "ours": "1.6",
+      "his": "1.2"
+     },
+     {
+      "p": "7346-7350",
+      "ours": "3.6",
+      "his": "2.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es4",
+   "instrument": "ES",
+   "name": "Persistent weakness below 7346-7350",
+   "dir": "short",
+   "tag": "B/B+ · 'targeting 7314 initially' · the P-breakdown of Friday's profile",
+   "gate": "persistent weakness below the weekly level 7346-7350: the P-breakdown of Friday's profile comes into play",
+   "tgt": "7314 → 7293-7300",
+   "stop": "a look below and fail: responsive buyers in the single prints reclaim the level → 7369 (Friday's VPOC) and 7384 (Friday's high)",
+   "quote": "Short persistent weakness below 7346-7350, targeting 7314 initially. B/B+",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7346,
+     7350
+    ],
+    "tgt": [
+     7314,
+     [
+      7293,
+      7300
+     ]
+    ],
+    "invalid": [
+     7369
+    ],
+    "stop": [
+     7355.5
+    ],
+    "be": [
+     7336.5
+    ]
+   },
+   "risk": {
+    "entry": "7346",
+    "stop": "7355.5",
+    "stop_pts": "9.5",
+    "be": "7336.5",
+    "his": "7369",
+    "his_pts": "23",
+    "mic": "MES",
+    "ours": [
+     "10.5",
+     "21.1"
+    ],
+    "his_n": [
+     "4.3",
+     "8.7"
+    ],
+    "tgts": [
+     {
+      "p": "7314",
+      "ours": "3.4",
+      "his": "1.4"
+     },
+     {
+      "p": "7293-7300",
+      "ours": "4.8",
+      "his": "2.0"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es5",
+   "instrument": "ES",
+   "name": "True gap up that holds 7388-7396 / Friday's high 7384 from above",
+   "dir": "long",
+   "tag": "B/B- · only on a true gap up · targets are from the weekly plan",
+   "gate": "a true gap up that holds the weekly level 7388-7396 and Friday's high 7384 from above",
+   "tgt": "7412-7420 → 7436-7438",
+   "stop": "the gap does not stay above the level: sustained trade back below 7384 (Friday's high) → back within Friday's consolidation (see es3, the LAAF of Friday's high)",
+   "quote": "Long a true gap up which holds 7388-7396/Friday’s high from above B/B-",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7384,
+     7396
+    ],
+    "tgt": [
+     [
+      7412,
+      7420
+     ],
+     [
+      7436,
+      7438
+     ]
+    ],
+    "invalid": [
+     7384
+    ],
+    "stop": [
+     7386.5
+    ],
+    "be": [
+     7405.5
+    ]
+   },
+   "risk": {
+    "entry": "7396",
+    "stop": "7386.5",
+    "stop_pts": "9.5",
+    "be": "7405.5",
+    "his": "7384",
+    "his_pts": "12",
+    "mic": "MES",
+    "ours": [
+     "10.5",
+     "21.1"
+    ],
+    "his_n": [
+     "8.3",
+     "16.7"
+    ],
+    "tgts": [
+     {
+      "p": "7412-7420",
+      "ours": "1.7",
+      "his": "1.3"
+     },
+     {
+      "p": "7436-7438",
+      "ours": "4.2",
+      "his": "3.3"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "Hold / LBAF of 27953-27969",
+   "dir": "long",
+   "tag": "B+/A- · 'A LBAF is preferred' · Friday's APBL held here",
+   "gate": "hold of the daily level 27953-27969, or a look below and fail of it (preferred). Friday's afternoon pullback low held here",
+   "tgt": "28096-28136 → 28200-28233",
+   "stop": "the level is lost and offered: structure repair back within Friday's range → 27884-27896 (it can interrupt the breakdown) → 27793-27838",
+   "quote": "Long a hold/LBAF of 27953-27969. A LBAF is preferred. B+/A-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27953,
+     27969
+    ],
+    "tgt": [
+     [
+      28096,
+      28136
+     ],
+     [
+      28200,
+      28233
+     ]
+    ],
+    "invalid": [
+     27884
+    ],
+    "stop": [
+     27923.5
+    ],
+    "be": [
+     28014.5
+    ]
+   },
+   "risk": {
+    "entry": "27969",
+    "stop": "27923.5",
+    "stop_pts": "45.5",
+    "be": "28014.5",
+    "his": "27884",
+    "his_pts": "85",
+    "mic": "MNQ",
+    "ours": [
+     "5.5",
+     "11.0"
+    ],
+    "his_n": [
+     "2.9",
+     "5.9"
+    ],
+    "tgts": [
+     {
+      "p": "28096-28136",
+      "ours": "2.8",
+      "his": "1.5"
+     },
+     {
+      "p": "28200-28233",
+      "ours": "5.1",
+      "his": "2.7"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "Hold / LBAF of 27793-27838",
+   "dir": "long",
+   "tag": "B/B+ · repair of Friday's single prints back to the top of the multi-week balance 'would not be inherently bearish'",
+   "gate": "hold of the weekly level 27793-27838, or a look below and fail of it (keep in mind its structural significance)",
+   "tgt": "27953-27969",
+   "stop": "the level fails → 27669-27689 (Thursday's spike base and Friday's C-period low); once that is offered, a move to Friday's low, captured by 27479-27520, 'would look imminent'",
+   "quote": "Long a hold/LBAF of 27793-27838 B/B+",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27793,
+     27838
+    ],
+    "tgt": [
+     [
+      27953,
+      27969
+     ]
+    ],
+    "invalid": [
+     27669
+    ],
+    "stop": [
+     27792.5
+    ],
+    "be": [
+     27883.5
+    ]
+   },
+   "risk": {
+    "entry": "27838",
+    "stop": "27792.5",
+    "stop_pts": "45.5",
+    "be": "27883.5",
+    "his": "27669",
+    "his_pts": "169",
+    "mic": "MNQ",
+    "ours": [
+     "5.5",
+     "11.0"
+    ],
+    "his_n": [
+     "1.5",
+     "3.0"
+    ],
+    "tgts": [
+     {
+      "p": "27953-27969",
+      "ours": "2.5",
+      "his": "0.7"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq3",
+   "instrument": "NQ",
+   "name": "LAAF of 28096-28136",
+   "dir": "short",
+   "tag": "B- · it 'could potentially resolve back to' 27953-27969",
+   "gate": "look above and fail of the weekly level 28096-28136",
+   "tgt": "27953-27969",
+   "stop": "continuation above 28233, the top of the weekly 28200-28233, and above the level: 'a long with meaningful upside targets'",
+   "quote": "Short a LAAF of 28096-28136 B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     28096,
+     28136
+    ],
+    "tgt": [
+     [
+      27953,
+      27969
+     ]
+    ],
+    "invalid": [
+     28233
+    ],
+    "stop": [
+     28141.5
+    ],
+    "be": [
+     28050.5
+    ]
+   },
+   "risk": {
+    "entry": "28096",
+    "stop": "28141.5",
+    "stop_pts": "45.5",
+    "be": "28050.5",
+    "his": "28233",
+    "his_pts": "137",
+    "mic": "MNQ",
+    "ours": [
+     "5.5",
+     "11.0"
+    ],
+    "his_n": [
+     "1.8",
+     "3.6"
+    ],
+    "tgts": [
+     {
+      "p": "27953-27969",
+      "ours": "2.8",
+      "his": "0.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq4",
+   "instrument": "NQ",
+   "name": "Persistent weakness below 27953-27969",
+   "dir": "short",
+   "tag": "B- · mindful of an interruption of the breakdown at 27884-27896 or otherwise · 'expectations for downside should be managed'",
+   "gate": "persistent weakness below the daily level 27953-27969 (the level is lost and offered); be mindful that the breakdown can be interrupted at the daily level 27884-27896 or otherwise",
+   "tgt": "27884-27896 → 27793-27838",
+   "stop": "a bid from lower reclaims the level (bulls control the shorter timeframes) → the trading higher scenario is back in play: 28096-28136",
+   "quote": "Short persistent weakness below 27953-27969. Mindful of a potential interruption of the breakdown trade at 27884-27896 or otherwise. B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27953,
+     27969
+    ],
+    "tgt": [
+     [
+      27884,
+      27896
+     ],
+     [
+      27793,
+      27838
+     ]
+    ],
+    "invalid": [
+     28096
+    ],
+    "stop": [
+     27998.5
+    ],
+    "be": [
+     27907.5
+    ]
+   },
+   "risk": {
+    "entry": "27953",
+    "stop": "27998.5",
+    "stop_pts": "45.5",
+    "be": "27907.5",
+    "his": "28096",
+    "his_pts": "143",
+    "mic": "MNQ",
+    "ours": [
+     "5.5",
+     "11.0"
+    ],
+    "his_n": [
+     "1.7",
+     "3.5"
+    ],
+    "tgts": [
+     {
+      "p": "27884-27896",
+      "ours": "1.3",
+      "his": "0.4"
+     },
+     {
+      "p": "27793-27838",
+      "ours": "2.5",
+      "his": "0.8"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq5",
+   "instrument": "NQ",
+   "name": "True gap up that holds 28096-28136 from above",
+   "dir": "long",
+   "tag": "B/B+ · only on a true gap up (the move above the level plays out overnight) · long bias as long as there is no sustained trade below the level during cash",
+   "gate": "a true gap up that holds the weekly level 28096-28136 from above during the cash session",
+   "tgt": "28200-28233",
+   "stop": "sustained trade below 28096, the bottom of the level, during the cash session: the long bias is off → the level has failed and price can resolve back to 27953-27969",
+   "quote": "Long a true gap up which holds 28096-28136 from above. B/B+",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     28096,
+     28136
+    ],
+    "tgt": [
+     [
+      28200,
+      28233
+     ]
+    ],
+    "invalid": [
+     28096
+    ],
+    "stop": [
+     28090.5
+    ],
+    "be": [
+     28181.5
+    ]
+   },
+   "risk": {
+    "entry": "28136",
+    "stop": "28090.5",
+    "stop_pts": "45.5",
+    "be": "28181.5",
+    "his": "28096",
+    "his_pts": "40",
+    "mic": "MNQ",
+    "ours": [
+     "5.5",
+     "11.0"
+    ],
+    "his_n": [
+     "6.2",
+     "12.5"
+    ],
+    "tgts": [
+     {
+      "p": "28200-28233",
+      "ours": "1.4",
+      "his": "1.6"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 6.36,
+  "NQ": 30.3
+ },
+ "stop_floor": {
+  "ES": 9.5,
+  "NQ": 45.5
+ }
+}
