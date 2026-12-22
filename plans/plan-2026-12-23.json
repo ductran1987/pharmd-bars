@@ -1,0 +1,345 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-23",
+ "status": "draft",
+ "interim": true,
+ "notes": "INTERIM MINI PLAN, not the full daily letter. PharmD did not send Wednesday's letter on Tuesday afternoon: 'Mini Plan for 12/23 since I'll be out with the family until pretty late. I'll try to do an update if warranted if it isn't too late. Most of this is reiteration from the weekly and daily plans' (Substack chat mail 'New thread from PharmD_KS', Tue 12/22, 10:25 AM PT). Duc asked for this file on 12/22 as 'a plan in the meantime'. The key \"interim\": true marks this file as a stand-in: the full daily letter for 12/23, if it comes, replaces it. The plan text is a picture in that mail (a screenshot of his Discord post, time 11:16 AM on the picture); it was read from the picture, so the quotes have straight apostrophes. All prices are on the March (H) contracts, ESH2027 / NQH2027 (as in the weekly file for 12/20 and Tuesday's plan; the mini plan names no contract). 'Today' in the mini plan is Tuesday 12/22 and 'yesterday' is Monday 12/21: he wrote it during Tuesday's cash session ('today's current low'). He writes prices in short form: NQ 577.75 = 27577.75, 519.25 = 27519.25, 793-838 = 27793-27838; ES 46-50 = 7346-7350, 44.25 = 7344.25. The repo's 5-minute H bars agree: Tuesday's RTH low is 27577.75 (NQ) and 7344.25 (ES), Friday's NQ RTH low is 27519.25. Both lows were still Tuesday's RTH lows at the close. He gives no price for Tuesday's highs: NQ RTH high 27861.5 and ES RTH high 7389.75 are from the repo bars (the ES high was made in the last 5 minutes of the cash session; it was 7389.25 when he wrote; both are inside 7388-7396, 'inclusive of today's high'). Monday's NQ RTH low 27972.5 and RTH high 28332.5 are from Tuesday's letter; Monday's ES RTH high 7434.5 is from the repo bars (as in Tuesday's plan file). Friday's ES RTH low is 7242 as he writes it in the weekly letter. The mini plan has no grades, no TRADES section and no level list. The three trades are the setups that he states in the text ('can be a long', 'can be a short', 'LBAF today's low can come back to'). Commentary only, so not trades here (same rule as in the other plan files): ES 'Break and sustain lower and we follow the levels to the downside', ES 'Above 7388-7396 likely heads for Monday's high', NQ 'a downside break and go of the 3-day range', NQ 'Bull must firmly reclaim yesterday's low and 28096-28136' with the retest of Monday's high. es1: the level is one price, Tuesday's low 7344.25. The weekly 7346-7350 is just above the low: it is the level that 'has held', not the entry level. One target only (7388-7396). He names no price for 'the levels to the downside' except Friday's low: 7293-7300 (the invalidation 7293) is the next weekly level below, from the weekly plan file ('If 7346-7350 is lost and subsequently offered, then 7293-7300 becomes an important hold'). nq1 is marked unsure: he writes the long as the LBAF at Friday's low that 'would also need to produce a LBAF of today's low'; a LBAF of Tuesday's low alone is not written as its own trade. The zone runs from Friday's RTH low 27519.25 up to Tuesday's low 27577.75, the two prices he names. He names no price below Friday's low: the invalidation 27479 is the bottom of the weekly level 27479-27520 (weekly plan file; Friday's low is at its top). nq2: the zone runs from the bottom of the weekly 27793-27838 up to Tuesday's RTH high 27861.5 (he names both). The gap fill reversal at Monday's low 27972.5 is the farthest look above that he includes; it is not a second trade. He names one target (Friday's low); Tuesday's low 27577.75 is the price in between that he names ('Below today's current low with continuation we see whats up at Friday's low'). Tuesday's daily levels are not carried into this file (ES 7314, 7262-7270; NQ 27953-27969, 27884-27896, 27669-27689, 27050-27069). The weekly and star (*) labels of the levels are from the weekly plan file for 12/20. It is Christmas week (the weekly file calls it holiday-shortened). The mini plan names no event for Wednesday. He may post an update.",
+ "bias": "A mini plan: 'Doing a mini version of the plan for Wednesday as I'll be out with the family until pretty late tonight. Fortunately, between the weekly plan and daily plans I feel like we're exceptionally well-prepared'. NQ is the weaker one: 'we have a bearish RTH gap between yesterday and today with bearish build on the weekly profile', but 'I still hold Friday's RTH low 519.25 as bottom of a prospective multi-day balance. Bigger picture resolution comes from a break of that balance either direction (reiteration from plans).' 'Respect the bear gap above.' 'ES is far less clearly bearish build intraweek and thus far the 46-50 level has held'; 'No bearish RTH gap overhead.'",
+ "wildcard": "NQ: the bearish RTH gap (Tuesday's RTH high 27861.5 to Monday's RTH low 27972.5) against the bottom of the prospective multi-day balance (Friday's RTH low 27519.25). Below Tuesday's low 27577.75 with continuation → 'we see whats up at Friday's low', then 'monitor for a downside break and go of the 3-day range vs a LBAF'; a LBAF must also be a LBAF of Tuesday's low → long back to 27793-27838 and Tuesday's high. A LAAF of Tuesday's high and 27793-27838 (a gap fill reversal at Monday's low 27972.5 included) → short down to Friday's low. 'Bull must firmly reclaim yesterday's low and 28096-28136 and if so then today's sellers have been trapped' → 'A retest of Monday's high can come into play along with a potential upside break'. ES: 7346-7350 'has held' thus far (Tuesday's low 7344.25). 'Break and sustain lower and we follow the levels to the downside with reasonable expectation of Friday's low' (7242). A LBAF of Tuesday's low → back to 7388-7396; above 7388-7396 → Monday's high and the poor high 7438, 'mindful of 7412-7420 in between'. This is a mini plan: 'I'll try to do an update if warranted if it isn't too late.'",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Tue (he wrote during the cash session): 'ES is far less clearly bearish build intraweek and thus far the 46-50 level has held (today's current low 44.25)': the weekly 7346-7350 and Tuesday's low 7344.25. 'No bearish RTH gap overhead.' At the RTH close 7344.25 was still the low. Tuesday's RTH high is 7389.75 (repo bars), inside 7388-7396 and above Monday's RTH low 7383.",
+   "pivot": "7346-7350 with Tuesday's low 7344.25 just below it: 'thus far the 46-50 level has held (today's current low 44.25)'. A LBAF of the low turns the day back up to 7388-7396; 'Break and sustain lower' turns it down toward Friday's low.",
+   "higher": "A LBAF of Tuesday's low 7344.25 'can come back to 7388-7396 inclusive of today's high' (7389.75) (long, no grade). 'No bearish RTH gap overhead.' Above 7388-7396 → 'likely heads for Monday's high' (7434.5) and 'the pesky poor high at 7438', 'mindful of 7412-7420 in between'.",
+   "lower": "'Break and sustain lower' (below 7346-7350 and Tuesday's low 7344.25) → 'we follow the levels to the downside with reasonable expectation of Friday's low' (7242). He names no level in between in the mini plan; the next weekly level below is 7293-7300 (weekly plan).",
+   "levels": [
+    {
+     "p": [
+      7438
+     ],
+     "label": "poor high · 'the pesky poor high at 7438' (the weekly level 7436-7438) · above 7388-7396 price 'likely heads for' it",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7434.5
+     ],
+     "label": "Mon RTH high (repo bars; he gives no price) · above 7388-7396 price 'likely heads for Monday's high'",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7412,
+      7420
+     ],
+     "label": "weekly · 'mindful of 7412-7420 in between'",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7388,
+      7396
+     ],
+     "label": "weekly* · target of a LBAF of Tue low, 'inclusive of today's high' · above it → Mon high and the poor high",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7389.75
+     ],
+     "label": "Tue RTH high (repo bars; he gives no price) · inside 7388-7396",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7346,
+      7350
+     ],
+     "label": "weekly* · Monitor for LBAF (weekly list) · 'thus far the 46-50 level has held'",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      7344.25
+     ],
+     "label": "Tue low ('today's current low 44.25'; still the RTH low at the close) · LBAF long (no grade) · break and sustain lower → Fri low",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7293,
+      7300
+     ],
+     "label": "weekly* · from the weekly plan, not named in the mini plan · the next of 'the levels to the downside'",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7242
+     ],
+     "label": "Fri RTH low · 'reasonable expectation of Friday's low' if price breaks and sustains lower",
+     "kind": "ref"
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Tue (he wrote during the cash session): 'As of now NQ hasn't quite made it to Friday's low. Current low 577.75' (27577.75; Friday's RTH low is 27519.25). 'we have a bearish RTH gap between yesterday and today with bearish build on the weekly profile': Tuesday's RTH high 27861.5 (repo bars) is below Monday's RTH low 27972.5. At the RTH close 27577.75 was still the low: NQ did not reach Friday's low.",
+   "pivot": "The prospective multi-day balance and the bear gap in it: 'I still hold Friday's RTH low 519.25 as bottom of a prospective multi-day balance. Bigger picture resolution comes from a break of that balance either direction (reiteration from plans).' Tuesday's range (27577.75 to 27861.5) is below the bearish RTH gap (27861.5 to Monday's low 27972.5): 'Respect the bear gap above.' The weekly 27793-27838 is the level just below Tuesday's high.",
+   "higher": "'Respect the bear gap above.' A LAAF of Tuesday's high 27861.5 and 27793-27838, 'inclusive of a gap fill reversal at yesterday's low' (27972.5), 'can be a short down to Friday's low' (short, no grade). 'Bull must firmly reclaim yesterday's low and 28096-28136 and if so then today's sellers have been trapped.' → 'A retest of Monday's high can come into play along with a potential upside break' (28332.5).",
+   "lower": "'Below today's current low with continuation' (27577.75) → 'we see whats up at Friday's low' (27519.25) → 'monitor for a downside break and go of the 3-day range vs a LBAF'. 'Any LBAF would also need to produce a LBAF of today's low. That can be a long back to 793-838 and today's high' (27793-27838 → 27861.5; long, no grade). A downside break of the balance is the bigger picture resolution lower; he names no level below Friday's low in the mini plan.",
+   "levels": [
+    {
+     "p": [
+      28332.5
+     ],
+     "label": "Mon RTH high · 'A retest of Monday's high can come into play along with a potential upside break' if bulls reclaim Mon low and 28096-28136",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      28096,
+      28136
+     ],
+     "label": "weekly* · 'Bull must firmly reclaim yesterday's low and 28096-28136' → 'today's sellers have been trapped'",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27972.5
+     ],
+     "label": "Mon RTH low · top of the bearish RTH gap · 'a gap fill reversal at yesterday's low' is part of the LAAF short",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27861.5
+     ],
+     "label": "Tue RTH high (repo bars; he gives no price) · bottom of the bearish RTH gap · LAAF short (no grade)",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27793,
+      27838
+     ],
+     "label": "weekly* · LAAF of it and Tue high = short · target of the LBAF long",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      27577.75
+     ],
+     "label": "Tue low ('Current low 577.75'; still the RTH low at the close) · any LBAF must also be a LBAF of this low",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27519.25
+     ],
+     "label": "Fri RTH low · 'bottom of a prospective multi-day balance' · target of the LAAF short · LBAF long (no grade) vs a downside break and go",
+     "kind": "ref"
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "LBAF of Tuesday's low 7344.25",
+   "dir": "long",
+   "tag": "no grade · mini plan · the weekly 7346-7350 'has held' thus far · 'No bearish RTH gap overhead'",
+   "gate": "look below and fail of Tuesday's RTH low 7344.25; the weekly level just above the low 'has held' thus far",
+   "tgt": "7388-7396 (inclusive of Tuesday's high 7389.75)",
+   "stop": "break and sustain lower: 'we follow the levels to the downside with reasonable expectation of Friday's low' → 7293-7300 (the next weekly level below, from the weekly plan) → 7242 (Friday's RTH low)",
+   "quote": "LBAF today's low can come back to 7388-7396 inclusive of today's high.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7344.25
+    ],
+    "tgt": [
+     [
+      7388,
+      7396
+     ]
+    ],
+    "invalid": [
+     7293
+    ],
+    "stop": [
+     7338.0
+    ],
+    "be": [
+     7350.5
+    ]
+   },
+   "risk": {
+    "entry": "7344.25",
+    "stop": "7338",
+    "stop_pts": "6.25",
+    "be": "7350.5",
+    "his": "7293",
+    "his_pts": "51.25",
+    "mic": "MES",
+    "ours": [
+     "16.0",
+     "32.0"
+    ],
+    "his_n": [
+     "2.0",
+     "3.9"
+    ],
+    "tgts": [
+     {
+      "p": "7388-7396",
+      "ours": "7.0",
+      "his": "0.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "LBAF of Friday's RTH low 27519.25 that also reclaims Tuesday's low 27577.75",
+   "dir": "long",
+   "tag": "no grade · mini plan · 'Any LBAF would also need to produce a LBAF of today's low' · the other outcome is 'a downside break and go of the 3-day range'",
+   "gate": "look below and fail of Friday's RTH low 27519.25, the bottom of the prospective multi-day balance, that also produces a look below and fail of Tuesday's low 27577.75 (price must get back above Tuesday's low)",
+   "tgt": "27793-27838 → 27861.5 (Tuesday's high)",
+   "stop": "a downside break and go of the 3-day range: sustained trade below 27479, the bottom of the weekly level that captures Friday's low (from the weekly plan) → 27396-27425, the next weekly level below",
+   "quote": "Below today's current low with continuation we see whats up at Friday's low and then monitor for a downside break and go of the 3-day range vs a LBAF. Any LBAF would also need to produce a LBAF of today's low. That can be a long back to 793-838 and today's high",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27519.25,
+     27577.75
+    ],
+    "tgt": [
+     [
+      27793,
+      27838
+     ],
+     27861.5
+    ],
+    "invalid": [
+     27479
+    ],
+    "stop": [
+     27537.0
+    ],
+    "be": [
+     27618.5
+    ]
+   },
+   "risk": {
+    "entry": "27577.8",
+    "stop": "27537",
+    "stop_pts": "40.75",
+    "be": "27618.5",
+    "his": "27479",
+    "his_pts": "98.75",
+    "mic": "MNQ",
+    "ours": [
+     "6.1",
+     "12.3"
+    ],
+    "his_n": [
+     "2.5",
+     "5.1"
+    ],
+    "tgts": [
+     {
+      "p": "27793-27838",
+      "ours": "5.3",
+      "his": "2.2"
+     },
+     {
+      "p": "27861.5",
+      "ours": "7.0",
+      "his": "2.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "LAAF of Tuesday's high 27861.5 and 27793-27838",
+   "dir": "short",
+   "tag": "no grade · mini plan · 'Respect the bear gap above' · a gap fill reversal at Monday's low 27972.5 is included",
+   "gate": "look above and fail of Tuesday's RTH high 27861.5 and the weekly level 27793-27838 (the bearish RTH gap is above the high); a gap fill reversal at Monday's low 27972.5 is included",
+   "tgt": "27577.75 (Tuesday's low) → 27519.25 (Friday's RTH low)",
+   "stop": "bulls firmly reclaim Monday's low and trade above 28136, the top of the weekly 28096-28136: 'today's sellers have been trapped' → a retest of Monday's high 28332.5 'along with a potential upside break'",
+   "quote": "Respect the bear gap above. A LAAF of today's high and 793-838, inclusive of a gap fill reversal at yesterday's low can be a short down to Friday's low.",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27793,
+     27861.5
+    ],
+    "tgt": [
+     27577.75,
+     27519.25
+    ],
+    "invalid": [
+     28136
+    ],
+    "stop": [
+     27833.75
+    ],
+    "be": [
+     27752.25
+    ]
+   },
+   "risk": {
+    "entry": "27793",
+    "stop": "27833.8",
+    "stop_pts": "40.75",
+    "be": "27752.2",
+    "his": "28136",
+    "his_pts": "343",
+    "mic": "MNQ",
+    "ours": [
+     "6.1",
+     "12.3"
+    ],
+    "his_n": [
+     "0.7",
+     "1.5"
+    ],
+    "tgts": [
+     {
+      "p": "27577.8",
+      "ours": "5.3",
+      "his": "0.6"
+     },
+     {
+      "p": "27519.2",
+      "ours": "6.7",
+      "his": "0.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 4.18,
+  "NQ": 27.21
+ },
+ "stop_floor": {
+  "ES": 6.25,
+  "NQ": 40.75
+ }
+}
