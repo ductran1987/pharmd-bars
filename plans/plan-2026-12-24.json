@@ -42,7 +42,7 @@
       7431,
       7438
      ],
-     "label": "daily · Wed spike base · new · the base is 7431 ('an option to just use 31-38 range as a level') · hold = long (no grade) · sellers add risk only below 7431",
+     "label": "daily · Spike base area · new · 'an option to just use 31-38 range as a level' · hold = long (no grade)",
      "kind": "pivot"
     },
     {
@@ -52,6 +52,13 @@
      "label": "Mon RTH high · 'still key' · inside 7431-7438",
      "kind": "ref",
      "strong": true
+    },
+    {
+     "p": [
+      7431
+     ],
+     "label": "Wed spike base · 'Add 7431 as a daily level today's spike base' · sellers 'only really introduce risk' below it",
+     "kind": "ref"
     },
     {
      "p": [
