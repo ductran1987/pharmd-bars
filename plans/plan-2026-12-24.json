@@ -1,0 +1,452 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-24",
+ "status": "draft",
+ "interim": true,
+ "notes": "MINI PLAN, not a full daily letter: 'Daily plan for 12/24 half day as a quick note' (Substack chat mail 'New thread from PharmD_KS', Wed 12/23, 1:24 PM PT). 'Going to do a quickie plan again for the half day. Reminder that I'm off tomorrow'. HALF DAY: Thursday 12/24 (he gives no times). He is off on Thursday, so a premarket update is not likely. The key \"interim\": true marks this file as a mini plan: a full daily letter for 12/24, if one comes, replaces it. The plan text is a picture in that mail (a screenshot of his Discord post, time 2:22 PM on the picture); it was read from the picture, so the quotes have straight apostrophes. All prices are on the March (H) contracts, ESH2027 / NQH2027 (as in the weekly file for 12/20 and the plans for 12/22 and 12/23; the mini plan names no contract). 'Today' in the mini plan is Wednesday 12/23 and 'yesterday' is Tuesday 12/22. Short forms: ES 31-38 = 7431-7438; NQ 953-969 = 27953-27969. '29k ish' has no exact price: 29038-29069 is the weekly level there (weekly plan file: 'persistent strength above 28200-28233 potentially opens the door to 29038-29069'). Prices that he does not give: Wednesday's ES RTH high 7446.25 (the top of the 3-day balance) and NQ RTH high 28165.75 are from the repo's 5-minute H bars; Tuesday's ES RTH low 7344.25 (the bottom) is from his mini plan for 12/23. He rounds two prices: Friday's NQ low 27520 is 27519.25, Wednesday's NQ IB high 28004 is 28004.5 in the bars. The mini plan has no grades, no TRADES section and no level list, and he calls nothing a long or a short. The four trades are the setups that he names with a level (a target while 7431 holds, an upside break, a LAAF, a must-hold), so all four are implied and marked unsure. es1: the level is the range 7431-7438 that he offers ('an option to just use 31-38 range as a level'); it is a hold because the target stands as long as 7431 is not lost. nq1 and nq2 are the two sides of Monday's high 28332.5, the top of the 4-day balance: the upside break and the LAAF that he cautions about. nq1's targets are weekly levels ('see the weekly plan'): 28400-28443, 28583-28608, and 29038-29069 for '29k ish'; 28684-28722, 28847-28869 and 28944-28969 are in between. nq3: 27793-27838 is 'an absolute must-hold', so it is a hold trade; it counts only if it also triggers a reclaim of 27953-27969 and of Wednesday's IB high 28004. He names no target above those two; 28096-28136 is the next level above (also the weekly target of a hold of 27793-27838). Risk lines, not trades (levels only; same rule as in the mini plan file for 12/23, where the 'break and sustain lower' line was no trade): ES below 7431 ('Sellers only really introduce risk (and not a huge ton) below 7431') and below 7412-7420 ('more meaningful risk'); NQ back below 28096-28136 ('first layer of risk potentially implying rejection of today's spike') and back below 27953-27969 ('more meaningful risk'). The weekly letter has shorts at both NQ levels (a LAAF of 28096-28136; below 27953-27969 toward 27793-27838); weekly trades are off while price is inside the daily range 27793 to 28332.5. Balance edges that he names without a trade: ES 7446.25 (top) and 7344.25 (bottom), NQ 27520 (bottom). NQ 28004 ('an area of interest') and 27953-27969 are levels only. Tuesday's other daily levels are not carried into this file (ES 7314, 7262-7270; NQ 27884-27896, 27669-27689, 27050-27069). The weekly and star (*) labels of the levels are from the weekly plan file for 12/20.",
+ "bias": "A mini plan for the half day. ES is 'a 3-day balance with today's RTH high the top and yesterday's low the bottom'; NQ is 'a 4-day balance with Friday's 27520 low the bottom and Monday's 28332.5 high the top'. ES leans up: 'Sellers only really introduce risk (and not a huge ton) below 7431, with more meaningful risk below 7412-7420'; the weekly levels are the upside targets, and 7490-7504 'is a reasonable target'. NQ is at the top of a bigger balance: 'this 28096-28136 to 28200-28233 general range corresponds to the top of its 5-week balance on QQQ'. An upside break has 'potential for 29k ish', but 'caution a LAAF'.",
+ "wildcard": "ES: does 7431 hold? While it holds: 7461-7469 → 7490-7504, 'a reasonable target as long as 7461-7469 doesn't provide a nasty enough reaction to trigger a loss of 7431 bare minimum'. Below 7431 sellers 'introduce risk (and not a huge ton)'; below 7412-7420 the risk is 'more meaningful'. NQ: Monday's high 28332.5 is the top of the 4-day balance. An upside break → 'see the weekly plan but generally potential for 29k ish'. A LAAF of it 'can be a problem especially back below 28200-28233 and 28096-28136'. On the way down: back below 28096-28136 is the 'first layer of risk potentially implying rejection of today's spike' → Wednesday's IB high 28004 ('an area of interest') → 27953-27969 (kept 'for sure') → below there 27793-27838 is 'an absolute must-hold' and 'would need to trigger a reclaim of 953-969 AND today's IB high'. It is a half day and he is off: 'Reminder that I'm off tomorrow'.",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Wed: a spike into the close; its base is 7431 ('today's spike base'). It took out Monday's high 7434.5. Wednesday's RTH high 7446.25 (repo bars; he gives no price) is now the top of 'a 3-day balance', and Tuesday's RTH low 7344.25 is the bottom. 'SPX and SPY are not yet to their lower highs from early December.'",
+   "pivot": "7431-7438, a new daily level: 'Add 7431 as a daily level today's spike base with an option to just use 31-38 range as a level. Monday's 7434.5 high still key.' While it holds, the weekly levels above are the targets. A loss of 7431 is the first risk.",
+   "higher": "7431-7438 holds (long, no grade) → 7461-7469 (watch the reaction there) → 7490-7504, 'a reasonable target as long as 7461-7469 doesn't provide a nasty enough reaction to trigger a loss of 7431 bare minimum'. 7490-7504 corresponds to the early December lower highs on SPX and SPY. 'Otherwise we have weekly levels as upside targets covered in weekly plan.'",
+   "lower": "'Sellers only really introduce risk (and not a huge ton) below 7431' → 7412-7420, 'with more meaningful risk below' it. He names no level between there and Tuesday's low 7344.25, the bottom of the 3-day balance (the weekly plan has 7388-7396 and 7346-7350 there).",
+   "levels": [
+    {
+     "p": [
+      7490,
+      7504
+     ],
+     "label": "weekly* · 'a reasonable target' while 7431 holds · = the early Dec lower highs on SPX and SPY · Monitor for LAAF (weekly list)",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7461,
+      7469
+     ],
+     "label": "weekly* · first target above · 'as long as 7461-7469 doesn't provide a nasty enough reaction' · Monitor for LAAF (weekly list)",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7446.25
+     ],
+     "label": "Wed RTH high (repo bars; he gives no price) · top of the 3-day balance",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7431,
+      7438
+     ],
+     "label": "daily · new · Wed spike base 7431 ('an option to just use 31-38 range as a level') · hold = long (no grade) · sellers add risk only below 7431",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      7434.5
+     ],
+     "label": "Mon RTH high · 'still key' · inside 7431-7438",
+     "kind": "ref",
+     "strong": true
+    },
+    {
+     "p": [
+      7412,
+      7420
+     ],
+     "label": "weekly · 'more meaningful risk below' it",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7344.25
+     ],
+     "label": "Tue RTH low · bottom of the 3-day balance",
+     "kind": "ref"
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Wed: a spike into the close, back above 28096-28136 ('today's spike'); the RTH high is 28165.75 (repo bars; he gives no price). Wednesday's IB high is 28004. NQ is in 'a 4-day balance with Friday's 27520 low the bottom and Monday's 28332.5 high the top'.",
+   "pivot": "28096-28136 to 28200-28233: 'Keep in mind this 28096-28136 to 28200-28233 general range corresponds to the top of its 5-week balance on QQQ.' Above it, Monday's high 28332.5 is the top of the 4-day balance (an upside break or a LAAF). Back below 28096-28136 is the 'first layer of risk'.",
+   "higher": "Upside break of the 4-day balance, Monday's high 28332.5, but 'caution a LAAF' (long, no grade) → 'see the weekly plan but generally potential for 29k ish': 28400-28443 → 28583-28608 → 28684-28722 → 28847-28869 → 28944-28969 → 29038-29069 (weekly levels). A LAAF of 28332.5 (short, no grade) 'can be a problem especially back below 28200-28233 and 28096-28136'.",
+   "lower": "Back below 28096-28136 'is first layer of risk potentially implying rejection of today's spike' (a risk line, not a trade) → Wednesday's IB high 28004 ('Could add today's IB high 28004 as an area of interest') → 27953-27969 ('Would keep 27953-27969 daily level for sure') → 'Back below there is more meaningful risk' → 27793-27838, 'an absolute must-hold' that 'would need to trigger a reclaim of 953-969 AND today's IB high' (long, no grade). The bottom of the 4-day balance is Friday's low 27520.",
+   "levels": [
+    {
+     "p": [
+      29038,
+      29069
+     ],
+     "label": "weekly* · from the weekly plan, for his 'potential for 29k ish' on an upside break of the 4-day balance",
+     "kind": "up"
+    },
+    {
+     "p": [
+      28400,
+      28443
+     ],
+     "label": "weekly* · next level above Mon high · from the weekly plan, not named in the mini plan · Monitor for LAAF (weekly list)",
+     "kind": "up"
+    },
+    {
+     "p": [
+      28332.5
+     ],
+     "label": "Mon RTH high · top of the 4-day balance · upside break long / LAAF short (no grades)",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      28200,
+      28233
+     ],
+     "label": "weekly* · with 28096-28136 the top of the 5-week balance on QQQ · a LAAF of Mon high is a problem 'especially back below' it",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      28096,
+      28136
+     ],
+     "label": "weekly* · back below it = 'first layer of risk potentially implying rejection of today's spike' (a risk line, not a trade) · Monitor for LAAF (weekly list)",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      28004
+     ],
+     "label": "Wed IB high · 'an area of interest' · must be reclaimed after a hold of 27793-27838",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27953,
+      27969
+     ],
+     "label": "daily · kept 'for sure' · 'more meaningful risk' back below it · must be reclaimed after a hold of 27793-27838",
+     "kind": "down"
+    },
+    {
+     "p": [
+      27793,
+      27838
+     ],
+     "label": "weekly* · 'an absolute must-hold' if price is back below 27953-27969 · hold = long (no grade)",
+     "kind": "down",
+     "strong": true
+    },
+    {
+     "p": [
+      27520
+     ],
+     "label": "Fri RTH low (27519.25) · bottom of the 4-day balance",
+     "kind": "ref"
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "Hold of 7431-7438 (Wednesday's spike base)",
+   "dir": "long",
+   "tag": "no grade · mini plan, implied · 'Sellers only really introduce risk (and not a huge ton) below 7431' · Monday's high 7434.5 'still key'",
+   "gate": "the new daily level 7431-7438 holds: Wednesday's spike base 7431 is not lost",
+   "tgt": "7461-7469 → 7490-7504",
+   "stop": "a loss of 7431, the 'bare minimum' → 7412-7420, with 'more meaningful risk' below it",
+   "quote": "Add 7431 as a daily level today's spike base with an option to just use 31-38 range as a level. Monday's 7434.5 high still key. Sellers only really introduce risk (and not a huge ton) below 7431, with more meaningful risk below 7412-7420. … That would correspond to the 7490-7504 level and is a reasonable target as long as 7461-7469 doesn't provide a nasty enough reaction to trigger a loss of 7431 bare minimum.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7431,
+     7438
+    ],
+    "tgt": [
+     [
+      7461,
+      7469
+     ],
+     [
+      7490,
+      7504
+     ]
+    ],
+    "invalid": [
+     7431
+    ],
+    "stop": [
+     7431.75
+    ],
+    "be": [
+     7444.25
+    ]
+   },
+   "risk": {
+    "entry": "7438",
+    "stop": "7431.75",
+    "stop_pts": "6.25",
+    "be": "7444.25",
+    "his": "7431",
+    "his_pts": "7",
+    "mic": "MES",
+    "ours": [
+     "16.0",
+     "32.0"
+    ],
+    "his_n": [
+     "14.3",
+     "28.6"
+    ],
+    "tgts": [
+     {
+      "p": "7461-7469",
+      "ours": "3.7",
+      "his": "3.3"
+     },
+     {
+      "p": "7490-7504",
+      "ours": "8.3",
+      "his": "7.4"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "Upside break of Monday's high 28332.5 (top of the 4-day balance)",
+   "dir": "long",
+   "tag": "no grade · mini plan, implied · 'caution a LAAF' · 'see the weekly plan but generally potential for 29k ish'",
+   "gate": "price breaks above Monday's RTH high 28332.5, the top of the 4-day balance, and the break sustains",
+   "tgt": "28400-28443 → 28583-28608 → 29038-29069 (weekly levels; 'generally potential for 29k ish')",
+   "stop": "a LAAF: price is back below 28200, the bottom of the weekly 28200-28233 → 28096-28136",
+   "quote": "Upside break of the multi-day balance (caution a LAAF) see the weekly plan but generally potential for 29k ish.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     28332.5
+    ],
+    "tgt": [
+     [
+      28400,
+      28443
+     ],
+     [
+      28583,
+      28608
+     ],
+     [
+      29038,
+      29069
+     ]
+    ],
+    "invalid": [
+     28200
+    ],
+    "stop": [
+     28295.5
+    ],
+    "be": [
+     28369.5
+    ]
+   },
+   "risk": {
+    "entry": "28332.5",
+    "stop": "28295.5",
+    "stop_pts": "37",
+    "be": "28369.5",
+    "his": "28200",
+    "his_pts": "132.5",
+    "mic": "MNQ",
+    "ours": [
+     "6.8",
+     "13.5"
+    ],
+    "his_n": [
+     "1.9",
+     "3.8"
+    ],
+    "tgts": [
+     {
+      "p": "28400-28443",
+      "ours": "1.8",
+      "his": "0.5"
+     },
+     {
+      "p": "28583-28608",
+      "ours": "6.8",
+      "his": "1.9"
+     },
+     {
+      "p": "29038-29069",
+      "ours": "19.1",
+      "his": "5.3"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "LAAF of Monday's high 28332.5 (top of the 4-day balance)",
+   "dir": "short",
+   "tag": "no grade · mini plan, implied · 'LAAF can be a problem especially back below 28200-28233 and 28096-28136'",
+   "gate": "look above and fail of Monday's RTH high 28332.5, the top of the 4-day balance",
+   "tgt": "28200-28233 → 28096-28136",
+   "stop": "the upside break sustains → 28400-28443 (weekly), with 'potential for 29k ish'",
+   "quote": "Upside break of the multi-day balance (caution a LAAF) see the weekly plan but generally potential for 29k ish. LAAF can be a problem especially back below 28200-28233 and 28096-28136.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     28332.5
+    ],
+    "tgt": [
+     [
+      28200,
+      28233
+     ],
+     [
+      28096,
+      28136
+     ]
+    ],
+    "invalid": [
+     28400
+    ],
+    "stop": [
+     28369.5
+    ],
+    "be": [
+     28295.5
+    ]
+   },
+   "risk": {
+    "entry": "28332.5",
+    "stop": "28369.5",
+    "stop_pts": "37",
+    "be": "28295.5",
+    "his": "28400",
+    "his_pts": "67.5",
+    "mic": "MNQ",
+    "ours": [
+     "6.8",
+     "13.5"
+    ],
+    "his_n": [
+     "3.7",
+     "7.4"
+    ],
+    "tgts": [
+     {
+      "p": "28200-28233",
+      "ours": "2.7",
+      "his": "1.5"
+     },
+     {
+      "p": "28096-28136",
+      "ours": "5.3",
+      "his": "2.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq3",
+   "instrument": "NQ",
+   "name": "Hold of 27793-27838 that triggers a reclaim of 27953-27969 and 28004",
+   "dir": "long",
+   "tag": "no grade · mini plan, implied · 'an absolute must-hold' · it must trigger a reclaim of 27953-27969 AND Wednesday's IB high 28004",
+   "gate": "the weekly level 27793-27838 holds after price is back below 27953-27969, and the hold triggers a reclaim of that daily level and of Wednesday's IB high 28004",
+   "tgt": "27953-27969 → 28004 (Wednesday's IB high) → 28096-28136",
+   "stop": "the must-hold is lost: sustained trade below 27793 → 27520 (Friday's low, the bottom of the 4-day balance)",
+   "quote": "Back below there is more meaningful risk with 27793-27838 becoming an absolute must-hold and would need to trigger a reclaim of 953-969 AND today's IB high.",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27793,
+     27838
+    ],
+    "tgt": [
+     [
+      27953,
+      27969
+     ],
+     28004,
+     [
+      28096,
+      28136
+     ]
+    ],
+    "invalid": [
+     27793
+    ],
+    "stop": [
+     27801.0
+    ],
+    "be": [
+     27875.0
+    ]
+   },
+   "risk": {
+    "entry": "27838",
+    "stop": "27801",
+    "stop_pts": "37",
+    "be": "27875",
+    "his": "27793",
+    "his_pts": "45",
+    "mic": "MNQ",
+    "ours": [
+     "6.8",
+     "13.5"
+    ],
+    "his_n": [
+     "5.6",
+     "11.1"
+    ],
+    "tgts": [
+     {
+      "p": "27953-27969",
+      "ours": "3.1",
+      "his": "2.6"
+     },
+     {
+      "p": "28004",
+      "ours": "4.5",
+      "his": "3.7"
+     },
+     {
+      "p": "28096-28136",
+      "ours": "7.0",
+      "his": "5.7"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 4.21,
+  "NQ": 24.73
+ },
+ "stop_floor": {
+  "ES": 6.25,
+  "NQ": 37.0
+ }
+}
