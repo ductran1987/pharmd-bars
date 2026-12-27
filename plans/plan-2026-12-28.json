@@ -1,0 +1,623 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-28",
+ "status": "draft",
+ "notes": "The letter is 'Monday’s ES & NQ Trading Plan | December 28, 2026' (sent Sunday 12/27, 12:20 PM PT). 'Thursday' in the letter is Thursday 12/24, the half day and the last session: the market was closed on Friday 12/25 (Christmas). 'Monday's high' on NQ is Monday 12/21. All prices are on the March (H) contracts, ESH7 / NQH7 (as in the weekly file for 12/27; this letter names no contract). The letter names no event for Monday; it is the last week of 2026 (New Year's Day is Friday). He adds one daily level for each: ES 7478-7483 and NQ 28305. Prices that the letter does not give ('Mark each session's RTH high and low on your own charts'): Thursday's ES low is 7458 from the weekly letter for 12/27 ('Thursday’s low (7458)'; the repo's 5-minute bars give 7457.75). From the repo's 5-minute bars: Thursday's NQ RTH high 28389.5 (in nq2 and nq3), Thursday's NQ RTH open 28207.5 and RTH low 28185.25, Wednesday's RTH high 7446.25 (ES) and 28165.75 (NQ), the bottom of each bullish RTH gap. The same bars agree with the prices that he gives: Thursday's ES IB high 7494 (7494.25), Thursday's ES high 7500 (7499.75), Monday's NQ high 28332.5. He writes Thursday's NQ open as 'within the 28169-28206 level'; the bar open 28207.5 is 1.5 points above it. He writes 28332 and 28332.5 for the same price. es1 and nq4 are 'hold/LBAF' trades in his words, so ZoneGate reads them as HOLD trades. es3: the zone runs from Thursday's low 7458 down to the bottom of the weekly 7446-7458, the level he ties to the trade ('within 7446-7458'); Wednesday's high 7446.25 (the gap fill) is at its bottom. Its invalidation 7446 and the next level 7431-7435 are from the weekly plan ('Anything below 7446-7458 is covered in the weekly plan'). es4: he gives no target; 7478-7483 and 7446-7458 are the next two levels below in his commentary (Thursday's IB high 7494 is 6 points below the high, a reference price in between). Its invalidation 7514 is the bottom of the weekly 7514-7520 ('Continuation above Thursday’s high, as opposed to a LAAF, is covered in the weekly plan'). nq1 and nq2 are the two sides of 28305. nq1's invalidation is 28332.5: 'some supply just below 28332 that could trigger a failed reclaim of 28305', so a failed reclaim can reach that supply. nq2: his target is Thursday's high 28389.5; 28332.5 is a price to be mindful of, not a target. nq3: the level is one price, Thursday's high 28389.5; his target is 28305 ('mindful of 28332 in between'). The weekly 28400-28443 is just above the high (weekly letter: 'sitting just above Thursday’s high, we’ll naturally need to monitor for a LAAF of Thursday’s high'); the invalidation 28443 is its top ('continuation beyond 28400-28443' is the multi-day balance break to the upside in the weekly plan). nq4: his target is 28305; the second target, Thursday's high, is his 'potentially reopen the trading higher scenario'. Its invalidation 28169 is the bottom of the level; 28069-28093 is the next weekly level below (weekly plan). Commentary only, not in the TRADES section, so not trades here: ES 'a gap-fill reversal off Wednesday’s high' (it is inside the zone of es3); NQ 'If 28305 holds as resistance (including a LAAF)' (the same trade as nq1). The weekly / daily and star (*) labels of the levels are from the weekly plan file for 12/27. 'additional opportunities are implied by the weekly and daily commentary' (he names none). His chart pictures are not in the email text.",
+ "bias": "'ES and NQ head into Monday with somewhat different immediate auction structures. ES remains OTFU, while NQ is already in balance on the daily timeframe.' 'Both have some important decision points early in the week, with opportunities for buyers to extend the recovery and sellers to challenge it.' 'The broader weekly scenarios remain intact, but we'll be watching closely for signs of continuation, failed reclaims, and meaningful changes in the developing auction.' 'As always, we'll follow the price rather than attempt to predict it.'",
+ "wildcard": "ES: the new daily level 7478-7483. 'Any hold or LBAF of 7478-7483 has potential to rotate toward Thursday's 7494 IB high and 7500 high of day.' 'If 7478-7483 is lost and offered, Thursday's low within the 7446-7458 weekly level comes into play.' A LBAF of Thursday's low that respects the bullish gap, or a gap-fill reversal off Wednesday's high, 'would bring the daily timeframe into balance if it occurs during RTH'; a subsequent reclaim of 7478-7483 'opens a move back toward Thursday's 7500 high'. 'Keep in mind that taking out Thursday's low and subsequently taking out Thursday's high would preserve daily OTFU and the active short-timeframe uptrend.' NQ: the new daily level 28305, which separates Thursday's two distributions. 'It will be important for bulls to reclaim 28305 to negate Thursday's failed upper distribution.' A LAAF of 28305, or 28305 as resistance → Thursday's open and low within 28169-28206 ('complete Thursday's P-breakdown'). 28305 firmly reclaimed → Thursday's high 28389.5, with 'some supply just below 28332 that could trigger a failed reclaim of 28305'. 'Keep in mind that NQ is already in balance on the daily timeframe. A bullish recovery from lower levels does not change that structural condition by itself. We'll need to see a resolution of the developing balance to establish the next directional move.'",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Thu (12/24, half day; the market was closed on Fri 12/25): the profile 'developed a P-shaped structure'. Thursday's A-period single prints sit below 7478-7483. Thursday's IB high is 7494 and the high of day is 7500. Thursday's low is within the weekly 7446-7458 (7458 in the weekly letter). There is a bullish RTH gap between Wednesday's high (7446.25, repo bars) and Thursday's low. 'ES remains OTFU' on the daily timeframe.",
+   "pivot": "7478-7483, the new daily level: 'I've added 7478-7483 as a daily level for Monday. Thursday's A-period single prints sit below this area, with the profile having developed a P-shaped structure.' A hold or LBAF of it turns the day up to 7494 and 7500; 'lost and offered' turns it down to Thursday's low within 7446-7458.",
+   "higher": "'Any hold or LBAF of 7478-7483' (long, B/B+) → Thursday's IB high 7494 → the high of day 7500. A LAAF of Thursday's high 7500 (short, C+/B-). 'Continuation above Thursday's high, as opposed to a LAAF, is covered in the weekly plan.'",
+   "lower": "'If 7478-7483 is lost and offered' (short, B/B-) → 'Thursday's low within the 7446-7458 weekly level comes into play' (7458). 'A LBAF of Thursday's low that respects the bullish gap, or a gap-fill reversal off Wednesday's high' (7446.25), 'would bring the daily timeframe into balance if it occurs during RTH' (long, B/B-) → 'A subsequent reclaim of 7478-7483 following a LBAF of Thursday's low (or otherwise) opens a move back toward Thursday's 7500 high.' 'Keep in mind that taking out Thursday's low and subsequently taking out Thursday's high would preserve daily OTFU and the active short-timeframe uptrend.' 'Anything below 7446-7458 is covered in the weekly plan.'",
+   "levels": [
+    {
+     "p": [
+      7500
+     ],
+     "label": "weekly* · Thu high of day · Monitor for LAAF (weekly list) · LAAF short C+/B- · continuation above it → the weekly plan · target of a reclaim of 7478-7483",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7494
+     ],
+     "label": "Thu IB high · first target of a hold / LBAF of 7478-7483",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7478,
+      7483
+     ],
+     "label": "daily · new for Monday · Thu's A-period single prints sit below it · hold / LBAF long B/B+ · weakness below it short B/B- · 'important' reclaim after a LBAF of Thu low",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      7446,
+      7458
+     ],
+     "label": "weekly* · Thu low is within it · 'comes into play' if 7478-7483 is lost and offered · LBAF of Thu low long B/B- · below it → the weekly plan",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7458
+     ],
+     "label": "Thu low (price from the weekly letter; 7457.75 in the repo bars) · top of the bullish RTH gap · LBAF long B/B-",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7446.25
+     ],
+     "label": "Wed RTH high (repo bars; he gives no price) · bottom of the bullish RTH gap · 'a gap-fill reversal off Wednesday's high'",
+     "kind": "ref"
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Thu (12/24, half day; the market was closed on Fri 12/25): 'NQ started with a similar P-shaped profile to ES but broke down into the close, very nearly reaching Thursday's open. This ultimately left behind a somewhat distinct double-distribution profile, with 28305 separating the two distributions.' Thursday's open and low are within the weekly 28169-28206 (repo bars: RTH open 28207.5, RTH low 28185.25; he gives no prices). Thursday's RTH high is 28389.5 (repo bars; he gives no price). Monday's high 28332.5 'was the top of NQ's multi-day balance ahead of Thursday'. There is a 'small bullish RTH gap' above Wednesday's high (28165.75, repo bars). 'NQ is already in balance on the daily timeframe.'",
+   "pivot": "28305, the new daily level, 'separating the two distributions' of Thursday: 'I've added 28305 as a daily level on NQ.' 'It will be important for bulls to reclaim 28305 to negate Thursday's failed upper distribution.' A LAAF or a failed reclaim of it turns the day down to 28169-28206; a firm reclaim turns it up to Thursday's high.",
+   "higher": "'A LAAF of 28305' (short, B/B+) 'has potential to complete Thursday's P-breakdown, targeting Thursday's open and low within the 28169-28206 level'. 'If 28305 is firmly reclaimed' (long, B/B-) → 'Thursday's high is in play' (28389.5). 'I would leave 28332.5 (Monday's high) marked on your chart': 'There is also some supply just below 28332 that could trigger a failed reclaim of 28305.' 'A fresh LAAF of Thursday's high' (short, C+/B-) 'has potential to rotate back toward 28305, mindful of 28332 in between'.",
+   "lower": "'If 28305 holds as resistance (including a LAAF), then 28169-28206 remains in play.' 'Given the small bullish RTH gap, we'll monitor for a LBAF of Thursday's low versus a break with continuation.' 'A hold or LBAF of the weekly level, inclusive of Thursday's open and low' (28169-28206; long, B/B+) 'has potential to rotate back toward 28305 and potentially reopen the trading higher scenario'. 'Keep in mind that NQ is already in balance on the daily timeframe. A bullish recovery from lower levels does not change that structural condition by itself.' 'Anything lower is covered in the weekly commentary.'",
+   "levels": [
+    {
+     "p": [
+      28389.5
+     ],
+     "label": "Thu RTH high (repo bars; he gives no price) · 'in play' if 28305 is firmly reclaimed · LAAF short C+/B-",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      28332.5
+     ],
+     "label": "Mon 12/21 high · 'the top of NQ's multi-day balance ahead of Thursday' · 'some supply just below 28332 that could trigger a failed reclaim of 28305'",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      28305
+     ],
+     "label": "daily · new · separates Thu's two distributions · failed reclaim / LAAF short B/B+ · firm reclaim long B/B- · target of the LAAF of Thu high and of the hold / LBAF of 28169-28206",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      28207.5
+     ],
+     "label": "Thu RTH open (repo bars; he gives no price) · he writes it as within 28169-28206",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      28169,
+      28206
+     ],
+     "label": "weekly* · 'inclusive of Thursday's open and low' · hold / LBAF long B/B+ · target of the failed reclaim / LAAF of 28305 · lower → the weekly commentary",
+     "kind": "down"
+    },
+    {
+     "p": [
+      28185.25
+     ],
+     "label": "Thu RTH low (repo bars; he gives no price) · 'a LBAF of Thursday's low versus a break with continuation' · top of the small bullish RTH gap",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      28165.75
+     ],
+     "label": "Wed RTH high (repo bars; he gives no price) · bottom of the 'small bullish RTH gap'",
+     "kind": "ref"
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "Hold / LBAF of 7478-7483",
+   "dir": "long",
+   "tag": "B/B+ · the new daily level · 'potential to rotate toward Thursday's 7494 IB high and 7500 high of day'",
+   "gate": "the daily level 7478-7483 holds, or a look below and fail of it (Thursday's A-period single prints sit below it)",
+   "tgt": "7494 (Thursday's IB high) → 7500 (Thursday's high of day)",
+   "stop": "the level is 'lost and offered': sustained trade below 7478, the bottom of the level → Thursday's low within the weekly 7446-7458",
+   "quote": "Long a hold/LBAF of 7478-7483. B/B+",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7478,
+     7483
+    ],
+    "tgt": [
+     7494,
+     7500
+    ],
+    "invalid": [
+     7478
+    ],
+    "stop": [
+     7474.5
+    ],
+    "be": [
+     7491.5
+    ]
+   },
+   "risk": {
+    "entry": "7483",
+    "stop": "7474.5",
+    "stop_pts": "8.5",
+    "be": "7491.5",
+    "his": "7478",
+    "his_pts": "5",
+    "mic": "MES",
+    "ours": [
+     "11.8",
+     "23.5"
+    ],
+    "his_n": [
+     "20.0",
+     "40.0"
+    ],
+    "tgts": [
+     {
+      "p": "7494",
+      "ours": "1.3",
+      "his": "2.2"
+     },
+     {
+      "p": "7500",
+      "ours": "2.0",
+      "his": "3.4"
+     }
+    ],
+    "pick": 1,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "Persistent weakness below 7478-7483",
+   "dir": "short",
+   "tag": "B/B- · 'targeting 7446-7458 initially' · Thursday's low is within that weekly level",
+   "gate": "the daily level 7478-7483 is lost and offered: sellers sustain trade below it",
+   "tgt": "7446-7458 (the weekly level; Thursday's low 7458 is within it)",
+   "stop": "a reclaim of the level: sustained trade back above 7483, its top → 'a move back toward Thursday's 7500 high'",
+   "quote": "Short persistent weakness below 7478-7483, targeting 7446-7458 initially. B/B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7478,
+     7483
+    ],
+    "tgt": [
+     [
+      7446,
+      7458
+     ]
+    ],
+    "invalid": [
+     7483
+    ],
+    "stop": [
+     7486.5
+    ],
+    "be": [
+     7469.5
+    ]
+   },
+   "risk": {
+    "entry": "7478",
+    "stop": "7486.5",
+    "stop_pts": "8.5",
+    "be": "7469.5",
+    "his": "7483",
+    "his_pts": "5",
+    "mic": "MES",
+    "ours": [
+     "11.8",
+     "23.5"
+    ],
+    "his_n": [
+     "20.0",
+     "40.0"
+    ],
+    "tgts": [
+     {
+      "p": "7446-7458",
+      "ours": "2.4",
+      "his": "4.0"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es3",
+   "instrument": "ES",
+   "name": "LBAF of Thursday's low 7458 (7446-7458)",
+   "dir": "long",
+   "tag": "B/B- · 'ideally respecting the bullish gap' · 'A subsequent reclaim of 7478-7483 would be important'",
+   "gate": "look below and fail of Thursday's low 7458, which is within the weekly level 7446-7458, ideally one that respects the bullish RTH gap below the low (a gap-fill reversal off Wednesday's high 7446.25 is the other form); a reclaim of the daily level above must follow",
+   "tgt": "7478-7483 → 7500 (Thursday's high)",
+   "stop": "the low is lost with continuation: sustained trade below 7446, the bottom of the weekly level → 7431-7435, the next weekly level below ('Anything below 7446-7458 is covered in the weekly plan')",
+   "quote": "Long a LBAF of Thursday’s low within 7446-7458, ideally respecting the bullish gap. A subsequent reclaim of 7478-7483 would be important. B/B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7446,
+     7458
+    ],
+    "tgt": [
+     [
+      7478,
+      7483
+     ],
+     7500
+    ],
+    "invalid": [
+     7446
+    ],
+    "stop": [
+     7449.5
+    ],
+    "be": [
+     7466.5
+    ]
+   },
+   "risk": {
+    "entry": "7458",
+    "stop": "7449.5",
+    "stop_pts": "8.5",
+    "be": "7466.5",
+    "his": "7446",
+    "his_pts": "12",
+    "mic": "MES",
+    "ours": [
+     "11.8",
+     "23.5"
+    ],
+    "his_n": [
+     "8.3",
+     "16.7"
+    ],
+    "tgts": [
+     {
+      "p": "7478-7483",
+      "ours": "2.4",
+      "his": "1.7"
+     },
+     {
+      "p": "7500",
+      "ours": "4.9",
+      "his": "3.5"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es4",
+   "instrument": "ES",
+   "name": "LAAF of Thursday's high 7500",
+   "dir": "short",
+   "tag": "C+/B- · 'Continuation above Thursday's high, as opposed to a LAAF, is covered in the weekly plan'",
+   "gate": "look above and fail of Thursday's high of day 7500 (the weekly list tags this price 'Monitor for LAAF')",
+   "tgt": "7478-7483 → 7446-7458 (he gives no target; the next two levels below in his commentary)",
+   "stop": "continuation above the high: sustained trade above 7514, the bottom of the weekly 7514-7520 → the weekly plan to the upside",
+   "quote": "Short a LAAF of Thursday’s 7500 high. C+/B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7500
+    ],
+    "tgt": [
+     [
+      7478,
+      7483
+     ],
+     [
+      7446,
+      7458
+     ]
+    ],
+    "invalid": [
+     7514
+    ],
+    "stop": [
+     7508.5
+    ],
+    "be": [
+     7491.5
+    ]
+   },
+   "risk": {
+    "entry": "7500",
+    "stop": "7508.5",
+    "stop_pts": "8.5",
+    "be": "7491.5",
+    "his": "7514",
+    "his_pts": "14",
+    "mic": "MES",
+    "ours": [
+     "11.8",
+     "23.5"
+    ],
+    "his_n": [
+     "7.1",
+     "14.3"
+    ],
+    "tgts": [
+     {
+      "p": "7478-7483",
+      "ours": "2.0",
+      "his": "1.2"
+     },
+     {
+      "p": "7446-7458",
+      "ours": "4.9",
+      "his": "3.0"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "Failed reclaim / LAAF of 28305",
+   "dir": "short",
+   "tag": "B/B+ · 'potential to complete Thursday's P-breakdown' · 'some supply just below 28332 that could trigger a failed reclaim of 28305'",
+   "gate": "failed reclaim of, or look above and fail of, the daily level 28305 (the price that separates Thursday's two distributions)",
+   "tgt": "28169-28206 (the weekly level; Thursday's open and low are within it)",
+   "stop": "the level is firmly reclaimed: sustained trade above 28332.5 (Monday's high; the supply just below it did not trigger a failed reclaim) → Thursday's high 28389.5 'is in play'",
+   "quote": "Short a failed reclaim/LAAF of 28305. B/B+",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     28305
+    ],
+    "tgt": [
+     [
+      28169,
+      28206
+     ]
+    ],
+    "invalid": [
+     28332.5
+    ],
+    "stop": [
+     28355.0
+    ],
+    "be": [
+     28255.0
+    ]
+   },
+   "risk": {
+    "entry": "28305",
+    "stop": "28355",
+    "stop_pts": "50",
+    "be": "28255",
+    "his": "28332.5",
+    "his_pts": "27.5",
+    "mic": "MNQ",
+    "ours": [
+     "5.0",
+     "10.0"
+    ],
+    "his_n": [
+     "9.1",
+     "18.2"
+    ],
+    "tgts": [
+     {
+      "p": "28169-28206",
+      "ours": "2.0",
+      "his": "3.6"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "Firm reclaim of 28305",
+   "dir": "long",
+   "tag": "B/B- · 'targeting Thursday's high' · 'Be mindful of potential supply just below 28332.5'",
+   "gate": "the daily level 28305 is firmly reclaimed: price gets back above it and stays above it (this negates Thursday's failed upper distribution)",
+   "tgt": "28389.5 (Thursday's high; be mindful of supply just below 28332.5, Monday's high, on the way)",
+   "stop": "a failed reclaim: price is back below 28305 and the level is resistance → Thursday's open and low within 28169-28206",
+   "quote": "Long a firm reclaim of 28305, targeting Thursday’s high. Be mindful of potential supply just below 28332.5. B/B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     28305
+    ],
+    "tgt": [
+     28389.5
+    ],
+    "invalid": [
+     28305
+    ],
+    "stop": [
+     28255.0
+    ],
+    "be": [
+     28355.0
+    ]
+   },
+   "risk": {
+    "entry": "28305",
+    "stop": "28255",
+    "stop_pts": "50",
+    "be": "28355",
+    "his": "—",
+    "his_pts": "—",
+    "mic": "MNQ",
+    "ours": [
+     "5.0",
+     "10.0"
+    ],
+    "his_n": [
+     "—",
+     "—"
+    ],
+    "tgts": [
+     {
+      "p": "28389.5",
+      "ours": "1.7",
+      "his": "—"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq3",
+   "instrument": "NQ",
+   "name": "LAAF of Thursday's high 28389.5",
+   "dir": "short",
+   "tag": "C+/B- · 'targeting 28305' · 'mindful of 28332 in between'",
+   "gate": "look above and fail of Thursday's RTH high 28389.5 ('A fresh LAAF of Thursday's high'; the price is from the repo bars)",
+   "tgt": "28305 (mindful of 28332.5, Monday's high, in between)",
+   "stop": "continuation above the high: sustained trade above 28443, the top of the weekly 28400-28443 that is just above the high (a multi-day balance break to the upside in the weekly plan) → 28583-28608, the next weekly level",
+   "quote": "Short a LAAF of Thursday’s high, targeting 28305. C+/B-",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     28389.5
+    ],
+    "tgt": [
+     28305
+    ],
+    "invalid": [
+     28443
+    ],
+    "stop": [
+     28439.5
+    ],
+    "be": [
+     28339.5
+    ]
+   },
+   "risk": {
+    "entry": "28389.5",
+    "stop": "28439.5",
+    "stop_pts": "50",
+    "be": "28339.5",
+    "his": "28443",
+    "his_pts": "53.5",
+    "mic": "MNQ",
+    "ours": [
+     "5.0",
+     "10.0"
+    ],
+    "his_n": [
+     "4.7",
+     "9.3"
+    ],
+    "tgts": [
+     {
+      "p": "28305",
+      "ours": "1.7",
+      "his": "1.6"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq4",
+   "instrument": "NQ",
+   "name": "Hold / LBAF of 28169-28206",
+   "dir": "long",
+   "tag": "B/B+ · the weekly level, 'inclusive of Thursday's open and low' · 'a LBAF of Thursday's low versus a break with continuation'",
+   "gate": "the weekly level 28169-28206 holds, or a look below and fail of it (Thursday's open and low are within it)",
+   "tgt": "28305 → 28389.5 (Thursday's high, if the move reopens the trading higher scenario)",
+   "stop": "a break with continuation: sustained trade below 28169, the bottom of the level → 28069-28093, the next weekly level below ('Anything lower is covered in the weekly commentary')",
+   "quote": "Long a hold/LBAF of 28169-28206. B/B+",
+   "unsure": false,
+   "decision": null,
+   "levels": {
+    "gate": [
+     28169,
+     28206
+    ],
+    "tgt": [
+     28305,
+     28389.5
+    ],
+    "invalid": [
+     28169
+    ],
+    "stop": [
+     28156.0
+    ],
+    "be": [
+     28256.0
+    ]
+   },
+   "risk": {
+    "entry": "28206",
+    "stop": "28156",
+    "stop_pts": "50",
+    "be": "28256",
+    "his": "28169",
+    "his_pts": "37",
+    "mic": "MNQ",
+    "ours": [
+     "5.0",
+     "10.0"
+    ],
+    "his_n": [
+     "6.8",
+     "13.5"
+    ],
+    "tgts": [
+     {
+      "p": "28305",
+      "ours": "2.0",
+      "his": "2.7"
+     },
+     {
+      "p": "28389.5",
+      "ours": "3.7",
+      "his": "5.0"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 5.71,
+  "NQ": 33.32
+ },
+ "stop_floor": {
+  "ES": 8.5,
+  "NQ": 50.0
+ }
+}
