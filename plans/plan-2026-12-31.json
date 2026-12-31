@@ -1,0 +1,345 @@
+{
+ "source": "pharmdks",
+ "date": "2026-12-31",
+ "status": "draft",
+ "interim": true,
+ "notes": "MINI PLAN, not a full daily letter: PharmD's Discord post in daily-plans-and-updates, 'Quick note tonight for the plan as mentioned' (Wednesday 12/30, time 6:58 PM on the picture; the Substack chat mail 'New thread from PharmD_KS' came on 12/30 at 6:07 PM PT). The key \"interim\": true marks this file as a mini plan: a full daily letter for 12/31, if one comes, replaces it. The text was read from two screenshots that Duc sent. The second picture starts right after the last line of the first, so no line is missing. The quotes are as he typed them, typing errors included ('any tally' = any rally). The day: Thursday 12/31 is New Year's Eve and a FULL day ('Full day tomorrow but generally volume probably lighter'). 'JPM has their JHEQX to roll so a big trade in a light book can definitely move things around a bit.' 'Today' in the mini plan is Wednesday 12/30, 'Tuesday' is Tuesday 12/29 and 'last week' is the week of 12/21 to 12/24. All prices are on the March (H) contracts, ESH7 / NQH7 (as in the weekly file for 12/27 and the plan for 12/30; the mini plan names no contract). HE GIVES NO PRICES. He names the levels in words only. The prices are from these sources: Tuesday's low is ES 7438 and NQ 27962.75 (his letter for 12/30, and the repo's 5-minute bars agree). Last week's low is ES 7344.25 and NQ 27577.75 (Tuesday 12/22; the 5-minute bars, and his mini plan for 12/23 gives the same two prices; the weekly letter for 12/27 writes NQ 27578). These are the lows of the cash session and also of the full session. Wednesday's RTH range is ES 7359 to 7460.5 and NQ 27631 to 28150.25 (bars). The bottom of the lower ES 3-day balance is the same price as last week's low, 7344.25. The bottom of the NQ multi-day balance is Friday 12/18's low 27519.25 (his mini plans for 12/23 and 12/24). The mini plan has no grades, no TRADES section and no level list, and he calls nothing a long or a short. ALL FOUR TRADES ARE A READING OF HIS WORDS, so all four are marked unsure: the two edges of the range where he expects '2-way trading'. es1 and nq1 are the top edge: a failed reclaim of Tuesday's low. es2 and nq2 are the bottom edge: a look below and fail of last week's low. He does not write 'LBAF' for the bottom edge; the weekly list has 'Monitor for LBAF' at ES 7344-7350, which holds the ES low, but not at the NQ low (there the tag is at 27479-27520, just below). Each trade's level is one price. Targets: he names only the other edge of the range, so each trade has one target and it is far. These weekly levels are in between and are not targets here: ES 7431-7435, 7412-7420, 7388-7396 and 7365-7369; NQ 27793-27838 and 27669-27700. Invalidations: he gives no price. Each one is the far side of the next weekly level past the trade's level: ES 7458 (7446-7458) and 7293 (7293-7300); NQ 28000 (27969-28000) and 27479 (27479-27520). The two lower ones are the same as in the mini plan file for 12/23. Not made trades: (1) a long on a reclaim of Tuesday's low. He calls it 'quite constructive', but he gives no entry and no target, and he warns to 'be cautious failed reclaims'. (2) A short on a break of last week's low. He calls it 'a huge problem for bulls that we’ll cover in the weekly plan', with no level below; and 'it isn’t a great idea to be short near the bottom'. (3) 'should it pause we can see material relief': no level. 'Multiple, multiple sets of singles today': no prices. The daily levels of the plan for 12/30 are not carried into this file (ES 7469-7471; NQ 28305, 28118-28125, 28043). The weekly and star (*) labels are from the weekly plan file for 12/27.",
+ "bias": "A mini plan for the last day of the year. NQ is 'still in its multi day balance'. 'Just like it wasn’t a great idea to be long near the top it isn’t a great idea to be short near the bottom. Same is true for ES'. He does not think that Wednesday 'was a liquidation break. I think it was just straight up voluntary selling. Regardless, should it pause we can see material relief.' 'Maybe they’re back tomorrow, maybe they’re done for the year who knows.' He expects '2-way trading between last weeks low and Tuesdays low as the market decides where to balance'.",
+ "wildcard": "Tuesday's low (ES 7438, NQ 27962.75) and last week's low (ES 7344.25, NQ 27577.75). A rally that 'fails to reclaim Tuesdays low (both ES and NQ) isn’t particularly constructive'. A reclaim of it 'would be quite constructive tho we would need to be cautious failed reclaims'. Between the two lows: 'Expect 2-way trading'. 'Break last weeks low with continuation and it is a huge problem for bulls that we’ll cover in the weekly plan'. Volume is 'probably lighter', and JPM rolls its JHEQX position: 'a big trade in a light book can definitely move things around a bit'.",
+ "brief": [
+  {
+   "instrument": "ES",
+   "happened": "Wed (12/30): a selling day. 'Tuesday was careful selling. It paused overnight, they came back more aggressive today.' ES lost Tuesday's low 7438 and 'approached the bottom of the lower 3 day' balance: Wednesday's RTH low is 7359 and RTH high is 7460.5 (repo bars; he gives no prices). The structure is 'the prior 3-day on 3-day': the lower 3-day balance has its bottom at 7344.25. 'I don’t think this was a liquidation break. I think it was just straight up voluntary selling.' 'Multiple, multiple sets of singles today.'",
+   "pivot": "Tuesday's low 7438: 'any tally that fails to reclaim Tuesdays low (both ES and NQ) isn’t particularly constructive'. Between it and last week's low 7344.25 he expects '2-way trading … as the market decides where to balance'.",
+   "higher": "'should it pause we can see material relief' → a rally to Tuesday's low 7438. A failed reclaim there is not constructive (short, implied, no grade). 'Reclaim Tuesday low would be quite constructive tho we would need to be cautious failed reclaims'. He names no level above it; the weekly 7446-7458 is next.",
+   "lower": "Back down to last week's low 7344.25: 'it isn’t a great idea to be short near the bottom' (a look below and fail is a long, implied, no grade) → 'Break last weeks low with continuation and it is a huge problem for bulls that we’ll cover in the weekly plan'. He names no level below it; the weekly 7293-7300 is next.",
+   "levels": [
+    {
+     "p": [
+      7446,
+      7458
+     ],
+     "label": "weekly* · next level above Tue low · from the weekly plan, not named in the mini plan",
+     "kind": "up"
+    },
+    {
+     "p": [
+      7438
+     ],
+     "label": "Tue low · top of the 2-way range · failed reclaim = short (implied, no grade) · a reclaim 'would be quite constructive'",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      7359
+     ],
+     "label": "Wed RTH low (repo bars; he gives no price) · 'approached the bottom of the lower 3 day'",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7344,
+      7350
+     ],
+     "label": "weekly* · Monitor for LBAF (weekly list) · holds last week's low 7344.25 · not named in the mini plan",
+     "kind": "down"
+    },
+    {
+     "p": [
+      7344.25
+     ],
+     "label": "last week's low (Tue 12/22) · bottom of the 2-way range and of the lower 3-day balance · LBAF = long (implied, no grade) · break with continuation = 'a huge problem for bulls'",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      7293,
+      7300
+     ],
+     "label": "weekly* · next level below last week's low · from the weekly plan, not named in the mini plan",
+     "kind": "down"
+    }
+   ]
+  },
+  {
+   "instrument": "NQ",
+   "happened": "Wed (12/30): a selling day. 'Tuesday was careful selling. It paused overnight, they came back more aggressive today.' NQ lost Tuesday's low 27962.75 but is 'still in its multi day balance'. Wednesday's RTH low is 27631 and RTH high is 28150.25 (repo bars; he gives no prices). 'I don’t think this was a liquidation break. I think it was just straight up voluntary selling.' 'Multiple, multiple sets of singles today.'",
+   "pivot": "Tuesday's low 27962.75: 'any tally that fails to reclaim Tuesdays low (both ES and NQ) isn’t particularly constructive'. Between it and last week's low 27577.75 he expects '2-way trading … as the market decides where to balance'.",
+   "higher": "'should it pause we can see material relief' → a rally to Tuesday's low 27962.75. A failed reclaim there is not constructive (short, implied, no grade). 'Reclaim Tuesday low would be quite constructive tho we would need to be cautious failed reclaims'. He names no level above it; the weekly 27969-28000 is just above.",
+   "lower": "Back down to last week's low 27577.75: 'it isn’t a great idea to be short near the bottom' (a look below and fail is a long, implied, no grade) → 'Break last weeks low with continuation and it is a huge problem for bulls that we’ll cover in the weekly plan'. He names no level below it; the weekly 27479-27520, with Friday 12/18's low 27519.25, is next.",
+   "levels": [
+    {
+     "p": [
+      27969,
+      28000
+     ],
+     "label": "weekly* · just above Tue low · from the weekly plan, not named in the mini plan",
+     "kind": "up"
+    },
+    {
+     "p": [
+      27962.75
+     ],
+     "label": "Tue low · top of the 2-way range · failed reclaim = short (implied, no grade) · a reclaim 'would be quite constructive'",
+     "kind": "pivot"
+    },
+    {
+     "p": [
+      27631
+     ],
+     "label": "Wed RTH low (repo bars; he gives no price)",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27577.75
+     ],
+     "label": "last week's low (Tue 12/22) · bottom of the 2-way range · LBAF = long (implied, no grade) · break with continuation = 'a huge problem for bulls'",
+     "kind": "ref"
+    },
+    {
+     "p": [
+      27479,
+      27520
+     ],
+     "label": "weekly* · Monitor for LBAF (weekly list) · holds Fri 12/18 low 27519.25, the bottom of the multi-day balance · not named in the mini plan",
+     "kind": "down"
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": "es1",
+   "instrument": "ES",
+   "name": "Failed reclaim / LAAF of Tuesday's low 7438",
+   "dir": "short",
+   "tag": "no grade · mini plan, implied · a rally that 'fails to reclaim Tuesdays low' 'isn’t particularly constructive' · top of the '2-way trading' range",
+   "gate": "price rallies to Tuesday's low 7438, looks above it and fails to reclaim it",
+   "tgt": "7344.25 (last week's low, the other edge of the 2-way range)",
+   "stop": "a firm reclaim of Tuesday's low, 'quite constructive': sustained trade above 7458, the top of the next weekly level above it",
+   "quote": "Bottom line any tally that fails to reclaim Tuesdays low (both ES and NQ) isn’t particularly constructive. Reclaim Tuesday low would be quite constructive tho we would need to be cautious failed reclaims … Expect 2-way trading between last weeks low and Tuesdays low as the market decides where to balance",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7438
+    ],
+    "tgt": [
+     7344.25
+    ],
+    "invalid": [
+     7458
+    ],
+    "stop": [
+     7449.5
+    ],
+    "be": [
+     7426.5
+    ]
+   },
+   "risk": {
+    "entry": "7438",
+    "stop": "7449.5",
+    "stop_pts": "11.5",
+    "be": "7426.5",
+    "his": "7458",
+    "his_pts": "20",
+    "mic": "MES",
+    "ours": [
+     "8.7",
+     "17.4"
+    ],
+    "his_n": [
+     "5.0",
+     "10.0"
+    ],
+    "tgts": [
+     {
+      "p": "7344.25",
+      "ours": "8.2",
+      "his": "4.7"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "es2",
+   "instrument": "ES",
+   "name": "LBAF of last week's low 7344.25",
+   "dir": "long",
+   "tag": "no grade · mini plan, implied · 'it isn’t a great idea to be short near the bottom' · bottom of the '2-way trading' range",
+   "gate": "look below and fail of last week's low 7344.25, the bottom of the lower 3-day balance",
+   "tgt": "7438 (Tuesday's low, the other edge of the 2-way range)",
+   "stop": "a break of last week's low with continuation, 'a huge problem for bulls': sustained trade below 7293, the bottom of the next weekly level below it",
+   "quote": "NQ still in its multi day balance. Just like it wasn’t a great idea to be long near the top it isn’t a great idea to be short near the bottom. Same is true for ES tho with a slightly different structure with the prior 3-day on 3-day. Today approached the bottom of the lower 3 day. … Expect 2-way trading between last weeks low and Tuesdays low as the market decides where to balance … Break last weeks low with continuation and it is a huge problem for bulls that we’ll cover in the weekly plan",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     7344.25
+    ],
+    "tgt": [
+     7438
+    ],
+    "invalid": [
+     7293
+    ],
+    "stop": [
+     7332.75
+    ],
+    "be": [
+     7355.75
+    ]
+   },
+   "risk": {
+    "entry": "7344.25",
+    "stop": "7332.75",
+    "stop_pts": "11.5",
+    "be": "7355.75",
+    "his": "7293",
+    "his_pts": "51.25",
+    "mic": "MES",
+    "ours": [
+     "8.7",
+     "17.4"
+    ],
+    "his_n": [
+     "2.0",
+     "3.9"
+    ],
+    "tgts": [
+     {
+      "p": "7438",
+      "ours": "8.2",
+      "his": "1.8"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq1",
+   "instrument": "NQ",
+   "name": "Failed reclaim / LAAF of Tuesday's low 27962.75",
+   "dir": "short",
+   "tag": "no grade · mini plan, implied · a rally that 'fails to reclaim Tuesdays low' 'isn’t particularly constructive' · top of the '2-way trading' range",
+   "gate": "price rallies to Tuesday's low 27962.75, looks above it and fails to reclaim it",
+   "tgt": "27577.75 (last week's low, the other edge of the 2-way range)",
+   "stop": "a firm reclaim of Tuesday's low, 'quite constructive': sustained trade above 28000, the top of the weekly level just above it",
+   "quote": "Bottom line any tally that fails to reclaim Tuesdays low (both ES and NQ) isn’t particularly constructive. Reclaim Tuesday low would be quite constructive tho we would need to be cautious failed reclaims … Expect 2-way trading between last weeks low and Tuesdays low as the market decides where to balance",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27962.75
+    ],
+    "tgt": [
+     27577.75
+    ],
+    "invalid": [
+     28000
+    ],
+    "stop": [
+     28024.0
+    ],
+    "be": [
+     27901.5
+    ]
+   },
+   "risk": {
+    "entry": "27962.8",
+    "stop": "28024",
+    "stop_pts": "61.25",
+    "be": "27901.5",
+    "his": "28000",
+    "his_pts": "37.25",
+    "mic": "MNQ",
+    "ours": [
+     "4.1",
+     "8.2"
+    ],
+    "his_n": [
+     "6.7",
+     "13.4"
+    ],
+    "tgts": [
+     {
+      "p": "27577.8",
+      "ours": "6.3",
+      "his": "10.3"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  },
+  {
+   "id": "nq2",
+   "instrument": "NQ",
+   "name": "LBAF of last week's low 27577.75",
+   "dir": "long",
+   "tag": "no grade · mini plan, implied · 'it isn’t a great idea to be short near the bottom' · bottom of the '2-way trading' range",
+   "gate": "look below and fail of last week's low 27577.75",
+   "tgt": "27962.75 (Tuesday's low, the other edge of the 2-way range)",
+   "stop": "a break of last week's low with continuation, 'a huge problem for bulls': sustained trade below 27479, the bottom of the next weekly level below it",
+   "quote": "NQ still in its multi day balance. Just like it wasn’t a great idea to be long near the top it isn’t a great idea to be short near the bottom. Same is true for ES tho with a slightly different structure with the prior 3-day on 3-day. Today approached the bottom of the lower 3 day. … Expect 2-way trading between last weeks low and Tuesdays low as the market decides where to balance … Break last weeks low with continuation and it is a huge problem for bulls that we’ll cover in the weekly plan",
+   "unsure": true,
+   "decision": null,
+   "levels": {
+    "gate": [
+     27577.75
+    ],
+    "tgt": [
+     27962.75
+    ],
+    "invalid": [
+     27479
+    ],
+    "stop": [
+     27516.5
+    ],
+    "be": [
+     27639.0
+    ]
+   },
+   "risk": {
+    "entry": "27577.8",
+    "stop": "27516.5",
+    "stop_pts": "61.25",
+    "be": "27639",
+    "his": "27479",
+    "his_pts": "98.75",
+    "mic": "MNQ",
+    "ours": [
+     "4.1",
+     "8.2"
+    ],
+    "his_n": [
+     "2.5",
+     "5.1"
+    ],
+    "tgts": [
+     {
+      "p": "27962.8",
+      "ours": "6.3",
+      "his": "3.9"
+     }
+    ],
+    "pick": 0,
+    "skip": false
+   }
+  }
+ ],
+ "atr5": {
+  "ES": 7.59,
+  "NQ": 40.88
+ },
+ "stop_floor": {
+  "ES": 11.5,
+  "NQ": 61.25
+ }
+}
